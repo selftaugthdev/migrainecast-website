@@ -67,6 +67,18 @@ const topics: Topic[] = [
 
 const slugify = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
+// The existing archive currently ends on October 15, 2026. Spread these posts
+// evenly from the following day through today's requested endpoint.
+const firstPublication = Date.UTC(2026, 9, 16);
+const lastPublication = Date.UTC(2026, 11, 6);
+const publicationDate = (index: number) =>
+  new Intl.DateTimeFormat("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(firstPublication + ((lastPublication - firstPublication) * index) / (topics.length - 1)));
+
 function bodyFor(topic: Topic): string {
   const { title, category } = topic;
   const evidence = title.startsWith("Histamine Intolerance")
@@ -86,11 +98,11 @@ function bodyFor(topic: Topic): string {
   return `${evidence}${guidance[category]}<h2>A small tracking template</h2><ul><li><strong>When:</strong> date, time, and what happened first.</li><li><strong>What:</strong> symptom description, severity, duration, and function.</li><li><strong>What else:</strong> sleep, food, medication, weather, cycle, stress, and sensory load.</li><li><strong>What changed:</strong> what helped, how quickly, and whether symptoms returned.</li></ul><p>Review the notes weekly or before an appointment. Look for repeated patterns and exceptions, not perfection. A diary is a tool for better conversations, not a test you can fail.</p><h2>When to ask for help</h2><p>Seek urgent care for a sudden severe headache, new weakness or numbness, confusion, fainting, a new persistent visual deficit, fever with a stiff neck, or symptoms that are dramatically different from your usual pattern. For recurring symptoms, ask a clinician or headache specialist how to evaluate the pattern safely.</p><h2>Frequently asked questions</h2><h3>Can this diary prove a trigger?</h3><p>No. It can show whether an exposure repeatedly precedes symptoms and help you decide what to discuss or test next.</p><h3>How long should I track?</h3><p>Track consistently for at least several weeks; three months is often more informative when attacks are variable.</p><h3>What should I bring to an appointment?</h3><p>Bring a one-page summary plus a few representative entries, medication details, and any clear red-flag or pattern changes.</p><h2>Build your own migraine record</h2><p>MigraineCast makes it easier to log attacks, symptoms, treatment response, and local weather in one place. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast on the App Store</a> and start building a record you can use between appointments.</p><p><em>This article is educational and is not a diagnosis or substitute for individualized medical advice.</em></p>`;
 }
 
-export const supplementalPosts: BlogPost[] = topics.map((topic) => ({
+export const supplementalPosts: BlogPost[] = topics.map((topic, index) => ({
   slug: slugify(topic.title),
   title: topic.title,
   excerpt: `A practical, evidence-aware guide to ${topic.title.toLowerCase()}, with a focus on what to track and what to discuss with a clinician.`,
-  date: "December 6, 2026",
+  date: publicationDate(index),
   category: topic.category,
   content: bodyFor(topic),
 }));
