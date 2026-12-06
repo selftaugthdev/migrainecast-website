@@ -1,4 +1,5 @@
 import { Background } from "@/components/Background";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, getAllPosts } from "@/lib/blog";
@@ -111,10 +112,23 @@ export default async function BlogPostPage({ params }: Props) {
             </p>
           </header>
 
+          {/* Article image */}
+          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#15132d] mb-12 shadow-[0_20px_70px_rgba(37,33,92,0.18)]">
+            <Image
+              src={post.image ?? "/hero-bg.jpg"}
+              alt={post.imageAlt ?? `${post.title} — MigraineCast`}
+              width={1200}
+              height={675}
+              className="w-full aspect-[16/7] object-cover"
+              priority
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#15132d]/35 via-transparent to-transparent pointer-events-none" />
+          </div>
+
           {/* Content */}
           <div
             className="prose prose-invert prose-lg max-w-none
-              prose-headings:font-display prose-headings:font-normal
+              prose-headings:font-display prose-headings:font-normal prose-headings:text-[#292562]
               prose-h2:text-2xl prose-h2:mt-12 prose-h2:mb-4
               prose-h3:text-xl prose-h3:mt-8 prose-h3:mb-3
               prose-p:text-text-muted prose-p:leading-relaxed
@@ -126,6 +140,32 @@ export default async function BlogPostPage({ params }: Props) {
               prose-code:text-accent-soft prose-code:bg-white/5 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:before:content-none prose-code:after:content-none"
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
+
+          {/* App CTA */}
+          <section className="mt-16 overflow-hidden rounded-3xl border border-[#8b7cf6]/25 bg-gradient-to-br from-[#eeebff] via-[#e5e0ff] to-[#f4f1ff] px-6 py-10 sm:px-10 sm:py-12">
+            <div className="grid items-center gap-8 sm:grid-cols-[minmax(0,1fr)_180px]">
+              <div>
+                <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#6154d8]">Track the pattern</p>
+                <h2 className="mt-3 font-display text-3xl font-normal leading-tight text-[#292562]">Make your next appointment more useful.</h2>
+                <p className="mt-4 max-w-xl text-base leading-relaxed text-[#403b79]">Log attacks, symptoms, treatment response, and local weather in one place with MigraineCast.</p>
+                <a
+                  href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82"
+                  className="mt-6 inline-flex rounded-full bg-[#4b3cc4] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#392ca5]"
+                >
+                  Download MigraineCast
+                </a>
+              </div>
+              <div className="mx-auto w-36 sm:w-44">
+                <Image
+                  src="/migrainecast-forecast-iphone-17-pro-max.png"
+                  alt="MigraineCast app forecast screen"
+                  width={1320}
+                  height={2868}
+                  className="h-auto w-full rounded-[1.7rem] shadow-[0_16px_30px_rgba(41,37,98,0.28)]"
+                />
+              </div>
+            </div>
+          </section>
 
           {/* Footer */}
           <footer className="mt-16 pt-8 border-t border-white/10">

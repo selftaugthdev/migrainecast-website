@@ -7,6 +7,8 @@ export interface BlogPost {
   content: string;
   date: string;
   category: string;
+  image?: string;
+  imageAlt?: string;
 }
 
 // Blog posts - you can later migrate this to MDX files or a CMS

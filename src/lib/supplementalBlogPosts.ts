@@ -79,6 +79,16 @@ const publicationDate = (index: number) =>
     timeZone: "UTC",
   }).format(new Date(firstPublication + ((lastPublication - firstPublication) * index) / (topics.length - 1)));
 
+const imageForCategory: Record<string, { src: string; alt: string }> = {
+  "Food & Histamine": { src: "/hero-bg.jpg", alt: "Soft atmospheric sky above a calm landscape" },
+  Recovery: { src: "/migrainecast-forecast-iphone-17-pro-max.png", alt: "MigraineCast forecast screen showing a personal risk outlook" },
+  Weather: { src: "/migraine-weather-front-v2.png", alt: "Weather front illustration for migraine forecasting" },
+  "Pain & Sensitivity": { src: "/hero-bg.jpg", alt: "Soft atmospheric sky above a calm landscape" },
+  "Aura & Sensory Symptoms": { src: "/hero-bg.jpg", alt: "Soft atmospheric sky above a calm landscape" },
+  "Sleep & Cycle": { src: "/hero-bg.jpg", alt: "Soft atmospheric sky above a calm landscape" },
+  "Tracking & Treatment": { src: "/migrainecast-forecast-iphone-17-pro-max.png", alt: "MigraineCast forecast screen showing a personal risk outlook" },
+};
+
 function bodyFor(topic: Topic): string {
   const { title, category } = topic;
   const evidence = title.startsWith("Histamine Intolerance")
@@ -99,6 +109,7 @@ function bodyFor(topic: Topic): string {
 }
 
 export const supplementalPosts: BlogPost[] = topics.map((topic, index) => ({
+  ...imageForCategory[topic.category],
   slug: slugify(topic.title),
   title: topic.title,
   excerpt: `A practical, evidence-aware guide to ${topic.title.toLowerCase()}, with a focus on what to track and what to discuss with a clinician.`,
