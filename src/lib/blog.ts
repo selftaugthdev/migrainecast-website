@@ -1,3 +1,5 @@
+import { supplementalPosts } from "./supplementalBlogPosts";
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -9,6 +11,7 @@ export interface BlogPost {
 
 // Blog posts - you can later migrate this to MDX files or a CMS
 const posts: BlogPost[] = [
+  ...supplementalPosts,
   {
     slug: "48-hour-warning-window",
     title: "The 48-Hour Warning Window: How to Read the Weather Forecast Like a Neurologist",
@@ -5679,7 +5682,7 @@ const posts: BlogPost[] = [
     date: "August 15, 2026",
     category: "Science",
     content: `
-      <p>Most explanations of weather-triggered migraine focus on pressure: the air gets lighter, tissues inside your head respond, and the trigeminal system gets irritable. That's a big part of the story, and we've covered it in depth in our <a href="/blog/barometric-pressure-science">guide to the science of barometric pressure</a>. But researchers are increasingly interested in another player that may sit between the weather outside and the pain inside: histamine.</p>
+      <p>Most explanations of weather-triggered migraine focus on pressure: the air gets lighter, tissues inside your head respond, and the trigeminal system gets irritable. That's a big part of the story, and we've covered it in depth in our <a href="/blog/barometric-pressure-science">guide to the science of barometric pressure</a>. But researchers are increasingly interested in another player that may sit between the weather outside and the pain inside: histamine. For a careful review of the broader question, read <a href="/blog/histamine-intolerance-and-migraine-what-the-evidence-actually-shows">Histamine Intolerance and Migraine: What the Evidence Actually Shows</a>.</p>
 
       <h2>What Histamine Actually Does</h2>
 
