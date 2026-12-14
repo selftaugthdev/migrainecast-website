@@ -1,9 +1,22 @@
 import { Background } from "@/components/Background";
+import { FoodWeatherTrackingCallout } from "@/components/FoodWeatherTrackingCallout";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, getAllPosts } from "@/lib/blog";
 import { BASE_URL, buildAlternates } from "@/lib/seo";
+
+const ARTICLE_PROSE_CLASS = `prose prose-invert prose-lg max-w-none
+              prose-headings:font-display prose-headings:font-normal prose-headings:text-[#292562]
+              prose-h2:text-2xl prose-h2:mt-12 prose-h2:mb-4
+              prose-h3:text-xl prose-h3:mt-8 prose-h3:mb-3
+              prose-p:text-text-muted prose-p:leading-relaxed
+              prose-a:text-accent-soft prose-a:no-underline hover:prose-a:underline
+              prose-strong:text-text prose-strong:font-semibold
+              prose-ul:text-text-muted prose-ol:text-text-muted
+              prose-li:marker:text-accent/50
+              prose-blockquote:border-accent prose-blockquote:bg-white/[0.02] prose-blockquote:py-1 prose-blockquote:px-6 prose-blockquote:rounded-r-lg prose-blockquote:not-italic
+              prose-code:text-accent-soft prose-code:bg-white/5 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:before:content-none prose-code:after:content-none`;
 
 interface Props {
   params: Promise<{ locale: string; slug: string }>;
@@ -34,12 +47,18 @@ export async function generateMetadata({ params }: Props) {
 }
 
 export default async function BlogPostPage({ params }: Props) {
-  const { slug } = await params;
+  const { slug, locale } = await params;
   const post = getPostBySlug(slug);
 
   if (!post) {
     notFound();
   }
+
+  const firstSection = locale === "en" && slug === "foods-that-trigger-migraines"
+    ? post.content.indexOf("<h2>")
+    : -1;
+  const intro = firstSection > 0 ? post.content.slice(0, firstSection) : null;
+  const articleBody = intro ? post.content.slice(firstSection) : post.content;
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -126,20 +145,15 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
 
           {/* Content */}
-          <div
-            className="prose prose-invert prose-lg max-w-none
-              prose-headings:font-display prose-headings:font-normal prose-headings:text-[#292562]
-              prose-h2:text-2xl prose-h2:mt-12 prose-h2:mb-4
-              prose-h3:text-xl prose-h3:mt-8 prose-h3:mb-3
-              prose-p:text-text-muted prose-p:leading-relaxed
-              prose-a:text-accent-soft prose-a:no-underline hover:prose-a:underline
-              prose-strong:text-text prose-strong:font-semibold
-              prose-ul:text-text-muted prose-ol:text-text-muted
-              prose-li:marker:text-accent/50
-              prose-blockquote:border-accent prose-blockquote:bg-white/[0.02] prose-blockquote:py-1 prose-blockquote:px-6 prose-blockquote:rounded-r-lg prose-blockquote:not-italic
-              prose-code:text-accent-soft prose-code:bg-white/5 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:before:content-none prose-code:after:content-none"
-            dangerouslySetInnerHTML={{ __html: post.content }}
-          />
+          {intro ? (
+            <div className={ARTICLE_PROSE_CLASS}>
+              <div dangerouslySetInnerHTML={{ __html: intro }} />
+              <FoodWeatherTrackingCallout locale={locale} />
+              <div dangerouslySetInnerHTML={{ __html: articleBody }} />
+            </div>
+          ) : (
+            <div className={ARTICLE_PROSE_CLASS} dangerouslySetInnerHTML={{ __html: articleBody }} />
+          )}
 
           {/* App CTA */}
           <section className="mt-16 overflow-hidden rounded-3xl border border-[#8b7cf6]/25 bg-gradient-to-br from-[#eeebff] via-[#e5e0ff] to-[#f4f1ff] px-6 py-10 sm:px-10 sm:py-12">
