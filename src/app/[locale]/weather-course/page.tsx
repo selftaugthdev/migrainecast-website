@@ -1,6 +1,75 @@
 import { Background } from "@/components/Background";
 import { buildAlternates } from "@/lib/seo";
 
+const lessons = [
+  {
+    "title": "Start with a note, not a conclusion",
+    "paras": [
+      "Maybe a few difficult days have lined up with big weather changes. It’s a reasonable pattern to look into. Weather studies don't all agree, though, and even an association across many people can’t tell you what caused an individual attack.",
+      "For now, skip the detective work. If symptoms start, jot down the date, approximate local time, and where you were. If you're up for it, note which symptom you noticed first. “Around 4 p.m.” is fine. If you feel well, a quick “no symptoms” is useful too.",
+      "Today's exercise: make a note you can fill in quickly. Try “Date | time | place | symptoms or none.” If writing is hard during an attack, add the details later. Missing information can stay blank."
+    ]
+  },
+  {
+    "title": "Read an air-pressure trend",
+    "paras": [
+      "Open an hourly pressure chart. Most charts label air pressure in hPa or inHg. Stick to one source and the same units when comparing your notes.",
+      "The first number is the pressure at that time. The slope shows what happened next. In an imaginary example, a reading goes from 1016 to 1009 hPa between 9 a.m. and 3 p.m. That’s a 7 hPa drop over six hours. Those numbers describe the weather, not a threshold for migraine.",
+      "If an entry says symptoms started around 2 p.m., write down where that falls on the graph. Use past observations when available; label forecast values as forecasts if that’s all you have.",
+      "Today’s exercise: add “rising / falling / steady / unknown” and the approximate times to one diary entry. Don't treat one overlap as proof. A <a href=\"https://pubmed.ncbi.nlm.nih.gov/41245912/\">systematic review of pressure and migraine</a> found mixed results across studies."
+    ]
+  },
+  {
+    "title": "Unpack a stormy day",
+    "paras": [
+      "It’s tempting to write “storm” in a diary, then leave it there. But a front may change pressure and temperature at different times, and the rain or lightning may come later.",
+      "Try giving each observation its own time. Here's a fictional example: “Pressure started falling around noon. Symptoms around 3 p.m. Rain began around 7 p.m.” That tells you more than “migraine on a stormy day.” It still doesn't tell you what caused the symptoms.",
+      "Today’s exercise: choose one event from your diary and write what happened before and after it. If you can’t confirm the weather timing, leave it as unknown rather than guessing."
+    ]
+  },
+  {
+    "title": "Look beyond air pressure",
+    "paras": [
+      "Air pressure isn’t the only thing that changes. Temperature, humidity, wind and your plans can all shift on the same day. Research on weather factors has found associations for some measures, but the findings vary. <a href=\"https://pubmed.ncbi.nlm.nih.gov/40246758/\">Here’s one review of the evidence</a>.",
+      "For your own notes, choose just one weather detail and one other thing you noticed. For example: “Warmer than yesterday; slept less than usual.” These are observations. You don’t need to decide which one mattered.",
+      "Today’s exercise: add those two short fields to a day with symptoms and a day without. Use the same format for both so you have something useful to compare. If the context was ordinary, write that too.",
+      "Pick a level of detail you can keep up on an ordinary busy day."
+    ]
+  },
+  {
+    "title": "Make a simple backup plan",
+    "paras": [
+      "A pressure forecast tells you what the weather model expects. It can’t tell you whether you’ll get a migraine on Tuesday.",
+      "If having a backup plan is useful to you, pick something that helps even if the forecast changes: make a nonessential errand flexible, agree on a fallback for a busy day, or let someone know you may need help.",
+      "Today’s exercise: write one sentence you can reuse: “If symptoms make today difficult, I’ll ___.” Make it about what you need, not a pressure number. Then check your notes later, rather than watching the chart all day.",
+      "Keep following any care plan you’ve made with your clinician. Don’t use weather information to change medicines or treatment on your own."
+    ]
+  },
+  {
+    "title": "Compare days with and without symptoms",
+    "paras": [
+      "Try putting three kinds of days side by side: a pressure change with symptoms, a similar change without symptoms, and symptoms on a day when pressure stayed steady. These are examples to look for, not categories you have to fill.",
+      "Today’s exercise: compare two days using the same chart, units and approximate time window. Note what lined up and what didn’t. If almost all your notes come from difficult days, collect a few ordinary days before trying to draw a conclusion."
+    ]
+  },
+  {
+    "title": "Turn your notes into useful questions",
+    "paras": [
+      "Today's exercise: write three lines: “What repeated?”, “What didn’t fit?”, and “What do I want to ask?” It’s fine if the first line says “no clear pattern yet.”",
+      "If you’re discussing this with a clinician, bring the dates and a short summary of how symptoms affected your day. Keep the full log available in case you want to look at a specific entry together.",
+      "If you keep logging, stick with the simplest format that works for you. This course is educational and doesn’t replace individual medical care."
+    ]
+  }
+];
+
+function LessonParagraph({ paragraph }: { paragraph: string }) {
+  // Static authored content, not subscriber or user input. Render only the
+  // two known evidence URLs as links, never inject raw HTML.
+  const link = paragraph.match(/^(.*?)<a href="(https:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/(?:41245912|40246758)\/)">(.*?)<\/a>(.*)$/);
+  if (!link) return <p>{paragraph}</p>;
+  return <p>{link[1]}<a href={link[2]} className="text-accent-soft underline underline-offset-2">{link[3]}</a>{link[4]}</p>;
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -8,9 +77,8 @@ export async function generateMetadata({
 }) {
   const { locale } = await params;
   return {
-    title: "Free 7-Day Course: What Nobody Told You About Weather and Migraines — MigraineCast",
-    description:
-      "Discover why weather changes trigger your migraines and what you can do about it. Free 7-day email course backed by science.",
+    title: "Weather and Migraine: Free 7-Lesson Course | MigraineCast",
+    description: "Learn how to put air pressure, weather changes, and migraine notes side by side. Read seven free, practical lessons. No account or app needed.",
     alternates: buildAlternates("/weather-course", locale),
   };
 }
@@ -19,450 +87,62 @@ export default function WeatherCoursePage() {
   return (
     <>
       <Background />
-
-      {/* Hero Section */}
-      <section className="pt-[140px] pb-20 relative z-10">
-        <div className="max-w-[800px] mx-auto px-6 text-center">
-          <span className="inline-block text-xs font-semibold tracking-[0.2em] uppercase text-accent mb-6 px-4 py-2 bg-accent/10 rounded-full border border-accent/20">
-            Free 7-Day Email Course
+      <section className="relative z-10 pt-[130px] pb-14 md:pt-[150px]">
+        <div className="mx-auto max-w-[780px] px-6 text-center">
+          <span className="mb-6 inline-block rounded-full border border-accent/20 bg-accent/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+            Free 7-lesson course
           </span>
-
-          <h1 className="font-display text-[clamp(2.5rem,6vw,4rem)] font-normal leading-[1.1] mb-6">
-            Finally Understand Why the Weather{" "}
-            <span className="text-accent-soft italic">Wrecks Your Head</span>
+          <h1 className="mb-6 font-display text-[clamp(2.5rem,6vw,4rem)] leading-[1.1]">
+            Do weather changes line up with{" "}
+            <span className="italic text-accent-soft">your migraines?</span>
           </h1>
-
-          <p className="text-xl text-text-muted max-w-[600px] mx-auto mb-4">
-            &ldquo;I knew a storm was coming before the weatherman did.&rdquo;
+          <p className="mx-auto mb-4 max-w-[625px] text-lg leading-relaxed text-text-muted">
+            A forecast can’t tell you whether an attack will happen. These seven short lessons show how to put weather changes and migraine notes side by side, including what happened on days you felt fine.
           </p>
-          <p className="text-lg text-text-muted max-w-[600px] mx-auto mb-10">
-            Sound familiar? You&apos;re not imagining it. Science confirms what
-            you&apos;ve suspected all along—and this free course explains
-            exactly how it works.
-          </p>
-
-          {/* Form Container */}
-          <div className="max-w-[480px] mx-auto mb-16">
-            <div className="p-8 bg-white/[0.03] border border-white/10 rounded-3xl backdrop-blur-sm">
-              <h2 className="font-display text-2xl mb-2">
-                What Nobody Told You About Weather and Migraines
-              </h2>
-              <p className="text-text-muted text-sm mb-6">
-                7 days. 7 emails. Zero fluff. Just science you can use.
-              </p>
-
-              {/* KIT Form Embed - Replace this div with your ConvertKit form */}
-              <form
-                action="https://app.kit.com/forms/9019007/subscriptions"
-                method="post"
-                className="space-y-4"
-              >
-                <div>
-                  <input
-                    type="email"
-                    name="email_address"
-                    placeholder="Enter your email"
-                    required
-                    className="w-full px-5 py-4 bg-white/5 border border-white/10 rounded-xl text-text placeholder:text-text-subtle focus:outline-none focus:border-accent/50 focus:bg-white/[0.07] transition-all"
-                  />
-                </div>
-                <button
-                  type="submit"
-                  className="w-full px-8 py-4 bg-gradient-to-br from-accent to-[#8b5cf6] text-white font-semibold rounded-xl shadow-[0_4px_20px_rgba(167,139,250,0.4)] hover:-translate-y-[2px] hover:shadow-[0_8px_30px_rgba(167,139,250,0.5)] transition-all cursor-pointer"
-                >
-                  Start Learning — It&apos;s Free
-                </button>
-                <p className="text-xs text-text-subtle text-center">
-                  No spam. Unsubscribe anytime. We respect your inbox.
-                </p>
-              </form>
-            </div>
-          </div>
+          <p className="mb-8 text-sm text-text-muted">Read at your own pace. No app, account, or email required.</p>
+          <a href="#lessons" className="inline-flex rounded-xl bg-gradient-to-br from-accent to-[#8b5cf6] px-7 py-3.5 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+            Start lesson 1
+          </a>
         </div>
       </section>
 
-      {/* What You'll Learn Section */}
-      <section className="py-20 relative z-10">
-        <div className="max-w-[1000px] mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="font-display text-[clamp(1.75rem,4vw,2.5rem)] font-normal mb-4">
-              What You&apos;ll Discover
-            </h2>
-            <p className="text-text-muted max-w-[500px] mx-auto">
-              Each day, a new piece of the puzzle delivered to your inbox
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-5">
-            {[
-              {
-                day: "Day 1",
-                title: "Why Does the Weather Give You Migraines?",
-                description:
-                  "Why barometric pressure changes affect your brain before you feel a single drop of rain",
-                icon: (
-                  <svg
-                    className="w-6 h-6"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={1.5}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"
-                    />
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
-                    />
-                  </svg>
-                ),
-              },
-              {
-                day: "Day 2",
-                title: "Barometric Pressure: The Silent Trigger",
-                description:
-                  "The fascinating neuroscience of how pressure changes trigger the migraine cascade",
-                icon: (
-                  <svg
-                    className="w-6 h-6"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={1.5}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"
-                    />
-                  </svg>
-                ),
-              },
-              {
-                day: "Day 3",
-                title: "The Lightning Connection (Yes, Really)",
-                description:
-                  "The surprising link between storms, lightning, and migraine attacks",
-                icon: (
-                  <svg
-                    className="w-6 h-6"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={1.5}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"
-                    />
-                  </svg>
-                ),
-              },
-              {
-                day: "Day 4",
-                title: "Temperature, Humidity, and the Heat Factor",
-                description:
-                  "How temperature swings and moisture levels compound your migraine risk",
-                icon: (
-                  <svg
-                    className="w-6 h-6"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={1.5}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z"
-                    />
-                  </svg>
-                ),
-              },
-              {
-                day: "Day 5",
-                title: "Weather-Proofing Your Life",
-                description:
-                  "Practical strategies to prepare for and minimize weather-triggered attacks",
-                icon: (
-                  <svg
-                    className="w-6 h-6"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={1.5}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                ),
-              },
-              {
-                day: "Day 6",
-                title: "The Smarter Way to Track Weather Triggers",
-                description:
-                  "How to identify your personal weather patterns and thresholds",
-                icon: (
-                  <svg
-                    className="w-6 h-6"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={1.5}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z"
-                    />
-                  </svg>
-                ),
-              },
-              {
-                day: "Day 7",
-                title: "Taking Control of Weather Triggers",
-                description:
-                  "Putting it all together with your personalized action plan",
-                icon: (
-                  <svg
-                    className="w-6 h-6"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={1.5}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                ),
-              },
-              {
-                day: "Bonus",
-                title: "Your Weather Sensitivity Profile",
-                description:
-                  "A self-assessment tool to identify your personal atmospheric triggers",
-                icon: (
-                  <svg
-                    className="w-6 h-6"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={1.5}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"
-                    />
-                  </svg>
-                ),
-              },
-            ].map((item, i) => (
-              <div
-                key={i}
-                className="flex gap-4 p-6 bg-white/[0.02] border border-white/5 rounded-2xl hover:bg-accent/5 hover:border-accent/20 transition-all group"
-              >
-                <div className="w-12 h-12 bg-gradient-to-br from-accent/20 to-coral/10 rounded-xl flex items-center justify-center shrink-0 text-accent group-hover:from-accent/30 group-hover:to-coral/20 transition-all">
-                  {item.icon}
+      <section id="lessons" aria-labelledby="lessons-title" className="relative z-10 scroll-mt-24 px-6 pb-16">
+        <div className="mx-auto max-w-[780px]">
+          <h2 id="lessons-title" className="mb-4 font-display text-3xl">The seven lessons</h2>
+          <p className="mb-6 text-text-muted">Each has one small exercise you can do with a notebook or a notes app.</p>
+          <div className="space-y-3">
+            {lessons.map((lesson, index) => (
+              <details key={lesson.title} open={index === 0} className="rounded-2xl border border-white/10 bg-white/[0.03]">
+                <summary className="cursor-pointer rounded-2xl px-5 py-4 font-display text-lg focus-visible:outline-2 focus-visible:outline-accent md:px-6">
+                  <span className="mr-3 font-sans text-xs font-semibold uppercase tracking-wider text-accent">Lesson {index + 1}</span>
+                  {lesson.title}
+                </summary>
+                <div className="space-y-4 border-t border-white/10 px-5 py-5 leading-relaxed text-text-muted md:px-6">
+                  {lesson.paras.map((paragraph) => <LessonParagraph key={paragraph} paragraph={paragraph} />)}
                 </div>
-                <div>
-                  <span className="text-xs font-semibold text-accent uppercase tracking-wider">
-                    {item.day}
-                  </span>
-                  <h3 className="font-display text-lg mt-1 mb-1">
-                    {item.title}
-                  </h3>
-                  <p className="text-sm text-text-muted">{item.description}</p>
-                </div>
-              </div>
+              </details>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Social Proof / Stats Section */}
-      <section className="py-20 relative z-10">
-        <div className="max-w-[900px] mx-auto px-6">
-          <div className="p-10 bg-gradient-to-br from-accent/10 to-coral/5 border border-accent/20 rounded-3xl">
-            <div className="grid md:grid-cols-3 gap-8 text-center">
-              <div>
-                <div className="font-display text-4xl text-accent-soft mb-2">
-                  73%
-                </div>
-                <p className="text-sm text-text-muted">
-                  of migraine sufferers report weather as a trigger
-                </p>
-              </div>
-              <div>
-                <div className="font-display text-4xl text-accent-soft mb-2">
-                  6-12hrs
-                </div>
-                <p className="text-sm text-text-muted">
-                  typical warning window before a weather-triggered attack
-                </p>
-              </div>
-              <div>
-                <div className="font-display text-4xl text-accent-soft mb-2">
-                  50%
-                </div>
-                <p className="text-sm text-text-muted">
-                  reduction in attacks possible with proper preparation
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Who This Is For Section */}
-      <section className="py-20 relative z-10">
-        <div className="max-w-[800px] mx-auto px-6">
-          <div className="text-center mb-12">
-            <h2 className="font-display text-[clamp(1.75rem,4vw,2.5rem)] font-normal mb-4">
-              This Course Is For You If...
-            </h2>
-          </div>
-
-          <div className="space-y-4">
-            {[
-              "You've noticed your migraines seem to follow weather patterns, but you're not sure why",
-              "Doctors have dismissed your weather sensitivity as \"just coincidence\"",
-              "You want to stop being blindsided by attacks and start anticipating them",
-              "You're tired of feeling like a human barometer with no explanation",
-              "You want science-backed knowledge, not pseudoscience or folk remedies",
-            ].map((item, i) => (
-              <div
-                key={i}
-                className="flex items-start gap-4 p-5 bg-white/[0.02] border border-white/5 rounded-xl"
-              >
-                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-accent to-coral flex items-center justify-center shrink-0 mt-0.5">
-                  <svg
-                    className="w-3.5 h-3.5 text-white"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    strokeWidth={3}
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M4.5 12.75l6 6 9-13.5"
-                    />
-                  </svg>
-                </div>
-                <p className="text-text-muted">{item}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Final CTA Section */}
-      <section className="py-20 relative z-10">
-        <div className="max-w-[600px] mx-auto px-6 text-center">
-          <h2 className="font-display text-[clamp(1.75rem,4vw,2.5rem)] font-normal mb-4">
-            Knowledge is Your{" "}
-            <span className="text-accent-soft italic">First Defense</span>
-          </h2>
-          <p className="text-text-muted mb-10">
-            You can&apos;t control the weather. But you can understand how it
-            affects you—and that changes everything.
+          <p className="mt-6 text-sm leading-relaxed text-text-muted">
+            This course is educational. A diary can show what happened together, but it can’t diagnose causes, predict migraine attacks, or replace individual medical care.
           </p>
-
-          {/* Secondary Form */}
-          <div className="p-8 bg-white/[0.03] border border-white/10 rounded-3xl backdrop-blur-sm">
-            <form
-              action="https://app.kit.com/forms/9019007/subscriptions"
-              method="post"
-              className="space-y-4"
-            >
-              <div>
-                <input
-                  type="email"
-                  name="email_address"
-                  placeholder="Enter your email"
-                  required
-                  className="w-full px-5 py-4 bg-white/5 border border-white/10 rounded-xl text-text placeholder:text-text-subtle focus:outline-none focus:border-accent/50 focus:bg-white/[0.07] transition-all"
-                />
-              </div>
-              <button
-                type="submit"
-                className="w-full px-8 py-4 bg-gradient-to-br from-accent to-[#8b5cf6] text-white font-semibold rounded-xl shadow-[0_4px_20px_rgba(167,139,250,0.4)] hover:-translate-y-[2px] hover:shadow-[0_8px_30px_rgba(167,139,250,0.5)] transition-all cursor-pointer"
-              >
-                Send Me Day 1 →
-              </button>
-              <p className="text-xs text-text-subtle">
-                Join thousands learning to predict and prepare.
-              </p>
-            </form>
-          </div>
         </div>
       </section>
 
-      {/* Trust Elements */}
-      <section className="pb-32 relative z-10">
-        <div className="max-w-[600px] mx-auto px-6 text-center">
-          <div className="flex flex-wrap items-center justify-center gap-6 text-text-subtle text-sm">
-            <span className="flex items-center gap-2">
-              <svg
-                className="w-4 h-4"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={1.5}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"
-                />
-              </svg>
-              100% Free
-            </span>
-            <span className="flex items-center gap-2">
-              <svg
-                className="w-4 h-4"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={1.5}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
-                />
-              </svg>
-              Delivered via Email
-            </span>
-            <span className="flex items-center gap-2">
-              <svg
-                className="w-4 h-4"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-                strokeWidth={1.5}
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M9.75 9.75l4.5 4.5m0-4.5l-4.5 4.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                />
-              </svg>
-              Unsubscribe Anytime
-            </span>
-          </div>
+      <section aria-labelledby="email-course-title" className="relative z-10 px-6 pb-28">
+        <div className="mx-auto max-w-[580px] rounded-3xl border border-white/10 bg-white/[0.03] p-6 text-center md:p-8">
+          <h2 id="email-course-title" className="mb-3 font-display text-2xl">Prefer to get the course by email?</h2>
+          <p className="mb-6 text-sm leading-relaxed text-text-muted">
+            Email delivery is currently paused. You can join the course list, or read every lesson above right now without sharing an email address.
+          </p>
+          <form action="https://app.kit.com/forms/9019007/subscriptions" method="post" className="space-y-4">
+            <label htmlFor="weather-course-email" className="sr-only">Email address</label>
+            <input id="weather-course-email" type="email" name="email_address" placeholder="Enter your email" autoComplete="email" required className="w-full rounded-xl border border-white/10 bg-white/5 px-5 py-4 text-text placeholder:text-text-subtle focus:outline-none focus:border-accent/50" />
+            <button type="submit" className="w-full cursor-pointer rounded-xl border border-accent/40 px-8 py-3 font-semibold text-accent-soft focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+              Join the course list
+            </button>
+            <p className="text-xs text-text-subtle">Free to join. Unsubscribe anytime.</p>
+          </form>
         </div>
       </section>
     </>
