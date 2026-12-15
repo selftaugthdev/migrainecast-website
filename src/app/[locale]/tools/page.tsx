@@ -18,6 +18,14 @@ export async function generateMetadata({
 
 const tools = [
   {
+    href: "/tools/pressure-journal",
+    title: "Pressure & Migraine Journal",
+    description: "Compare pressure readings on migraine and symptom-free days, using a worked example or your own private entries.",
+    badge: "Free worksheet",
+    badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
+    icon: <svg viewBox="0 0 24 24" className="h-6 w-6 fill-none stroke-current stroke-[1.5]" aria-hidden="true"><path d="M3 5v14h18M5 10l5 4 5-6 6 3" /></svg>,
+  },
+  {
     href: "/tools/weather-trigger-checker",
     title: "Weather Trigger Checker",
     description:
