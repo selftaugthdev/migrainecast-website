@@ -1,5 +1,17 @@
 import { supplementalPosts } from "./supplementalBlogPosts";
 
+export interface BlogEditorialMetadata {
+  /** ISO date (YYYY-MM-DD) of a real revision, not the initial publication. */
+  dateModified?: string;
+  author?: { name: string; type: "Person" | "Organization"; url?: string; role?: string };
+  /** Only disclose roles and review that actually took place. */
+  aiDisclosure?: string;
+  /** Public absolute URL or root-relative share image, defaults to the cover. */
+  socialImage?: string;
+  exactTitle?: boolean;
+  cta?: { heading: string; description: string; label: string };
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -9,6 +21,7 @@ export interface BlogPost {
   category: string;
   image?: string;
   imageAlt?: string;
+  editorial?: BlogEditorialMetadata;
 }
 
 // Blog posts - you can later migrate this to MDX files or a CMS
@@ -3105,52 +3118,57 @@ const posts: BlogPost[] = [
   },
   {
     slug: "weekend-migraines",
-    title: "Why Some People Get Weekend Migraines",
-    excerpt:
-      "If Saturday morning reliably brings a migraine even though nothing seems different about your day, the explanation usually isn't bad luck — it's a predictable cluster of routine changes that all land on the same 48 hours.",
+    title: "Weekend Migraines: Why Sleeping In Can Be a Clue",
+    excerpt: "Do weekends bring migraines? Compare sleep timing, caffeine, meals and symptom onset with a simple diary example, without guessing at a trigger.",
     date: "June 3, 2026",
     category: "Science",
+    image: "/hero-bg.jpg",
+    imageAlt: "",
+    editorial: {
+      dateModified: "2026-12-23",
+      author: { name: "Thierry De Belder", type: "Person", role: "creator of MigraineCast" },
+      aiDisclosure: "AI-assisted drafting; editorial review by the author before publication. No medical review is claimed.",
+      exactTitle: true,
+      cta: { heading: "Track the pattern", description: "Want to log migraine days and local weather in one place?", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>It's a specific, recognizable complaint: weekdays are fine, but Saturday — or sometimes Sunday — reliably brings a migraine, even though nothing about the day itself seems particularly stressful or unusual. This pattern is common enough that it has its own informal name, "weekend migraine," and it usually isn't one cause but several small routine shifts landing at once.</p>
-
-      <h2>The Weekend Migraine Pattern</h2>
-
-      <p>Weekends quietly change several things at once: sleep timing, caffeine timing, meal timing, activity level, and stress level, often all on the same day. None of these shifts is dramatic individually, but stacked together they can be enough to cross a threshold that any one of them alone wouldn't reach — the same trigger-stacking dynamic we cover in <a href="/blog/common-migraine-triggers">common migraine triggers</a>.</p>
-
-      <h2>Caffeine Withdrawal</h2>
-
-      <p>A weekday coffee routine followed by a later, skipped, or smaller weekend cup is one of the most common and most fixable pieces of this puzzle. Caffeine withdrawal headaches typically begin 12 to 24 hours after a missed or delayed dose, which lines up almost perfectly with a lazy Saturday morning following a normal Friday. We go through this mechanism in full in <a href="/blog/caffeine-and-migraines">can caffeine cause migraines</a>.</p>
-
-      <h2>Sleeping In Disrupts More Than It Fixes</h2>
-
-      <p>Sleeping significantly later than your weekday wake time, even when it feels like well-earned rest, shifts your circadian rhythm and is itself associated with migraine onset — oversleeping relative to your own baseline carries similar risk to sleep deprivation. We cover the full sleep-migraine relationship, including why both directions of disruption matter, in <a href="/blog/lack-of-sleep-migraine-trigger">can lack of sleep trigger migraines</a>.</p>
-
-      <h2>The Stress Letdown Effect</h2>
-
-      <p>For people whose week is genuinely stressful, the drop in cortisol once that stress resolves at week's end appears to act as its own trigger — the "letdown migraine" phenomenon. This explains why some people get hit specifically on the first day of relief rather than during the stressful days themselves, a mechanism we explore further in <a href="/blog/stress-causes-migraines">why stress causes migraines</a>.</p>
-
-      <h2>Skipped Routines: Meals, Hydration, Medication Timing</h2>
-
-      <p>Weekends also tend to loosen meal timing — a later or skipped breakfast, an irregular lunch — and hydration habits often slip when the day's structure is looser. If you take any preventive medication on a schedule, weekend routine changes are also a common point where doses get delayed or missed entirely, removing a layer of protection right when several other risk factors are stacking up.</p>
-
-      <h2>How to Keep Your Weekend Without the Crash</h2>
-
-      <p>The fix isn't sacrificing your weekend; it's keeping the few habits that matter most consistent even when the rest of the day is more relaxed. Waking within an hour of your usual weekday time, having your usual caffeine at roughly the usual time, eating breakfast at a reasonable hour, and keeping medication timing steady cover most of the risk without requiring you to give up sleeping in entirely or treating Saturday like a workday.</p>
-
-      <blockquote>
-        <p>Weekend triggers are mostly behavioral — but weather doesn't take weekends off either. MigraineCast tracks pressure trends every day so a Saturday storm doesn't catch you off guard on top of everything else. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Why do I always get a migraine on the weekend?</h3>
-      <p>It's usually a cluster of small routine changes landing together rather than one cause: caffeine withdrawal from a later or skipped morning coffee, sleeping in past your usual wake time, the stress "letdown" effect as a busy week ends, and looser meal and hydration timing. None of these alone is usually enough, but stacked on the same day they often cross the threshold.</p>
-
-      <h3>Does sleeping in cause weekend migraines?</h3>
-      <p>It's a significant contributor for many people. Oversleeping relative to your normal baseline disrupts circadian timing and is independently associated with migraine onset, similar to sleep deprivation. Waking within about an hour of your usual weekday time, even on days off, is one of the more effective single fixes for this specific pattern.</p>
-
-      <h3>How do I prevent weekend migraines without giving up sleeping in?</h3>
-      <p>Focus on the few habits that drive the most risk rather than the whole routine: keep wake time within about an hour of your weekday schedule, have caffeine at roughly your usual time even if you go back to bed afterward, eat breakfast reasonably early, and keep any scheduled medication on time. This preserves most of the weekend's relaxed feel while removing the biggest risk factors.</p>
+      <p>A migraine after sleeping in doesn't necessarily mean you slept too much. A later wake-up can also change when you eat, drink coffee and leave the house. The useful question is which differences keep showing up on the days you have an attack, and which also happen on days you feel well.</p>
+      <h2>Why can a weekend feel so different?</h2>
+      <p>Picture an ordinary Friday. The alarm goes off early, breakfast happens before work and the rest of the day follows a familiar rhythm. On Saturday, you wake when you feel like it. By the time you've eaten, your morning looks completely different.</p>
+      <p><a href="https://migrainetrust.org/live-with-migraine/self-management/migraine-and-sleep/">The Migraine Trust explains</a> that sleep and migraine have a two-way relationship: changes to sleep can accompany attacks, and migraine can disrupt sleep itself. Some people report attacks after sleeping longer or less than usual, or after a change in timing. It isn't a universal rule, and there isn't a single number of hours that identifies a trigger for everyone.</p>
+      <p>If you want more detail on the relationship, the <a href="/blog/lack-of-sleep-migraine-trigger">guide to sleep and migraine</a> covers both short nights and irregular sleep timing.</p>
+      <h2>Is it the extra sleep, or the later wake-up?</h2>
+      <p>Before blaming the lie-in, separate two observations. How long were you asleep? And when did you actually go to bed and wake up? For example, 11 pm to 7 am and 2 am to 10 am both represent eight hours in bed. The timing is different even though the duration is the same. Actual sleep may be shorter, so approximate times are fine if you don't know.</p>
+      <p>Also note when you first felt different. If you already felt unusually tired or unwell the previous evening, write that down rather than assuming sleep caused the next day's headache. The order of events doesn't prove what caused an attack.</p>
+      <h2>What else changes on a day off?</h2>
+      <p><a href="https://migrainecanada.org/why-does-my-migraine-feel-different-on-weekends-vs-weekdays/">Migraine Canada identifies</a> several routine changes that may play a part in weekend attacks. They are worth keeping separate in your notes:</p>
+      <ul>
+      <li>Your first coffee or tea: did the timing or amount differ? A delay can matter for some regular caffeine users. See the <a href="/blog/caffeine-and-migraines">caffeine guide</a> for context.</li>
+      <li>Breakfast and other meals: did they happen at your usual times?</li>
+      <li>Stress: a busy week followed by a quiet day may coincide with attacks for some people. This is often called a let-down pattern. It is not a reason to avoid relaxing.</li>
+      <li>Weather: note a noticeable weather change if you already have this information. It is one possible factor, not evidence that the weather caused that attack.</li>
+      </ul>
+      <p>You do not need to change all four things or avoid your normal weekend activities to keep a useful record.</p>
+      <h2>A practical weekend diary example</h2>
+      <p>Here is a fictional example, not someone’s actual medical record. The point is to compare days with and without symptoms. Copy the fields into a note or onto paper.</p>
+      <p>Friday: bed 11 pm, wake 7 am, about 8 hours in bed; coffee 7:30 am; breakfast 8 am; no headache noted.</p>
+      <p>Saturday: bed 2 am, wake 10 am, about 8 hours in bed; coffee 11 am; breakfast 11:30 am; headache began 1 pm.</p>
+      <p>Sunday: bed midnight, wake 8 am, about 8 hours in bed; coffee 8:30 am; breakfast 9 am; no headache noted.</p>
+      <p>All three nights show a similar interval in bed, but Saturday differs in several ways. You cannot tell from these three days whether the sleep schedule, the delayed coffee, something else or a combination was important. If you see these differences on subsequent weekends, you'll have something concrete to discuss with your healthcare professional.</p>
+      <p>Start with four entries: bedtime and wake time; first food or drink; first symptom or no symptoms noticed; anything clearly different about the day. Leave unknown fields blank or mark them unknown. A missed day is not automatically a headache-free day.</p>
+      <p><a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">The Migraine Trust's diary guidance</a> also recommends recording possible factors on symptom-free days and keeping the record manageable. If you want more help getting started, read <a href="/blog/how-to-track-migraine-triggers">how to track migraine triggers</a>.</p>
+      <h2>What if I keep waking with a migraine?</h2>
+      <p>Regularly waking with a headache is worth discussing with a healthcare professional. Migraine can begin during sleep, but other conditions can produce morning headaches too. Do not rely on a diary to diagnose yourself.</p>
+      <p>Seek emergency medical help for a sudden, extremely severe headache, new weakness or numbness, difficulty speaking, confusion, loss of vision, or a very high fever with a stiff neck. See <a href="https://www.nhs.uk/symptoms/headaches/">NHS headache guidance</a> for when to seek medical help.</p>
+      <p>You deserve to enjoy your days off. Start by observing your normal routine rather than deliberately restricting sleep or testing a suspected trigger. A diary is a tool for noticing patterns, not a scorecard for how well you managed your weekend.</p>
+      <p>Medical note: This article is for general educational information, not diagnosis or treatment. Talk with your healthcare professional about recurring or changing symptoms.</p>
+      <h2>Sources</h2>
+      <ul>
+      <li><a href="https://migrainetrust.org/live-with-migraine/self-management/migraine-and-sleep/">The Migraine Trust: Migraine and sleep</a></li>
+      <li><a href="https://migrainecanada.org/why-does-my-migraine-feel-different-on-weekends-vs-weekdays/">Migraine Canada: Why does my migraine feel different on weekends vs. weekdays?</a></li>
+      <li><a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">The Migraine Trust: Keeping a migraine diary</a></li>
+      <li><a href="https://www.nhs.uk/symptoms/headaches/">NHS: Headaches</a></li>
+      </ul>
     `,
   },
   {

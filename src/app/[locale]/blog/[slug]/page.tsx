@@ -1,10 +1,11 @@
+import { BlogConversionCTA } from "@/components/BlogConversionCTA";
 import { Background } from "@/components/Background";
 import { FoodWeatherTrackingCallout } from "@/components/FoodWeatherTrackingCallout";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPostBySlug, getAllPosts } from "@/lib/blog";
-import { BASE_URL, buildAlternates } from "@/lib/seo";
+import { BASE_URL, buildAlternates, localizedUrl, localesForPath } from "@/lib/seo";
 
 const ARTICLE_PROSE_CLASS = `prose prose-invert prose-lg max-w-none
               prose-headings:font-display prose-headings:font-normal prose-headings:text-[#292562]
@@ -17,6 +18,15 @@ const ARTICLE_PROSE_CLASS = `prose prose-invert prose-lg max-w-none
               prose-li:marker:text-accent/50
               prose-blockquote:border-accent prose-blockquote:bg-white/[0.02] prose-blockquote:py-1 prose-blockquote:px-6 prose-blockquote:rounded-r-lg prose-blockquote:not-italic
               prose-code:text-accent-soft prose-code:bg-white/5 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:before:content-none prose-code:after:content-none`;
+
+function seoImage(image: string) {
+  return new URL(image, BASE_URL).href;
+}
+
+function formatEditorialDate(value: string) {
+  return new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" })
+    .format(new Date(value));
+}
 
 interface Props {
   params: Promise<{ locale: string; slug: string }>;
@@ -39,10 +49,27 @@ export async function generateMetadata({ params }: Props) {
     };
   }
 
+  const path = `/blog/${slug}`;
+  const title = post.editorial?.exactTitle ? post.title : `${post.title} — MigraineCast Blog`;
+  const shareImage = seoImage(post.editorial?.socialImage ?? post.image ?? "/hero-bg.jpg");
   return {
-    title: `${post.title} — MigraineCast Blog`,
+    title,
     description: post.excerpt,
-    alternates: buildAlternates(`/blog/${slug}`, locale),
+    alternates: buildAlternates(path, locale),
+    ...(post.editorial ? {
+      openGraph: {
+        type: "article",
+        title,
+        description: post.excerpt,
+        url: localizedUrl(path, locale),
+        images: [{ url: shareImage }],
+        publishedTime: new Date(post.date).toISOString(),
+        ...(post.editorial.dateModified
+          ? { modifiedTime: new Date(post.editorial.dateModified).toISOString() }
+          : {}),
+      },
+      twitter: { card: "summary_large_image", title, description: post.excerpt, images: [shareImage] },
+    } : {}),
   };
 }
 
@@ -60,18 +87,42 @@ export default async function BlogPostPage({ params }: Props) {
   const intro = firstSection > 0 ? post.content.slice(0, firstSection) : null;
   const articleBody = intro ? post.content.slice(firstSection) : post.content;
 
+  const path = `/blog/${slug}`;
+  const canonicalLocale = localesForPath(path).includes(locale) ? locale : localesForPath(path)[0];
+  const canonical = localizedUrl(path, canonicalLocale);
+  const editorial = post.editorial;
+  const breadcrumbs = [
+    { name: "Home", url: localizedUrl("/", canonicalLocale) },
+    { name: "Blog", url: localizedUrl("/blog", canonicalLocale) },
+    { name: post.title, url: canonical },
+  ];
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: breadcrumbs.map(({ name, url }, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name,
+      item: url,
+    })),
+  };
   const articleSchema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": editorial ? "BlogPosting" : "Article",
     headline: post.title,
     description: post.excerpt,
     datePublished: new Date(post.date).toISOString(),
-    dateModified: new Date(post.date).toISOString(),
-    author: {
-      "@type": "Organization",
-      name: "MigraineCast",
-      url: BASE_URL,
-    },
+    ...(editorial?.dateModified ? { dateModified: new Date(editorial.dateModified).toISOString() } : {}),
+    ...(editorial ? {
+      "@id": `${canonical}#article`,
+      inLanguage: canonicalLocale,
+      image: [seoImage(post.image ?? "/hero-bg.jpg")],
+      ...(editorial.author ? { author: {
+        "@type": editorial.author.type,
+        name: editorial.author.name,
+        ...(editorial.author.url ? { url: editorial.author.url } : {}),
+      } } : {}),
+    } : { author: { "@type": "Organization", name: "MigraineCast", url: BASE_URL } }),
     publisher: {
       "@type": "Organization",
       name: "MigraineCast",
@@ -83,22 +134,41 @@ export default async function BlogPostPage({ params }: Props) {
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `${BASE_URL}/blog/${slug}`,
+      "@id": canonical,
     },
     articleSection: post.category,
   };
+
+  // Escape the HTML embed context even when a title contains "<".
+  const jsonLd = (value: object) => JSON.stringify(value).replace(/</g, "\\u003c");
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{ __html: jsonLd(articleSchema) }}
       />
+      {editorial && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }} />
+      )}
       <Background />
 
       <article className="pt-[140px] pb-20 relative z-10">
         <div className="max-w-[720px] mx-auto px-6">
-          {/* Back link */}
+          {editorial ? (
+            <nav aria-label="Breadcrumb" className="mb-12 text-sm text-text-muted">
+              <ol className="flex flex-wrap items-baseline gap-2">
+                {breadcrumbs.map(({ name, url }, index) => (
+                  <li key={url} className="flex items-baseline gap-2">
+                    {index > 0 && <span aria-hidden="true">/</span>}
+                    {index === breadcrumbs.length - 1
+                      ? <span aria-current="page">{name}</span>
+                      : <Link className="hover:underline" href={url}>{name}</Link>}
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          ) : (
           <Link
             href="/blog"
             className="inline-flex items-center gap-2 text-sm text-text-muted hover:text-accent-soft transition-colors mb-12 group"
@@ -111,6 +181,7 @@ export default async function BlogPostPage({ params }: Props) {
             </svg>
             Back to Blog
           </Link>
+          )}
 
           {/* Header */}
           <header className="mb-12">
@@ -125,6 +196,19 @@ export default async function BlogPostPage({ params }: Props) {
             <h1 className="font-display text-[clamp(2rem,4vw,3rem)] font-normal leading-tight mb-6">
               {post.title}
             </h1>
+
+            {editorial && (editorial.author || editorial.dateModified) && (
+              <div className="mb-4 flex flex-wrap gap-x-4 gap-y-1 text-sm text-text-muted">
+                {editorial.author && (
+                  <span>By {editorial.author.url ? (
+                    <Link href={editorial.author.url} className="hover:underline">{editorial.author.name}</Link>
+                  ) : editorial.author.name}{editorial.author.role ? `, ${editorial.author.role}` : ""}</span>
+                )}
+                {editorial.dateModified && (
+                  <span>Updated <time dateTime={editorial.dateModified}>{formatEditorialDate(editorial.dateModified)}</time></span>
+                )}
+              </div>
+            )}
 
             <p className="text-xl text-text-muted leading-relaxed">
               {post.excerpt}
@@ -155,19 +239,25 @@ export default async function BlogPostPage({ params }: Props) {
             <div className={ARTICLE_PROSE_CLASS} dangerouslySetInnerHTML={{ __html: articleBody }} />
           )}
 
+          {editorial?.aiDisclosure && (
+            <p className="mt-8 text-sm text-text-muted">{editorial.aiDisclosure}</p>
+          )}
+
+          {/* Article authors should not embed a separate App Store CTA in the body. */}
           {/* App CTA */}
           <section className="mt-16 overflow-hidden rounded-3xl border border-[#8b7cf6]/25 bg-gradient-to-br from-[#eeebff] via-[#e5e0ff] to-[#f4f1ff] px-6 py-10 sm:px-10 sm:py-12">
             <div className="grid items-center gap-8 sm:grid-cols-[minmax(0,1fr)_180px]">
               <div>
-                <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#6154d8]">Track the pattern</p>
-                <h2 className="mt-3 font-display text-3xl font-normal leading-tight text-[#292562]">Make your next appointment more useful.</h2>
-                <p className="mt-4 max-w-xl text-base leading-relaxed text-[#403b79]">Log attacks, symptoms, treatment response, and local weather in one place with MigraineCast.</p>
-                <a
-                  href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82"
+                <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#6154d8]">{editorial?.cta ? "MigraineCast for iPhone" : "Track the pattern"}</p>
+                <h2 className="mt-3 font-display text-3xl font-normal leading-tight text-[#292562]">{editorial?.cta?.heading ?? "Make your next appointment more useful."}</h2>
+                <p className="mt-4 max-w-xl text-base leading-relaxed text-[#403b79]">{editorial?.cta?.description ?? "Log attacks, symptoms, treatment response, and local weather in one place with MigraineCast."}</p>
+                <BlogConversionCTA
+                  slug={post.slug}
+                  locale={locale}
                   className="mt-6 inline-flex rounded-full bg-[#4b3cc4] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#392ca5]"
                 >
-                  Download MigraineCast
-                </a>
+                  {editorial?.cta?.label ?? "Download MigraineCast"}
+                </BlogConversionCTA>
               </div>
               <div className="mx-auto w-36 sm:w-44">
                 <Image

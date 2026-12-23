@@ -10,6 +10,7 @@ export function DownloadButton({
   children,
   eventName = "download_click",
   eventParams,
+  target = "_blank",
 }: {
   href: string;
   className: string;
@@ -17,6 +18,7 @@ export function DownloadButton({
   children: ReactNode;
   eventName?: string;
   eventParams?: Record<string, string | undefined>;
+  target?: "_blank" | "_self";
 }) {
   function handleClick() {
     trackEvent(eventName, {
@@ -29,8 +31,8 @@ export function DownloadButton({
   return (
     <a
       href={href}
-      target="_blank"
-      rel="noopener noreferrer"
+      target={target}
+      rel={target === "_blank" ? "noopener noreferrer" : undefined}
       className={className}
       onClick={handleClick}
     >
