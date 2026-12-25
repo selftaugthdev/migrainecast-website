@@ -11,7 +11,7 @@ export async function generateMetadata({
   return {
     title: "Free Migraine Tools | MigraineCast",
     description:
-      "Free tools for migraine sufferers. Check whether barometric pressure triggered your last migraine, understand your weather patterns, and take control of your attacks.",
+      "Free migraine tools to compare barometric pressure, weather patterns and your diary entries, explore possible associations, and prepare for conversations with your healthcare team.",
     alternates: buildAlternates("/tools", locale),
   };
 }
@@ -29,7 +29,7 @@ const tools = [
     href: "/tools/weather-trigger-checker",
     title: "Weather Trigger Checker",
     description:
-      "Enter your location and up to 5 migraine dates. We pull real barometric pressure data and show you exactly what the atmosphere was doing in the 48 hours before each attack.",
+      "Enter your location and up to 5 migraine dates to view historical barometric pressure readings in the 48 hours before each logged attack. Compare timing without assuming the weather caused the attack.",
     badge: "Available now",
     badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
     icon: (
@@ -43,7 +43,7 @@ const tools = [
     href: "/tools/pressure-threshold-estimator",
     title: "Personal Pressure Threshold Estimator",
     description:
-      "Find out whether you're sensitive to small pressure drops (3–5 hPa) or only big ones (10+ hPa) — and what that means for your forecast window.",
+      "Explore possible associations between your logged attacks and different pressure changes (3–5 hPa or 10+ hPa, for example). An estimate does not establish a personal trigger or predict an attack.",
     badge: "Available now",
     badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
     icon: (
@@ -56,7 +56,7 @@ const tools = [
     href: "/tools/migraine-season-calendar",
     title: "Migraine Season Calendar",
     description:
-      "See which months historically carry the most storm activity and pressure volatility in your city — so you can plan ahead for your highest-risk seasons.",
+      "See which months historically have more storm activity and pressure variation in your city. Use these weather trends as context for your own diary, not as a measure of migraine risk.",
     badge: "Available now",
     badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
     icon: (
@@ -72,7 +72,7 @@ const tools = [
     href: "/tools/trigger-pattern-analyzer",
     title: "Trigger Pattern Analyzer",
     description:
-      "Log your migraine days along with sleep, stress, and lifestyle factors, and let us find patterns you might have missed — clusters around weather, sleep, hormones, and more.",
+      "Log migraine days and factors such as sleep, stress, weather, or hormones to explore patterns in your entries. An association is not evidence that a factor caused an attack.",
     badge: "Available now",
     badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
     icon: (
@@ -85,7 +85,7 @@ const tools = [
     href: "/tools/medication-effectiveness-calculator",
     title: "Medication Effectiveness Calculator",
     description:
-      "Score how well your acute migraine medication really works with the validated mTOQ-4 questionnaire — and find out if your usage frequency puts you at risk of medication overuse headache.",
+      "Use the mTOQ-4 questionnaire to reflect on your acute migraine medication experience and review usage frequency for possible signs of medication overuse. Discuss the results with your healthcare professional.",
     badge: "Available now",
     badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
     icon: (
@@ -125,7 +125,10 @@ export default function ToolsPage() {
             Tools for migraine sufferers
           </h1>
           <p className="text-lg text-text-muted leading-relaxed">
-            Free, no-signup tools to help you understand your triggers, read the weather like a neurologist, and stop being blindsided by attacks.
+            Free, no-signup tools to help you compare your migraine diary with weather and daily context, explore possible patterns, and prepare questions for your healthcare team.
+          </p>
+          <p className="mt-3 text-sm text-text-muted leading-relaxed">
+            These tools are for education and tracking, not diagnosis, treatment decisions, or certain migraine prediction.
           </p>
         </div>
 
@@ -174,10 +177,10 @@ export default function ToolsPage() {
         {/* CTA */}
         <div className="glass-card rounded-2xl p-8 md:p-10 text-center">
           <h2 className="font-display text-2xl md:text-3xl text-text mb-4">
-            Want daily weather forecasts for your migraines?
+            Want weather forecasts and your migraine diary in one place?
           </h2>
           <p className="text-text-muted leading-relaxed mb-8 max-w-lg mx-auto">
-            These tools give you historical insights. MigraineCast gives you daily forecasts, personal pattern tracking, and 48-hour alerts — all specific to your location and trigger profile.
+            MigraineCast combines local weather forecasts, diary entries, personal risk estimates and optional pressure alerts. Weather changes and risk estimates cannot tell you whether an attack will happen.
           </p>
           <a
             href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82"

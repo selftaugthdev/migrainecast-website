@@ -2591,87 +2591,87 @@ const posts: BlogPost[] = [
   },
   {
     slug: "migraine-diary-app",
-    title: "What to Look For in a Migraine Diary App (And Why Most Fall Short)",
+    title: "What to Look For in a Migraine Diary App",
     excerpt:
-      "A migraine diary app is only as useful as the data it captures automatically. Here's what separates apps that help you understand your pattern from ones that just add another logging task to your list.",
+      "A useful migraine diary app makes it easy to log attacks, compare weather and daily context, and review patterns to discuss with your healthcare team.",
     date: "May 5, 2026",
     category: "Tips",
     content: `
-      <p>Your <a href="/blog/prepare-for-neurology-appointment">neurologist</a> told you to keep a migraine diary. You downloaded an app, logged diligently for three weeks, and then quietly stopped. Maybe it felt like too much work when you were already feeling awful. Maybe you weren't sure what to do with the data. Maybe the app just wasn't useful enough to bother with.</p>
+      <p>Your <a href="/blog/prepare-for-neurology-appointment">neurologist</a> suggested keeping a migraine diary. You tried an app but stopped after a few weeks. Maybe it felt like too much work when you were already feeling awful, or you weren't sure what to do with the data.</p>
 
-      <p>This is the standard migraine diary experience for most people, and it's not a personal failing — it's a product design problem. Here's what a genuinely useful migraine diary app needs to do, and where most of them fall short.</p>
+      <p>A useful diary should fit your routine rather than become another burden. Here are features worth looking for when you choose a migraine diary app, especially if you think the weather may play a role in your attacks.</p>
 
-      <h2>The Core Problem With Most Migraine Diary Apps</h2>
+      <h2>Making Migraine Diary Logging Easier</h2>
 
-      <p>Most migraine diary apps are glorified logging forms. They ask you to fill in fields about your pain level, symptoms, potential triggers, medications taken — all of which you have to enter manually, usually when you're already in pain and would rather be lying in a dark room. The more fields they ask for, the more quickly users abandon them.</p>
+      <p>Recording attack timing, severity, symptoms and medication can help you describe your experiences. If completing a long form is difficult during an attack, a simpler diary may be easier to keep using.</p>
 
-      <p>But even the apps that manage to make logging simple fail on the more fundamental problem: they only capture what you manually enter, which means they miss the single most valuable category of migraine data — what was happening in your environment that you couldn't directly observe.</p>
+      <p>Some apps also bring in weather data, so you can compare environmental changes with the information you enter yourself. A pressure change can be worth looking at, but it does not necessarily mean it triggered a migraine.</p>
 
-      <p>You can't manually log the barometric pressure drop that started 18 hours before your headache. You didn't notice the 8-millibar pressure change overnight. But a well-built migraine app could capture that automatically, and correlate it with your attack history without you doing anything extra.</p>
+      <p>For example, if pressure fell overnight, you could compare its timing with your symptom notes and with a day you felt well. Automatic weather data can save you the work of looking up each reading manually.</p>
 
       <h2>What a Good Migraine App Actually Captures</h2>
 
       <h3>Automatic Environmental Data</h3>
 
-      <p>The most significant upgrade a migraine app can offer over a paper diary is automatic capture of environmental factors. Barometric pressure is the most important of these — it's both one of the most researched migraine triggers and one that's impossible to track manually with any useful granularity. A good migraine app should log pressure readings at your location continuously, not just when you open the app.</p>
+      <p>If you suspect weather is relevant to your migraines, look for a diary that includes local barometric pressure and weather trends. This can add useful context alongside symptoms, sleep, stress and other observations. Weather-related migraine patterns vary from person to person.</p>
 
-      <p>Temperature, humidity, and weather event data add further context. These variables don't need to be entered by you — they should be pulled from weather APIs and matched to your attack timestamps automatically.</p>
+      <p>Temperature and humidity can add further context. A weather forecast shows expected conditions in your area; it does not measure your body's response or establish why an attack occurred.</p>
 
       <h3>Minimal Friction Logging</h3>
 
-      <p>When a migraine is building or in full swing, you should be able to log it in under 10 seconds. The minimum useful data point is a timestamp and a severity rating. Everything else — aura, symptoms, location, medication — is valuable to add when you're able to, but shouldn't be required to complete the log. Apps that present you with a form of 15 fields when you have a pounding headache will get abandoned.</p>
+      <p>During an attack, start with a short note if you are comfortable doing so: when symptoms began and how severe they felt. Add other details such as aura, symptoms, medication, and duration when you feel able. Talk with your doctor about which details are most useful for your care.</p>
 
       <h3>Pattern Analysis Over Time</h3>
 
-      <p>Individual attacks are data points. What you actually need is the pattern across dozens of them. A useful app should surface: which environmental conditions consistently precede your attacks, how many attacks per month you've had over the last three months, whether frequency is trending up or down, and what your personal pressure threshold looks like based on your history.</p>
+      <p>A useful app can help you review attack frequency, severity, and possible associations with environmental changes or daily habits. Include days without symptoms as well as migraine days when reviewing possible patterns.</p>
 
-      <p>This analysis is what turns a log into an insight. If you can see that 80% of your attacks in the last quarter occurred within 48 hours of a barometric pressure drop above a certain rate — that's actionable information. A log of dates and severity ratings without analysis is much less useful.</p>
+      <p>Here is a fictional example: a diary records five attacks, four following a pressure drop. If pressure also dropped on many days without attacks, the apparent pattern might be weaker than it first seems. Compare both types of days and other factors before drawing conclusions. Even a recurring association does not establish cause.</p>
 
       <h3>Forward-Looking Forecasting</h3>
 
-      <p>A migraine diary documents the past. A better tool uses your past data to inform the future. If you know your personal trigger thresholds, and you can see the barometric pressure forecast for the next 48 hours, you can anticipate a higher-risk window and act on it — rather than just discovering the correlation after the fact.</p>
+      <p>A migraine diary documents the past. A weather-aware app can also show upcoming changes in local pressure, while a personal risk estimate may include factors from your diary and available health data. These are separate pieces of information.</p>
 
-      <p>This is the difference between a diary and a decision-support tool. Both have value, but one is fundamentally more useful for prevention.</p>
+      <p>Use a forecast as context for making plans, not as a prediction that a migraine will or won't occur. It cannot determine when to change medication or treatment; discuss those decisions with your healthcare professional.</p>
 
       <h3>Shareable Reports for Your Doctor</h3>
 
-      <p>One of the most consistently underused features in migraine apps is the ability to generate a report for a medical appointment. Your neurologist can work with three months of structured data that shows attack frequency, severity, and environmental context far more effectively than they can work with "I've been getting a lot of migraines lately." Good apps should make this export easy, in a format that's actually readable in a clinical context.</p>
+      <p>A structured report can help you discuss attack frequency, severity, timing and other recorded details at a medical appointment. Look for an export that is easy to review, and ask your healthcare professional which information would help them most.</p>
 
       <h2>What MigraineCast Is Built For</h2>
 
-      <p>MigraineCast is built specifically around the insight that the most valuable migraine data is the environmental data you can't collect yourself. Barometric pressure is tracked continuously at your location without any action on your part. When you log a migraine — which takes a few taps — the pressure history around that attack is already captured.</p>
+      <p>MigraineCast brings your local weather forecast and migraine diary together. See local pressure, temperature and humidity trends, log attack details when you are able, and review weather context alongside your recorded migraine history.</p>
 
-      <p>Over time, the app identifies your personal patterns: your pressure threshold, the typical lag time between a pressure change and when your attacks tend to start, which types of weather events are most reliably associated with your attacks. From there, it gives you a forward-looking risk forecast based on your specific history, not generic population averages.</p>
+      <p>Daily check-ins can add sleep, stress and other context, including days when you feel well. The app displays weather risk separately from a more personal risk estimate and offers customizable pressure alerts based on local forecast changes. These estimates and alerts cannot tell you whether or when an attack will occur.</p>
 
-      <p>The Insights tab gives you a visual view of your attack history overlaid with pressure data. The Download Report function generates a structured summary you can bring to your next appointment without having to reconstruct anything from memory.</p>
+      <p>The Insights tab helps you review your attack history, and optional Premium PDF reports provide a summary you can bring to a healthcare appointment. You can also try our free <a href="/tools/pressure-journal">Pressure &amp; Migraine Journal</a> to compare readings on migraine and symptom-free days without creating an account.</p>
 
       <h2>What to Actually Look For When Choosing an App</h2>
 
-      <p>If you're evaluating migraine diary apps, prioritize these features over aesthetics:</p>
+      <p>If you are evaluating migraine diary apps, consider these features and choose a tool that suits your needs:</p>
 
       <ul>
-        <li><strong>Automatic weather/pressure tracking:</strong> If the app doesn't pull environmental data automatically, you're missing the most valuable correlation</li>
-        <li><strong>Quick logging:</strong> One tap to start a log, optional fields to add detail — not a mandatory 10-field form</li>
-        <li><strong>Pattern analysis:</strong> Visualizations or summaries that show you what conditions precede your attacks</li>
-        <li><strong>Forecasting:</strong> Forward-looking risk based on upcoming weather conditions and your history</li>
-        <li><strong>Export or report generation:</strong> Something useful to show your doctor</li>
-        <li><strong>Longevity of data:</strong> Three months of data is where patterns become meaningful — the app needs to store and present historical data clearly</li>
+        <li><strong>Weather and pressure data:</strong> Local readings and forecasts for context, if weather is relevant to you</li>
+        <li><strong>Quick logging:</strong> A short first entry with optional fields for more detail later</li>
+        <li><strong>Pattern review:</strong> Visualizations or summaries that let you compare days with and without symptoms</li>
+        <li><strong>Forecasting:</strong> Clear separation of weather conditions and any personal risk estimates</li>
+        <li><strong>Export or report generation:</strong> A readable summary to discuss with your doctor</li>
+        <li><strong>Longer-term history:</strong> Records you can review over time, including incomplete entries</li>
       </ul>
 
       <blockquote>
-        <p><a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">MigraineCast is free on iOS</a> — start logging and let the app build your environmental picture automatically while you focus on managing your attacks.</p>
+        <p><a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">MigraineCast is free to download on iPhone</a>, with optional paid features. Explore your diary and weather trends in one place. MigraineCast is a tracking and wellness tool, not a medical diagnosis or treatment.</p>
       </blockquote>
 
       <h2>Frequently Asked Questions</h2>
 
       <h3>What is the best migraine diary app?</h3>
-      <p>The best migraine diary app automatically tracks environmental data (especially barometric pressure) without requiring manual entry, allows attack logging in under 10 seconds, surfaces patterns over time through visual analysis, generates reports you can share with a doctor, and provides forward-looking risk forecasts rather than just documenting the past. MigraineCast is built specifically around these requirements, with continuous pressure tracking and personalized forecasting at its core.</p>
+      <p>The best app is the one you can use consistently and that captures the information you and your healthcare professional find helpful. MigraineCast is one option if you want to review weather and daily observations alongside your migraine diary.</p>
 
       <h3>Does MigraineCast track barometric pressure automatically?</h3>
-      <p>Yes. MigraineCast continuously monitors barometric pressure at your location in the background — you don't need to open the app for this to happen. When you log a migraine, the pressure history around that attack is already captured and correlated with your attack data automatically. Over time this builds a personal picture of how pressure changes relate to your specific attacks.</p>
+      <p>MigraineCast displays local barometric pressure trends and forecasts alongside your migraine diary when location and weather data are available. You can set pressure-level alerts, and use your logged history to explore possible associations. It does not measure how your individual body responds to pressure.</p>
 
       <h3>How do I use a migraine diary to show my doctor?</h3>
-      <p>Track consistently for at least 3 months, logging attack date, time, severity, and duration at minimum. In MigraineCast, use the Download Report function in the Insights tab to generate a structured summary of your attack history alongside the weather and pressure conditions that preceded each one. Bring this to your appointment — a structured 90-day report with environmental context is significantly more useful to a neurologist than verbal descriptions or a screenshot of individual log entries.</p>
+      <p>Record the date, approximate onset time, severity and duration of attacks when you are able. Include any other context your doctor recommends, and ask how long to track. MigraineCast offers optional Premium PDF reports to review with your healthcare professional. Bring any records you have, even if they are incomplete.</p>
     `,
   },
   {

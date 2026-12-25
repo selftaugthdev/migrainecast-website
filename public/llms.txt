@@ -121,7 +121,7 @@ All articles are at https://www.migrainecast.app/blog/[slug]
 ### Tracking & Working With Your Doctor
 - [Why Tracking Your Migraines Actually Matters](https://www.migrainecast.app/blog/tracking-migraine-patterns)
 - [How to Track Migraine Triggers: A Practical System That Actually Works](https://www.migrainecast.app/blog/how-to-track-migraine-triggers)
-- [What to Look For in a Migraine Diary App (And Why Most Fall Short)](https://www.migrainecast.app/blog/migraine-diary-app)
+- [What to Look For in a Migraine Diary App](https://www.migrainecast.app/blog/migraine-diary-app)
 - [How to Talk to Your Doctor About Weather-Triggered Migraines (And What Data to Bring)](https://www.migrainecast.app/blog/talking-to-your-doctor)
 
 ## Frequently Asked Questions About MigraineCast
