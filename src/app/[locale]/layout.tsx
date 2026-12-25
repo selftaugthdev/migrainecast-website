@@ -51,6 +51,7 @@ export async function generateMetadata({
     alternates: buildAlternates("/", locale),
     other: {
       "p:domain_verify": "1439b662c00f008684d4bff95ea6b719",
+      "tablif-site-verification": "34c035eebcc5477e9218fdab55551d2c",
     },
     openGraph: {
       title: t("metadataTitle"),
