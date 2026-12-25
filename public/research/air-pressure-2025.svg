@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Air-pressure swings across 16 selected cities in 2025</title>
+  <desc id="desc">A horizontal bar chart comparing the 90th percentile absolute 24-hour sea-level pressure change. Boston is 14.6 hPa and Miami is 3.6 hPa.</desc>
+  <rect width="1200" height="630" fill="#080c1e"/>
+  <text x="70" y="66" fill="#eef0ff" font-family="Arial,sans-serif" font-size="30" font-weight="700">Air-pressure swings varied fourfold</text>
+  <text x="70" y="101" fill="#a3b0f8" font-family="Arial,sans-serif" font-size="19">P90 absolute 24-hour change · 16 selected cities · 2025 UTC</text>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#8b96c8">
+    <text x="250" y="142">0 hPa</text><text x="460" y="142">5</text><text x="670" y="142">10</text><text x="880" y="142">15</text>
+  </g>
+  <g stroke="#2b3562" stroke-width="1"><path d="M250 150V575M460 150V575M670 150V575M880 150V575"/></g>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#eef0ff">
+    <text x="70" y="177">Boston</text><text x="70" y="202">Minneapolis</text><text x="70" y="227">Chicago</text><text x="70" y="252">New York</text>
+    <text x="70" y="277">Denver</text><text x="70" y="302">London</text><text x="70" y="327">Vancouver</text><text x="70" y="352">Amsterdam</text>
+    <text x="70" y="377">Seattle</text><text x="70" y="402">Brussels (Uccle)</text><text x="70" y="427">Dallas</text><text x="70" y="452">Madrid</text>
+    <text x="70" y="477">San Francisco</text><text x="70" y="502">Phoenix</text><text x="70" y="527">Los Angeles</text><text x="70" y="552">Miami</text>
+  </g>
+  <g fill="#7b8ef4">
+    <rect x="250" y="163" width="613" height="14" rx="7"/><rect x="250" y="188" width="596" height="14" rx="7"/><rect x="250" y="213" width="580" height="14" rx="7"/><rect x="250" y="238" width="567" height="14" rx="7"/>
+    <rect x="250" y="263" width="550" height="14" rx="7"/><rect x="250" y="288" width="487" height="14" rx="7"/><rect x="250" y="313" width="458" height="14" rx="7"/><rect x="250" y="338" width="449" height="14" rx="7"/>
+    <rect x="250" y="363" width="433" height="14" rx="7"/><rect x="250" y="388" width="424" height="14" rx="7"/><rect x="250" y="413" width="424" height="14" rx="7"/><rect x="250" y="438" width="290" height="14" rx="7"/>
+    <rect x="250" y="463" width="231" height="14" rx="7"/><rect x="250" y="488" width="214" height="14" rx="7"/><rect x="250" y="513" width="176" height="14" rx="7"/><rect x="250" y="538" width="151" height="14" rx="7"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="16" fill="#eef0ff"><text x="875" y="176">14.6</text><text x="413" y="551">3.6</text></g>
+  <text x="70" y="606" fill="#8b96c8" font-family="Arial,sans-serif" font-size="14">GHCNh v1 mean sea-level pressure · descriptive weather-data analysis, not a clinical study</text>
+</svg>

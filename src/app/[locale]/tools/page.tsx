@@ -174,6 +174,13 @@ export default function ToolsPage() {
           ))}
         </div>
 
+        <div className="glass-card rounded-2xl p-7 mb-20">
+          <p className="text-xs font-semibold tracking-[0.12em] uppercase text-accent mb-3">Research</p>
+          <h2 className="font-display text-2xl text-text mb-2">Air-pressure swings across 16 cities in 2025</h2>
+          <p className="text-sm text-text-muted leading-relaxed mb-4 max-w-2xl">See the method, full comparison table, source notes, and downloadable chart behind this descriptive weather-data analysis.</p>
+          <Link href="/research/air-pressure-2025" className="text-sm font-medium text-accent-soft hover:text-accent">Read the research page →</Link>
+        </div>
+
         {/* CTA */}
         <div className="glass-card rounded-2xl p-8 md:p-10 text-center">
           <h2 className="font-display text-2xl md:text-3xl text-text mb-4">

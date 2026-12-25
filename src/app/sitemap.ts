@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/agents", changeFrequency: "monthly", priority: 0.6 },
     { path: "/tools", changeFrequency: "monthly", priority: 0.8 },
     { path: "/tools/pressure-journal", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/research/air-pressure-2025", changeFrequency: "yearly", priority: 0.7 },
     { path: "/tools/weather-trigger-checker", changeFrequency: "monthly", priority: 0.8 },
     { path: "/tools/pressure-threshold-estimator", changeFrequency: "monthly", priority: 0.8 },
     { path: "/tools/trigger-pattern-analyzer", changeFrequency: "monthly", priority: 0.8 },
