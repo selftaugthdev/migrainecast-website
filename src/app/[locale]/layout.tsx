@@ -52,6 +52,7 @@ export async function generateMetadata({
     other: {
       "p:domain_verify": "1439b662c00f008684d4bff95ea6b719",
       "tablif-site-verification": "34c035eebcc5477e9218fdab55551d2c",
+      "msvalidate.01": "73AF35AF7F40F01BB7730F61D2ADF8F6",
     },
     openGraph: {
       title: t("metadataTitle"),
