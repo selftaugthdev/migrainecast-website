@@ -28,6 +28,62 @@ export interface BlogPost {
 const posts: BlogPost[] = [
   ...supplementalPosts,
   {
+    slug: "how-to-log-a-migraine-when-you-wake-up-with-it",
+    title: "Woke Up With a Migraine? How to Log It",
+    excerpt: "Woke up with a migraine and don't know when it started? Use three simple time labels and a practical diary example without guessing the onset.",
+    date: "December 25, 2026",
+    category: "Tracking & Treatment",
+    image: "/images/blog/migraine-waking-onset-unknown.jpg",
+    imageAlt: "Illustrated timeline showing no head pain noticed at 11 PM, pain present at 7 AM and the exact onset unknown.",
+    editorial: {
+      exactTitle: true,
+      cta: { heading: "Want to compare your migraine days with the weather?", description: "Track migraine days and local weather in MigraineCast.", label: "Download MigraineCast free for iPhone" },
+    },
+    content: `
+      <p>You wake up, open your eyes and realise the migraine is already there. If you don't know when it began, log the time you first noticed the symptoms and mark the actual onset as unknown. You can still keep a useful record without inventing a time.</p>
+      <p>The difference matters when you later look at sleep, weather changes or how long the pain lasted. An entry that says “started at 7 AM” looks much more certain than “already in pain when I woke at 7 AM.” Those are different observations.</p>
+      <h2>Why is a morning migraine difficult to log?</h2>
+      <p>A diary is meant to help you describe what happened, not to make you reconstruct an entire night while feeling awful. Sometimes you remember going to bed without head pain, then wake with symptoms. Other times a headache wakes you up, or you notice a mild symptom during the night that gets worse by morning.</p>
+      <p>Migraine can involve several phases, and symptoms such as tiredness or nausea may appear before the headache. Not everyone experiences the same phases. The Migraine Trust explains this in its <a href="https://migrainetrust.org/understand-migraine/stages-of-a-migraine-attack/">guide to the stages of a migraine attack</a>. In your own diary, keep the first symptom you remember separate from the first head pain you noticed.</p>
+      <h2>What time should you enter?</h2>
+      <p>Try these three labels. You can use them in a notebook, a phone note or a diary app.</p>
+      <p>Known onset: you were awake and noticed the symptom beginning. Record the time or your best estimate, and name the symptom.</p>
+      <p>First noticed: you woke with pain or realised it was already happening. Write the time you noticed it, rather than saying it began then.</p>
+      <p>Onset unknown: you have no reliable time. If the diary requires a time field, use the earliest observation you can remember and add a note that explicitly says it is not the exact start.</p>
+      <p>If you last noticed no head pain at bedtime, that is another useful observation. It doesn't tell you whether subtler symptoms were already present. The aim is to record the boundaries of what you know, not to create a precise overnight timeline.</p>
+      <h2>Three examples of what to write</h2>
+      <p>Example 1: You went to bed without head pain at 11 PM and woke at 7 AM with moderate pain and light sensitivity.</p>
+      <p>Diary: “No head pain noticed at 11 PM. Woke at 7 AM with moderate head pain and light sensitivity. Exact onset unknown.”</p>
+      <p>Example 2: You woke at 3 AM and realised the headache was already there. You fell back asleep, then still had pain at 7 AM.</p>
+      <p>Diary: “Pain first noticed at 3 AM, already present on waking. Still present at 7 AM. Exact onset unknown.” Don't count those two observations as two attacks simply because you wrote two times.</p>
+      <p>Example 3: You remember feeling unusually nauseated before bed, but there was no head pain. In the morning, pain was present.</p>
+      <p>Diary: “Unusual nausea at about 10 PM. Woke with head pain at 6:30 AM. Exact head-pain onset unknown.” This lets you discuss the earlier nausea without assuming that it was definitely part of the migraine.</p>
+      <h2>How long did it last if you don't know when it began?</h2>
+      <p>Record when the head pain eases, if you can. For example, if pain was already present at 7 AM and you notice that it has eased at 1 PM, you can document both times. You observed pain across a six-hour window; the true duration may have been longer, and you may not know whether symptoms fluctuated in between. Do not enter six hours as a verified total duration.</p>
+      <p>If fatigue or sensitivity continues after the pain eases, record that separately. Our guide to <a href="/blog/how-to-log-when-a-migraine-ends-if-the-pain-and-fatigue-stop-at-different-times">logging recovery when pain and fatigue end at different times</a> can help.</p>
+      <h2>A quick diary note you can copy</h2>
+      <p>Date:</p>
+      <p>Woke at:</p>
+      <p>First symptom noticed (time + description):</p>
+      <p>Last time no head pain was noticed (if remembered):</p>
+      <p>Head-pain onset: exact / estimated / unknown</p>
+      <p>Pain severity and other symptoms:</p>
+      <p>Medication taken and time, if any:</p>
+      <p>Pain eased at / recovery noticed at:</p>
+      <p>One thing the symptoms interrupted:</p>
+      <p>You don't have to complete every line during an attack. A note saying “7 AM, woke with pain, onset unknown” is a useful start. Later, fill in what you remember. <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">The Migraine Trust's symptom diary</a> also encourages recording severity, other symptoms, medication and whether it helped; <a href="https://www.informedhealth.org/pdf/migraene/tagebuch_migraene_en.pdf">IQWiG's printable diary</a> allows broad time-of-day categories instead of an exact timestamp.</p>
+      <h2>What can you learn from several mornings?</h2>
+      <p>After a few weeks, look for repeated observations rather than assuming a cause. Did you frequently wake with symptoms? Did this also happen after your normal sleep schedule, or mostly after a changed routine? Compare mornings without symptoms, too. If you suspect sleep timing, see our guide to <a href="/blog/waking-up-with-migraine-after-sleeping-in-how-to-compare-bedtime-wake-time-and-breakfast">comparing bedtime, wake time and breakfast</a>. For your next healthcare appointment, our <a href="/blog/how-to-turn-a-month-of-migraine-notes-into-a-one-page-summary-for-your-clinician">one-page summary guide</a> can help you condense the entries.</p>
+      <p>Repeated or worsening headaches, or a substantial change in your usual pattern, are reasons to discuss symptoms with a healthcare professional. Seek emergency help if a headache is suddenly extremely severe, or is accompanied by new weakness, speech difficulty, confusion, loss of vision, or high fever with a stiff neck. Do not wait to finish a diary entry in an emergency.</p>
+      <h2>Sources</h2>
+      <p>The Migraine Trust: Keeping a migraine diary: <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/</a></p>
+      <p>The Migraine Trust: Stages of a migraine attack: <a href="https://migrainetrust.org/understand-migraine/stages-of-a-migraine-attack/">https://migrainetrust.org/understand-migraine/stages-of-a-migraine-attack/</a></p>
+      <p>IQWiG: Migraine diary: <a href="https://www.informedhealth.org/pdf/migraene/tagebuch_migraene_en.pdf">https://www.informedhealth.org/pdf/migraene/tagebuch_migraene_en.pdf</a></p>
+      <p>NHS: Headaches: <a href="https://www.nhs.uk/symptoms/headaches/">https://www.nhs.uk/symptoms/headaches/</a></p>
+      <p>This article is educational and is not a diagnosis or individual medical advice.</p>
+    `,
+  },
+  {
     slug: "48-hour-warning-window",
     title: "The 48-Hour Warning Window: How to Read the Weather Forecast Like a Neurologist",
     excerpt:
@@ -3126,8 +3182,6 @@ const posts: BlogPost[] = [
     imageAlt: "",
     editorial: {
       dateModified: "2026-12-23",
-      author: { name: "Thierry De Belder", type: "Person", role: "creator of MigraineCast" },
-      aiDisclosure: "AI-assisted drafting; editorial review by the author before publication. No medical review is claimed.",
       exactTitle: true,
       cta: { heading: "Track the pattern", description: "Want to log migraine days and local weather in one place?", label: "Download MigraineCast free for iPhone" },
     },

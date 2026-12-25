@@ -115,8 +115,6 @@ const missingDaysRevision: Partial<BlogPost> = {
   imageAlt: "Two paper calendar pages with differently marked and blank squares beside a pen.",
   editorial: {
     dateModified: "2026-12-24",
-    author: { name: "Thierry De Belder", type: "Person", role: "creator of MigraineCast" },
-    aiDisclosure: "Written with AI assistance; not medically reviewed.",
     exactTitle: true,
     cta: { heading: "Track migraine days and local weather in MigraineCast", description: "Keep both in one place.", label: "Download free for iPhone" },
   },
