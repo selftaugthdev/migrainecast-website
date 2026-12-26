@@ -9,6 +9,8 @@ export interface BlogEditorialMetadata {
   /** Public absolute URL or root-relative share image, defaults to the cover. */
   socialImage?: string;
   exactTitle?: boolean;
+  /** Keep text-bearing infographic artwork fully visible. */
+  uncroppedImage?: boolean;
   cta?: { heading: string; description: string; label: string };
 }
 
@@ -3128,48 +3130,63 @@ const posts: BlogPost[] = [
   },
   {
     slug: "strong-smells-migraine-trigger",
-    title: "Can Strong Smells Trigger Migraines? Understanding Osmophobia",
-    excerpt:
-      "If perfume, cleaning products, or cigarette smoke can set off a headache before anyone else in the room notices the smell, that's not oversensitivity — it's a recognized migraine feature called osmophobia.",
+    title: "Can Perfume Trigger Migraines? Or Is It a Warning Sign?",
+    excerpt: "Perfume can trigger migraine in some people, but smell sensitivity may also be an early symptom. Learn what to log, with three practical diary examples.",
     date: "June 4, 2026",
     category: "Science",
+    image: "/images/blog/perfume-migraine-timeline.png",
+    imageAlt: "Three fictional diary timelines: perfume exposure before headache, smell sensitivity before exposure, and exposure without recorded head pain by evening.",
+    editorial: {
+      dateModified: "2026-12-26",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      uncroppedImage: true,
+    },
     content: `
-      <p>For a meaningful number of migraine sufferers, a coworker's perfume, a freshly cleaned bathroom, or a passing whiff of <a href="/blog/wildfire-smoke-migraines">cigarette smoke</a> isn't just unpleasant — it's the start of an attack. This isn't an exaggerated reaction. Osmophobia, an aversion to and sensitivity toward smells, is recognized as one of the more specific identifying features of migraine, distinguishing it from other headache types where smell sensitivity is far less common.</p>
-
-      <h2>Osmophobia: A Trigger and a Diagnostic Clue</h2>
-
-      <p>Researchers have found that osmophobia is reported far more often by people with migraine than by people with tension-type headaches, to the point that doctors sometimes use it as a distinguishing clue during diagnosis. Like light sensitivity, smell sensitivity often functions as both an early symptom of an oncoming attack and a direct trigger capable of starting one, which makes the two roles hard to cleanly separate in any individual case.</p>
-
-      <h2>Why the Trigeminal Nerve Is the Common Thread</h2>
-
-      <p>Smell processing connects more directly to the trigeminal nerve system than most people realize — many odorous compounds activate trigeminal nerve endings in the nasal passages alongside the olfactory system responsible for smell itself. Because the trigeminal nerve is also central to migraine pain transmission, strong odors have a fairly direct anatomical route into the same pain pathway. We cover this nerve and its broader role in migraine in <a href="/blog/trigeminal-nerve-and-migraine">our piece on the trigeminal nerve and migraine</a>.</p>
-
-      <h2>The Most Commonly Reported Offending Smells</h2>
-
-      <p>Perfumes and colognes top most surveys, followed closely by cleaning products and bleach, cigarette smoke, gasoline and exhaust fumes, and certain strong cooking odors. Interestingly, the specific smells that trigger attacks are often pungent or chemical rather than simply strong — some people who react badly to perfume have no issue with equally intense but more "natural" smells like fresh-cut grass, suggesting the chemical composition matters as much as the intensity.</p>
-
-      <h2>Why You Can't Always Just "Avoid" Smells</h2>
-
-      <p>Unlike a food trigger, scent triggers are largely outside your control in shared spaces — public transportation, offices, restaurants, and other people's homes all come with smells you didn't choose and can't easily remove. This is part of why osmophobia can feel more limiting day-to-day than some other trigger categories, and why it's worth advocating for <a href="/blog/workplace-accommodations-migraine">fragrance-free policies in workplaces</a> and shared spaces where you have any influence over the environment.</p>
-
-      <h2>What Actually Helps</h2>
-
-      <p>When avoidance isn't possible, getting fresh air or moving away from the source as quickly as possible limits the duration of exposure, which matters since the effect for many people is dose-related. Some people find a neutral, mild scent like peppermint oil dabbed under the nose helps mask offending odors, though this is worth trying cautiously since strong scents — even pleasant ones — are themselves sometimes a trigger. A small, portable air purifier or simply stepping outside during a known high-exposure event (a cleaning crew, a fragrance counter) is a low-effort precaution worth building into your routine if smell triggers are a consistent issue for you.</p>
-
-      <blockquote>
-        <p>Scent triggers are hard to track because exposure is so situational. MigraineCast handles the environmental side automatically so at least the weather variable isn't something you have to remember and log by hand. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>What is osmophobia in migraine?</h3>
-      <p>Osmophobia is sensitivity to and aversion toward smells, recognized as one of the more specific identifying features of migraine. It's reported far more frequently by people with migraine than by people with tension-type headaches, and it functions as both an early symptom of an oncoming attack and a direct trigger capable of starting one.</p>
-
-      <h3>Why do strong smells cause migraines but not regular headaches?</h3>
-      <p>Many odorous compounds activate trigeminal nerve endings in the nasal passages in addition to the separate olfactory pathway used for smell itself. Because the trigeminal nerve is central to migraine pain transmission specifically, strong odors have a fairly direct route into that pathway — a connection that isn't as relevant to other headache types.</p>
-
-      <h3>What smells most commonly trigger migraines?</h3>
-      <p>Perfumes and colognes are the most frequently reported, followed by cleaning products, cigarette smoke, gasoline and exhaust fumes, and certain strong cooking odors. The common thread tends to be pungent or chemical smells rather than simply intense ones — many people who react to perfume tolerate equally strong "natural" smells without issue.</p>
+      <p>Your usual perfume smells unbearable today, and an hour later your head starts to hurt. Did the perfume trigger the migraine, or was the attack already beginning? Strong smells can set off an attack for some people, but heightened smell sensitivity may itself be an early migraine symptom. The order of events is a useful clue, not a way to prove the cause.</p>
+      <h2>Why can perfume suddenly feel so intense?</h2>
+      <p>Osmophobia is the term for an unusually unpleasant or overwhelming response to odors. It can happen before a migraine headache, during an attack, or between attacks. A scent you normally tolerate might feel intolerable on another day. This is different from simply disliking a perfume.</p>
+      <p>A systematic review of 58 studies involving more than 22,000 people with migraine estimated that around 48% reported osmophobia, and around 40% reported odor as an attack trigger. Perfume was commonly reported. The estimates varied across studies and relied heavily on self-reported symptoms; the authors could not establish how much the two groups overlapped. These are population estimates, not your personal odds of getting a migraine after smelling perfume. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13398513/">[1]</a></p>
+      <p>Why this happens is still being studied. Some substances activate both smell pathways and sensory nerves involved in irritation and pain. Migraine also involves changes in sensory processing. Neither observation establishes that a particular ingredient or fragrance caused your attack.</p>
+      <h2>Is the smell a trigger or an early symptom?</h2>
+      <p>Both are plausible, and they can occur in the same person. In a retrospective study of headache-clinic patients, perfume was the most frequently named odor among people with migraine who reported odor-related headaches. That study used interviews about previous attacks rather than controlled exposure, so it cannot establish a universal trigger or a reliable time limit. <a href="https://journals.sagepub.com/doi/full/10.1177/0333102413495969">[2]</a></p>
+      <p>In another retrospective study of 1,010 people with migraine, those who reported odors as triggers were more likely to report increased smell sensitivity before the headache. The researchers suggested that some supposed triggers may be noticed because the migraine process has already begun. The study could not determine the sequence or cause for every individual. <a href="https://link.springer.com/article/10.1186/s10194-015-0495-7">[3]</a> If you also notice frequent yawning, trouble concentrating or other familiar changes, our guide to <a href="/blog/migraine-prodrome-signs">migraine prodrome signs</a> explains why symptoms may begin before pain.</p>
+      <h2>How to record the difference in your migraine diary</h2>
+      <p>Instead of writing only “perfume = migraine,” keep three separate timestamps where you can: the first time you noticed an unusual symptom, the time you encountered the scent, and the time head pain began. If you did not notice the first symptom or don't know the time, mark it unknown. Approximate times are fine if you label them that way.</p>
+      <p>Here's how the same everyday exposure might look on three different days. These examples are fictional, not patient data or a timing rule.</p>
+      <p>Day A: 8:00 a.m. felt like usual; 9:00 a.m. noticed perfume on the way to work; 9:40 a.m. head pain. Write “scent exposure before pain.” This can suggest a sequence to compare later, but it does not establish a trigger.</p>
+      <p>Day B: 7:30 a.m. everyday smells already seemed unusually strong; 9:00 a.m. noticed the same perfume; 10:00 a.m. head pain. Record the earlier sensitivity separately. The perfume may have felt especially unpleasant because symptoms had already started.</p>
+      <p>Day C: 8:00 a.m. felt like usual; 9:00 a.m. noticed perfume; an evening check-in recorded no head pain. Keep this day too. It is an important comparison, not a failed experiment or an invitation to expose yourself again.</p>
+      <p>On days with constant or frequent symptoms, compare the exposure with your own usual baseline rather than expecting a completely symptom-free day. See our guide to <a href="/blog/what-counts-as-an-ordinary-day-in-a-migraine-diary-examples-for-people-with-frequent-symptoms">ordinary days in a migraine diary</a>.</p>
+      <h2>Get the free one-minute diary worksheet</h2>
+      <p>Want a ready-to-use version? Download our free, fillable and printable Scent &amp; Migraine Diary. It includes two entries to compare an exposure day with another day, plus space to record early symptoms and onset timing.</p>
+      <section id="scent-diary-worksheet" aria-labelledby="scent-diary-title" class="not-prose my-8 rounded-2xl border border-[#8b7cf6]/30 bg-[#f3efff] p-6 text-[#292562] sm:p-8">
+        <p class="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#6154d8]">Free PDF worksheet</p>
+        <h3 id="scent-diary-title" class="mb-3 text-2xl font-semibold">Scent &amp; Migraine Diary</h3>
+        <p class="mb-5 text-base leading-relaxed text-[#403b79]">Two reusable diary entries, 12 fillable fields, and a weekly review prompt. Confirm your email to download the PDF.</p>
+        <form action="https://app.kit.com/forms/10385085/subscriptions" method="post" class="space-y-3">
+          <label for="scent-diary-email" class="block text-sm font-medium">Email address</label>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <input id="scent-diary-email" type="email" name="email_address" autocomplete="email" required placeholder="you@example.com" class="min-w-0 flex-1 rounded-xl border border-[#bcb2e0] bg-white px-4 py-3 text-base text-[#292562] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6154d8]" />
+            <button type="submit" class="cursor-pointer rounded-xl bg-[#4b3cc4] px-5 py-3 font-semibold text-white hover:bg-[#392ca5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6154d8]">Send me the worksheet</button>
+          </div>
+          <p class="text-sm leading-relaxed text-[#403b79]">Your email is processed by Kit to deliver the worksheet. No health information is requested; the completed PDF stays with you. Unsubscribe anytime. <a href="https://kit.com/privacy" class="underline">Kit privacy policy</a>.</p>
+        </form>
+        <p class="mt-4 text-sm text-[#403b79]">If you prefer, <a href="https://winning-composer-9545.kit.com/62ef10e313" class="underline">open the signup form separately</a>.</p>
+      </section>
+      <p>At a weekly review or before an appointment, look for repeated sequences and exceptions. Avoid deliberately exposing yourself to a perfume or other irritating substance to see whether it brings on an attack. Your diary is a record of what happened naturally, not a challenge test.</p>
+      <h2>What can you do when a scent is overwhelming?</h2>
+      <p>You do not need to prove a neurological explanation to ask for a more comfortable space. Where practical, step away from an offending scent, ask whether strongly fragranced products can be used elsewhere, or choose unscented products at home. If you find this affects school or work, a specific request, such as a less exposed seat, can be easier to discuss than a general request to avoid all odors. Our <a href="/blog/workplace-accommodations-migraine">workplace accommodations guide</a> has more ideas. <a href="https://www.migrainedisorders.org/osmophobia/">[4]</a></p>
+      <p>If you notice heightened sensitivity even when you are not having an attack, keep that observation separate. Our guide to <a href="/blog/smell-sensitivity-between-attacks-how-to-tell-when-your-baseline-has-changed">smell sensitivity between attacks</a> focuses on changes in your usual pattern. Discuss symptoms that are new, persistent or significantly different with your clinician. Seek emergency help for an abrupt, extremely severe headache, new weakness or numbness, confusion, or headache with fever and a stiff neck. <a href="https://www.mayoclinic.org/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201">[5]</a></p>
+      <h2>What to remember</h2>
+      <p>Perfume can matter, but the first thing you noticed might matter just as much. Recording scent exposure, symptom onset and ordinary comparison days gives you a more useful account to bring to your clinician. You can use a simple written note or your usual migraine diary. No day needs to be logged perfectly.</p>
+      <p>This article is for general educational information, not medical advice. For diagnosis and treatment, consult a qualified healthcare professional.</p>
+      <h2>Sources</h2>
+      <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13398513/">[1]</a> Osmophobia in Patients With Migraine: A Systematic Review and Meta-Analysis. World Journal of Otorhinolaryngology – Head and Neck Surgery.</p>
+      <p><a href="https://journals.sagepub.com/doi/full/10.1177/0333102413495969">[2]</a> Silva-Néto, Peres and Valença. Odorant substances that trigger headaches in migraine patients. Cephalalgia (2014).</p>
+      <p><a href="https://link.springer.com/article/10.1186/s10194-015-0495-7">[3]</a> Schulte, Jürgens and May. Photo-, osmo- and phonophobia in the premonitory phase of migraine: mistaking symptoms for triggers? The Journal of Headache and Pain (2015).</p>
+      <p><a href="https://www.migrainedisorders.org/osmophobia/">[4]</a> Association of Migraine Disorders. Osmophobia and Migraine.</p>
+      <p><a href="https://www.mayoclinic.org/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201">[5]</a> Mayo Clinic. Migraine: symptoms and causes.</p>
     `,
   },
   {

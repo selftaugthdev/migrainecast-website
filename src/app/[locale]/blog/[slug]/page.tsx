@@ -63,7 +63,7 @@ export async function generateMetadata({ params }: Props) {
         description: post.excerpt,
         url: localizedUrl(path, locale),
         images: [{ url: shareImage }],
-        publishedTime: new Date(post.date).toISOString(),
+        publishedTime: new Date(post.date + " UTC").toISOString(),
         ...(post.editorial.dateModified
           ? { modifiedTime: new Date(post.editorial.dateModified).toISOString() }
           : {}),
@@ -111,7 +111,7 @@ export default async function BlogPostPage({ params }: Props) {
     "@type": editorial ? "BlogPosting" : "Article",
     headline: post.title,
     description: post.excerpt,
-    datePublished: new Date(post.date).toISOString(),
+    datePublished: new Date(post.date + " UTC").toISOString(),
     ...(editorial?.dateModified ? { dateModified: new Date(editorial.dateModified).toISOString() } : {}),
     ...(editorial ? {
       "@id": `${canonical}#article`,
@@ -222,10 +222,12 @@ export default async function BlogPostPage({ params }: Props) {
               alt={post.imageAlt ?? `${post.title} — MigraineCast`}
               width={1200}
               height={675}
-              className="w-full aspect-[16/7] object-cover"
+              className={editorial?.uncroppedImage ? "h-auto w-full object-contain" : "w-full aspect-[16/7] object-cover"}
               priority
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#15132d]/35 via-transparent to-transparent pointer-events-none" />
+            {!editorial?.uncroppedImage && (
+              <div className="absolute inset-0 bg-gradient-to-t from-[#15132d]/35 via-transparent to-transparent pointer-events-none" />
+            )}
           </div>
 
           {/* Content */}
