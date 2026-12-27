@@ -7325,129 +7325,136 @@ const posts: BlogPost[] = [
   },
   {
     slug: "medication-overuse-headache",
-    title: "Medication-Overuse Headache: When Pain Relievers Start Keeping the Cycle Going",
+    title: "Medication-Overuse Headache: What Medication Days Mean and When to Seek Help",
     excerpt:
-      "Taking pain relievers too often can lead to more frequent headaches, not fewer. Here's how medication-overuse headache develops, the thresholds to know, and how people break the cycle.",
+      "Call emergency services now for sudden extremely severe headache or new neurological symptoms. Possible medication poisoning needs immediate medical advice.",
     date: "September 19, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Frequent use of some acute headache medicines can contribute to more headaches. Learn what clinicians consider when diagnosing medication-overuse headache and how to keep a useful record.",
+      safetyNotice: ["Call your local emergency services for abrupt extremely severe headache, new weakness, speech difficulty, sudden vision changes or other possible stroke symptoms now; do not drive or wait for symptoms to resolve.", "If you think you may have taken more medicine than instructed or an unsafe combination, get immediate advice from your local poison information service or emergency medical service, even if you feel well. If there are severe symptoms, call emergency services."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "For a familiar migraine pattern already assessed by your clinician, record headache days and medicine days for a planned review. MigraineCast does not set safe medicine limits, diagnose MOH or advise you when to take medication.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>It seems backwards: the medication that relieves your headache could be causing more of them. But medication-overuse headache (MOH), sometimes called rebound headache, is a well-recognized problem, and it's one of the most common reasons episodic migraine turns into near-daily headache.</p>
+      <p>If you have more headache days than you used to, you may also be using acute treatment more often. Those two patterns can influence each other, and it can be hard to work out what is happening. Medication-overuse headache (MOH), also called rebound headache, is one possible explanation, but it is not something you can diagnose from a medicine count or an app.</p>
 
-      <h2>What MOH Is</h2>
+      <h2>What medication-overuse headache means</h2>
 
-      <p>Medication-overuse headache happens when frequent use of acute headache medication leads to headaches on 15 or more days per month. It usually develops in people who already have a headache disorder like migraine. The headaches often improve once overuse stops.</p>
+      <p>The <a href="https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/">International Classification of Headache Disorders (ICHD-3)</a> describes MOH in people with a pre-existing headache disorder who have headache on at least 15 days a month and regularly overuse certain medicines for acute or symptomatic headache treatment for longer than three months. Other diagnoses must also be considered.</p>
 
-      <h2>The Thresholds to Know</h2>
+      <p>The classification uses different medication-day thresholds according to the type of medicine: typically 10 days a month for some acute drug classes and 15 for others. These numbers are clinical classification criteria, not personal instructions or a guaranteed safe allowance. The thresholds are based on expert consensus, and taking too much on a single day can be harmful regardless of a monthly count.</p>
 
-      <p>The risk depends on the type of medication and how many days per month you use it, typically for more than three months:</p>
-      <ul>
-        <li><strong>Simple pain relievers</strong> (acetaminophen, ibuprofen, naproxen, aspirin): 15 or more days per month</li>
-        <li><strong>Triptans, combination pain relievers, ergotamines:</strong> 10 or more days per month</li>
-        <li><strong>Opioids and butalbital-containing medications:</strong> 10 or more days per month, and these carry particularly high risk</li>
-      </ul>
+      <p>The criteria also recognise <a href="https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/">overuse involving multiple drug classes</a> even when no individual class reaches its own threshold. Changing which medicine you take does not automatically remove that concern. Do not compare different pill counts or rearrange medicine days to try to stay beneath a classification threshold.</p>
 
-      <p>It's about days of use, not number of pills. Taking one tablet on 12 days is generally riskier than taking three tablets on 4 days. Newer acute treatments like <a href="/blog/gepants-for-migraine">gepants</a> appear less likely to cause MOH, but ask your doctor.</p>
+      <h2>When the pattern is worth discussing</h2>
 
-      <h2>Signs You Might Have It</h2>
-      <ul>
-        <li>Headaches are becoming more frequent over months</li>
-        <li>You wake up with headaches most mornings</li>
-        <li>Pain returns as medication wears off</li>
-        <li>Medications seem less effective than they used to</li>
-        <li>You take something "just in case" to prevent a headache</li>
-      </ul>
+      <p>A healthcare professional may want to review your treatment if headache days are increasing, relief is shorter or less reliable, or you repeatedly need acute medicines. These patterns do not prove MOH. Chronic migraine and MOH can coexist, and other conditions can produce worsening headaches. The <a href="https://migrainetrust.org/understand-migraine/types-of-migraine/medication-overuse-headache/">Migraine Trust's medication-overuse headache guidance</a> explains the significance of a medically supervised assessment and plan.</p>
 
-      <h2>Breaking the Cycle</h2>
+      <h2>How to count medication days without making treatment decisions</h2>
 
-      <p>Treatment usually involves reducing or stopping the overused medication, which should be done with a doctor's guidance. Some medications, like opioids and butalbital, can cause withdrawal and need supervised tapering. Headaches often get worse for a while before improving, so having a plan matters. Doctors may:</p>
-      <ul>
-        <li>Start a preventive treatment, which can help reduce headache days. See <a href="/blog/cgrp-migraine-treatments">CGRP treatments</a> and <a href="/blog/botox-for-chronic-migraine">Botox for chronic migraine</a></li>
-        <li>Offer a short-term bridge therapy to get through withdrawal</li>
-        <li>Set limits on acute medication days going forward</li>
-        <li>Recommend lifestyle measures like regular sleep, meals, and hydration</li>
-      </ul>
+      <p>For an existing treatment plan, keep a diary containing separate fields for headache days, acute medication days, and the names of medicines used. Note preventive medication separately so it is not mistaken for acute treatment. Record any other medicines taken for pain, and the actual amount and time already taken if you know them. Do not invent missing information or change medicine use to make the diary look better.</p>
 
-      <h2>Prevention: Count Your Days</h2>
+      <p>Here is a fictional diary example for counting record entries only, not a medication schedule: Monday — headache and acute medicine recorded; Tuesday — headache, no acute medicine recorded; Wednesday — headache and acute medicine recorded; Thursday — no headache or acute medicine recorded. That diary shows three headache days and two acute medication days. It does not show whether any particular medicine or amount was appropriate.</p>
 
-      <p>The simplest protection is knowing how many days you're taking acute medication. Many people genuinely don't know until they track it. Our <a href="/tools/medication-effectiveness-calculator">Medication Effectiveness Calculator</a> can help you think through what's working.</p>
+      <p>If more than one medicine was recorded on a calendar day, count that date once in the total acute-medication-days field, but still retain each product separately. Ask the clinician to interpret combined use, rather than adding up tablets or relying on a percentage. The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust's symptom diary guide</a> explains why a clear medication and headache history helps clinicians evaluate symptoms.</p>
 
-      <p>Logging every attack and treatment in MigraineCast gives you an honest count of headache days and medication days each month. The weather forecast also helps you plan ahead. Instead of reaching for a pill "just in case," you can use high-risk forecast days to focus on non-drug strategies and save medication for when you actually need it.</p>
+      <h2>How MOH is managed</h2>
 
-      <blockquote>
-        <p>Know your numbers before they become a problem. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <p>Treatment depends on the medicines involved, your overall health and the underlying headache disorder. Some medicines can cause withdrawal effects if their use changes and require medical supervision. A clinician may review acute and preventive approaches together. Do not stop, reduce, increase, substitute or combine medicines based on this article or a forecast. There is no single withdrawal method or recovery timetable suitable for everyone.</p>
 
-      <h2>Frequently Asked Questions</h2>
+      <p>Bring your diary, medication packages or list to an appointment. Helpful questions include: “Are these medicines contributing to my headache pattern?”, “Do I need a different treatment plan?”, and “What is the safest way to manage these symptoms if I need acute treatment frequently?” If you suspect MOH, arrange the review now rather than waiting to finish a diary.</p>
 
-      <h3>What is medication-overuse headache?</h3>
-      <p>It's a headache that occurs on 15 or more days per month due to frequent use of acute headache medications, usually in people who already have migraine or another headache disorder.</p>
+      <h2>When not to wait for an appointment</h2>
 
-      <h3>How many days a month can I take migraine medication?</h3>
-      <p>Generally, simple pain relievers should be used on fewer than 15 days a month, and triptans or combination medications on fewer than 10 days. Ask your doctor about your specific medications.</p>
+      <p>Call your local emergency services for abrupt extremely severe headache, new weakness, speech difficulty, sudden vision changes or other possible stroke symptoms; do not drive or wait for symptoms to resolve. If you think you may have taken more medicine than instructed or an unsafe combination, get immediate advice from your local poison information service or emergency medical service, even if you feel well. If there are severe symptoms, call emergency services. See the <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a> and <a href="https://www.nhs.uk/conditions/poisoning/">NHS poisoning guidance</a>.</p>
 
-      <h3>How long does it take to recover from rebound headaches?</h3>
-      <p>Headaches often worsen for days to a couple of weeks after stopping overused medication, then gradually improve. Many people see significant improvement within a few months.</p>
+      <h2>Frequently asked questions</h2>
 
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <h3>Does using medicine often mean I have MOH?</h3>
+      <p>Not necessarily. A clinician must consider your headache history, the medicines used and other possible explanations.</p>
+
+      <h3>Is there a fixed safe number of medication days?</h3>
+      <p>No number guarantees safety. Clinical classification thresholds help professionals assess MOH, but your product instructions and clinician-specific treatment plan determine what is appropriate for you.</p>
+
+      <h3>How long does recovery take?</h3>
+      <p>It varies by person, medicine and treatment plan. Discuss expectations and any withdrawal concerns with your clinician.</p>
+
+      <p><em>This article provides general education, not individualized medical advice, and cannot determine the safety of a dose or diagnose a headache.</em></p>
     `,
   },
   {
     slug: "migraine-medication-timing",
-    title: "Why Migraine Medication Timing Matters More Than \"Waiting It Out\"",
+    title: "Migraine Medication Timing: Why an Individual Treatment Plan Matters",
     excerpt:
-      "Many people wait to see if a headache turns into a migraine before taking medication. Research suggests that early treatment often works better. Here's why timing matters so much.",
+      "New neurological symptoms or sudden extremely severe headache? Call emergency services now. Follow a clinician-agreed plan, not a forecast.",
     date: "September 20, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Timing may influence the response to acute migraine treatment, but not every symptom or medication calls for the same action. Learn what to clarify with your clinician and how to record treatment response.",
+      safetyNotice: ["New or different neurological symptoms, sudden vision loss, speech difficulty, new weakness, or an abrupt extremely severe headache require immediate emergency care. Call your local emergency services, do not drive, and do not wait for symptoms to clear or for medication to work. A history of migraine does not exclude stroke."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "For an existing clinician-agreed treatment plan, record the timing and response of treatment already used for a routine appointment. MigraineCast does not tell you when to take, withhold, change or repeat a dose.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>It's a common instinct: you feel a headache coming on and decide to wait and see. Maybe it'll pass. Maybe you don't want to "waste" a dose. But with migraine, waiting can make treatment less effective. For many acute migraine medications, timing is one of the biggest factors in whether they work.</p>
+      <p>Some migraine attacks respond well to the treatment you have been prescribed, while others do not. It may be tempting to focus on how long you waited, but timing alone cannot explain the difference. A clear treatment plan for your particular medicine and clinically established migraine pattern is more useful than a universal rule.</p>
 
-      <h2>Why Early Treatment Works Better</h2>
+      <h2>Why timing can matter, without an automatic rule</h2>
 
-      <p><strong>Central sensitization.</strong> As a migraine progresses, the nervous system becomes increasingly sensitized. Pain signals get amplified, and areas beyond the head can become sensitive to touch. That's called <a href="/blog/allodynia-migraine-scalp-pain">allodynia</a>. Once sensitization sets in, some medications, particularly triptans, tend to work less well.</p>
+      <p>Some studies and clinical guidance describe better response to certain acute migraine treatments earlier in an established attack. The <a href="https://migrainetrust.org/live-with-migraine/healthcare/treatments/acute-medicines/">Migraine Trust's overview of acute medicines</a> also describes how treatment choice depends on symptoms, medical conditions and available options. This does not mean that every medication works best at the same stage or that every early symptom warrants taking something.</p>
 
-      <p><strong>Slowed digestion.</strong> Migraine can slow stomach emptying. The longer you wait, the slower pills may be absorbed. See our post on <a href="/blog/migraine-nausea">migraine nausea</a>.</p>
+      <p>Migraine symptoms and treatment response vary between attacks. Nausea or vomiting may make oral treatment difficult, and a healthcare professional may discuss formulations or approaches suitable for your circumstances. A delayed or incomplete response does not prove that you treated too late. Do not infer a dosing rule from an explanation of how migraine evolves.</p>
 
-      <p><strong>Shorter attacks.</strong> Treating early often means less pain overall and less recovery time.</p>
+      <h2>Prodrome, aura and headache are not interchangeable</h2>
 
-      <h2>What "Early" Means</h2>
+      <p>Some people have early symptoms such as fatigue, mood changes or visual aura. They are not always followed by head pain, and similar symptoms can have other causes. Ask your clinician which familiar symptom pattern their instructions refer to and what to do if the expected headache does not follow. Do not assume a general “early treatment” recommendation applies to prodrome, aura or a possible emergency.</p>
 
-      <p>Research on triptans suggests they often work best when taken while pain is still mild, rather than waiting until it's moderate or severe. For people who can reliably tell a migraine from a regular headache, treating at the first sign of migraine pain often gives the best results. Our <a href="/blog/triptans-explained">triptans explainer</a> and <a href="/blog/gepants-for-migraine">gepants guide</a> have more on specific medications.</p>
+      <p>New or different neurological symptoms, sudden vision loss, speech difficulty, new weakness, or an abrupt extremely severe headache require immediate emergency care. Call your local emergency services, do not drive, and do not wait for symptoms to clear or for medication to work. A history of migraine does not exclude stroke. See the <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a> and <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke signs</a>.</p>
 
-      <p>Some people can recognize <a href="/blog/migraine-prodrome-signs">prodrome</a> or aura symptoms before pain starts. Whether to treat during prodrome or aura depends on the medication and your situation, so talk this through with your doctor.</p>
+      <h2>Five questions to make a clinician-agreed plan clearer</h2>
 
-      <h2>The Balance With Overuse</h2>
+      <ol>
 
-      <p>Early treatment doesn't mean treating every twinge. Taking acute medications too often can lead to <a href="/blog/medication-overuse-headache">medication-overuse headache</a>. The goal is to treat migraines early while keeping overall medication days within safe limits. If you need acute treatment on many days per month, that's a sign to ask about preventive options.</p>
+      <li>Which symptom pattern should I recognize before following the treatment instructions you have prescribed?</li>
 
-      <h2>Build an Early-Treatment Plan</h2>
-      <ul>
-        <li><strong>Know your signals.</strong> Learn what your migraines feel like at the very beginning.</li>
-        <li><strong>Carry your medication.</strong> Early treatment only works if it's with you. See our <a href="/blog/migraine-go-bag">migraine go-bag guide</a>.</li>
-        <li><strong>Have a clear rule</strong> agreed with your doctor, like "take medication when I notice my typical migraine pain starting."</li>
-        <li><strong>Pair with non-drug steps</strong> like hydration, rest, and cold therapy.</li>
-        <li><strong>Track results</strong> to learn what timing works best for you.</li>
-      </ul>
+      <li>Are the instructions different if I have aura without head pain, nausea or vomiting?</li>
 
-      <h2>Use the Forecast to Be Ready</h2>
+      <li>What should I do if the medicine provides only partial relief, the symptoms return, or I am unsure whether I followed the directions correctly?</li>
 
-      <p>Early treatment depends on being prepared at the right moment. If weather is a trigger for you, MigraineCast forecasts pressure, temperature, and humidity changes up to a week ahead. On higher-risk days, you can keep medication within reach, pay closer attention to early signs, and avoid getting caught without it. Logging your attacks and treatments also helps you look back at whether early doses actually worked better for you.</p>
+      <li>How should I record acute medication days and treatment response, and when should I contact you about frequent use?</li>
 
-      <blockquote>
-        <p>Be ready on the days that matter most. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <li>Which symptoms or possible adverse reactions need urgent or emergency care?</li>
 
-      <h2>Frequently Asked Questions</h2>
+      </ol>
+
+      <p>Your pharmacist can clarify the instructions specific to the product you have been prescribed. Do not use answers for one medicine as instructions for another. This article supplies no timing interval, repeat-dose rule or advice to combine medicines.</p>
+
+      <h2>Review response rather than trying to optimize doses yourself</h2>
+
+      <p>A short record can make a routine follow-up easier. For each episode, record when symptoms began, what you noticed first, which prescribed treatment was already used and when, whether you experienced relief and whether symptoms returned. Note possible adverse effects and whether you received medical assistance. If you cannot remember the exact time, say so.</p>
+
+      <p>The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust's diary guide</a> describes how such records can support a clinician's review. Frequent acute medication use can contribute to <a href="/blog/medication-overuse-headache">medication-overuse headache</a>, so record treatment dates as well as how quickly relief occurred. Do not delay seeking help to complete tracking, and do not use a diary to decide on a dose or when to repeat one.</p>
+
+      <h2>Weather forecasts are not prescriptions</h2>
+
+      <p>If weather is relevant to your migraine, you may prefer to keep your usual routine and clinician-agreed action plan accessible. The <a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">Migraine Trust's weather guidance</a> recommends not allowing the weather forecast to dictate your day. A forecast or app risk estimate cannot tell you whether an attack is coming, which medicine is appropriate, or when to take it. Never take, delay, withhold or change medication solely in response to a forecast or score.</p>
+
+      <h2>Frequently asked questions</h2>
 
       <h3>When should I take migraine medication?</h3>
-      <p>Many acute migraine medications, especially triptans, tend to work best when taken early in the attack while pain is still mild. Ask your doctor for timing guidance specific to your medication.</p>
+      <p>Follow the specific instructions from your healthcare professional and the medicine's approved patient information. If they are unclear, clarify them with your pharmacist or doctor before using a general timing rule.</p>
 
-      <h3>Why does my migraine medication stop working if I wait?</h3>
-      <p>As migraine progresses, the nervous system becomes sensitized and digestion slows, both of which can make medications less effective.</p>
+      <h3>Why did treatment give less relief this time?</h3>
+      <p>Several factors may be involved, including the particular attack and medicine. A record can help your clinician assess what occurred; it does not prove that treatment timing caused the difference.</p>
 
-      <h3>Can taking medication early cause rebound headaches?</h3>
-      <p>Treating early isn't the problem; treating too often is. Keeping acute medication days within recommended limits helps prevent medication-overuse headache.</p>
+      <h3>Can frequent acute treatment make headaches worse?</h3>
+      <p>Some acute medicines can contribute to MOH. If you repeatedly need treatment or symptoms worsen, arrange a medical review rather than changing the plan yourself.</p>
 
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p><em>This article is educational and does not provide individualized treatment or dose-timing instructions.</em></p>
     `,
   },
   {
@@ -7518,71 +7525,66 @@ const posts: BlogPost[] = [
   },
   {
     slug: "gepants-for-migraine",
-    title: "Gepants for Migraine: A Plain-English Guide to the Newer Medications",
+    title: "Gepants for Migraine: What They Do, Safety Warnings and Questions for Your Doctor",
     excerpt:
-      "Gepants block the CGRP pathway without narrowing blood vessels, and some can be used for both treatment and prevention. Here's what they are, how they differ from triptans, and who they may help.",
+      "Trouble breathing, mouth or throat swelling, or faintness after taking medicine? Call emergency services now. Do not drive or wait.",
     date: "September 23, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Gepants target the CGRP pathway and may have different approved uses depending on the product and country. Understand the treatment goals, possible side effects, safety warnings and what to ask your clinician.",
+      safetyNotice: ["If you develop trouble breathing, swelling of the tongue, mouth or throat, or faintness after taking a medicine, call your local emergency services immediately for possible serious allergic reaction. Do not drive yourself or wait for symptoms to resolve. Serious allergic reactions to some gepants have been reported, including reactions several days after use."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "For a familiar migraine pattern assessed by your clinician, record treatment response and adverse effects for a scheduled review. MigraineCast cannot select a medicine or establish whether a reaction, dose or treatment is safe.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>For years, triptans were the main migraine-specific option for treating attacks. Then a new class of medications arrived: gepants. They work on a different part of the migraine process and have opened new doors for people who couldn't take or didn't respond to triptans.</p>
+      <p>Gepants are a group of medicines designed to target a pathway involved in migraine. Some are approved for treating attacks, some for prevention, and certain products for both. They can provide options for some people living with migraine, but they are not automatically safer or more effective for every person.</p>
 
-      <h2>What Gepants Are</h2>
+      <h2>What gepants do</h2>
 
-      <p>Gepants are small-molecule medications that block the receptor for CGRP (calcitonin gene-related peptide), a protein that plays a central role in migraine. Approved examples include ubrogepant, rimegepant, atogepant, and zavegepant. Availability varies by country.</p>
+      <p>Gepants block the receptor for calcitonin gene-related peptide (CGRP), a signaling molecule involved in migraine. They are different from triptans, which work on particular serotonin receptors. The <a href="https://migrainetrust.org/live-with-migraine/healthcare/treatments/gepants/">Migraine Trust's gepant guide</a> explains their role and the limits of what is known about longer-term effects.</p>
 
-      <h2>Why CGRP Matters</h2>
+      <p>Gepants do not act through the same blood-vessel-constricting mechanism as triptans. But that difference is not a guarantee of cardiovascular safety. Some official product labels contain warnings about new or worsening high blood pressure and Raynaud's phenomenon (a circulation problem affecting fingers or toes).</p>
 
-      <p>During migraine, trigeminal nerves release CGRP, which widens blood vessels and promotes inflammation and pain signaling. Blocking CGRP's effects helps stop that process. Our guide to <a href="/blog/cgrp-migraine-treatments">CGRP migraine treatments</a> covers the bigger picture, including monoclonal antibodies.</p>
+      <h2>Acute treatment and prevention are different purposes</h2>
 
-      <h2>How Gepants Differ From Triptans</h2>
-      <ul>
-        <li><strong>No blood vessel narrowing.</strong> Gepants don't constrict blood vessels the way triptans do, which may make them an option for some people who can't take triptans due to cardiovascular concerns. Your doctor will decide.</li>
-        <li><strong>Lower risk of medication overuse headache.</strong> Current evidence suggests gepants are less likely to cause <a href="/blog/medication-overuse-headache">medication-overuse headache</a>.</li>
-        <li><strong>Some can prevent attacks.</strong> Rimegepant can be used both to treat attacks and, taken every other day, for prevention. Atogepant is taken daily for prevention.</li>
-        <li><strong>Different side effects.</strong> Typically mild, such as nausea, fatigue, or constipation.</li>
-      </ul>
+      <p>Acute treatment aims to reduce symptoms during an attack. Preventive treatment aims to reduce future migraine burden. Which use is approved depends on the exact product, the country and the person's circumstances. Approval and coverage can change.</p>
 
-      <h2>Forms</h2>
+      <p>For example, the current <a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36106b14-d410-4faf-a361-2871de8198c3">US regulatory product information for one acute gepant</a> and <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ef08e09-1098-35cc-e053-2a95a90a3e1d">one dual-indication gepant</a> distinguish their intended uses. The <a href="https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8c8ab8f4-32bd-497a-befa-70c8a51d8d52">US label for another gepant</a> describes prevention, while the <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/aquipta">European Medicines Agency's information for that product</a> includes acute use as well as prevention. Its <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/vydura">other dual-indication EU product</a> has its own eligible indications. These examples illustrate jurisdiction-specific approval, not a recommendation to use a named product, change its purpose or apply another jurisdiction's instructions.</p>
 
-      <p>Most gepants are tablets or dissolving tablets. Zavegepant is available as a nasal spray, which can be useful when nausea makes swallowing hard.</p>
+      <h2>Important safety warnings</h2>
 
-      <h2>Who They May Help</h2>
-      <ul>
-        <li>People who didn't respond to or couldn't tolerate triptans</li>
-        <li>People with cardiovascular risk factors that make triptans unsuitable</li>
-        <li>People who want a single medication for both treatment and prevention</li>
-        <li>People concerned about medication overuse</li>
-      </ul>
+      <p>If you develop trouble breathing, swelling of the tongue, mouth or throat, or faintness after taking a medicine, call your local emergency services immediately for possible serious allergic reaction. Do not drive yourself or wait for symptoms to resolve. Serious allergic reactions to some gepants have been reported, including reactions several days after use.</p>
 
-      <h2>Things to Know</h2>
-      <ul>
-        <li>Some gepants interact with other medications, especially strong inhibitors of a liver enzyme called CYP3A4. Share your full medication list with your doctor.</li>
-        <li>Cost and insurance coverage can be barriers. Ask about coverage and patient assistance programs.</li>
-        <li>As with any acute treatment, <a href="/blog/migraine-medication-timing">taking it early</a> often helps.</li>
-      </ul>
+      <p>US product information for several gepants, including the three labels linked above, describes reports of high blood pressure developing or worsening and new or worsening Raynaud's phenomenon. Contact your prescriber promptly about a new rise in blood pressure or painful, cold, numb or color-changing fingers or toes. Several U.S. product labels instruct patients to stop that medicine if Raynaud symptoms develop and contact their healthcare professional. Follow the relevant current local patient leaflet and seek prompt medical advice. Severe symptoms such as chest pain, breathing difficulty or sudden neurological changes require immediate emergency assessment. See the <a href="https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack">American Heart Association emergency warning signs</a> and <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke guidance</a>.</p>
 
-      <h2>Is a Gepant Right for You?</h2>
+      <p>Other possible side effects vary by medicine. Product-specific contraindications and interactions can affect suitability, as can kidney or liver disease, pregnancy and breastfeeding. Bring a full list of prescription medicines, pharmacy medicines and supplements to your clinician or pharmacist. Ask which current local leaflet applies to your product, and follow its instructions and your prescriber's plan. Do not infer personal safety from the absence of one particular warning.</p>
 
-      <p>That's a conversation for your doctor. You'll get more out of it if you can describe how often you get migraines, how long they last, and how well your current treatments work. Our guide on <a href="/blog/prepare-for-neurology-appointment">preparing for a neurology appointment</a> can help.</p>
+      <h2>Do gepants cause medication-overuse headache?</h2>
 
-      <p>MigraineCast makes that easier. Logging each attack and what you took gives you a record of frequency, duration, and response, and the Download Report in Insights turns it into a clear summary for your appointment. Plus, the app's weather tracking can show your doctor whether your attacks follow predictable patterns, which may help when choosing between acute and preventive approaches.</p>
+      <p>The current evidence has not established the same association with MOH as recognised for some other acute medicines. The Migraine Trust gepant guide discusses this emerging evidence but also notes that longer-term effects are still being investigated. This is not proof of no risk with frequent or unrestricted use. Approved indications, product safety restrictions and clinician-specific instructions still apply.</p>
 
-      <blockquote>
-        <p>Walk into your appointment with data, not guesses. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <p>If you need treatment frequently or have worsening headaches, ask a healthcare professional to review the whole plan, including other acute medicines. See our <a href="/blog/medication-overuse-headache">medication-overuse headache guide</a> for the distinction between headache and medication days.</p>
 
-      <h2>Frequently Asked Questions</h2>
+      <h2>Discussing a gepant at your appointment</h2>
 
-      <h3>What are gepants?</h3>
-      <p>Gepants are medications that block the CGRP receptor, which plays a key role in migraine pain. Some are used to treat attacks, some to prevent them, and some both.</p>
+      <p>Before a planned treatment review, prepare a record of headache frequency, which prescribed treatments you have already tried, how symptoms changed, any adverse effects and how often acute treatment was used. You may want to ask: Which treatment goal is being considered, acute relief or prevention? What approved product information applies here? Are there cardiovascular, circulation, blood pressure or interaction concerns for me? What side effects should prompt urgent advice? How will we judge response and when will we review it?</p>
+
+      <p>The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust's diary guidance</a> can help you organize information for a clinician. A diary or weather forecast cannot establish whether a medication is safe or determine which treatment approach to use. Do not delay care for possible adverse reactions to complete a diary.</p>
+
+      <h2>Frequently asked questions</h2>
 
       <h3>Are gepants better than triptans?</h3>
-      <p>Not necessarily better, but different. Gepants don't narrow blood vessels and appear less likely to cause medication-overuse headache. Some people respond better to one class than the other.</p>
+      <p>Neither class is universally better. The choice depends on evidence for the specific product, your medical history and preferences, availability, and your clinician's assessment.</p>
 
-      <h3>Can gepants prevent migraines?</h3>
-      <p>Yes. Atogepant is used daily for prevention, and rimegepant can be taken every other day for prevention as well as for treating attacks.</p>
+      <h3>Are gepants safe if I have cardiovascular concerns?</h3>
+      <p>Do not assume so. Certain labels have blood pressure and circulation warnings; discuss your medical history and the current local product information with your prescriber.</p>
 
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <h3>Can gepants prevent migraine?</h3>
+      <p>Certain products are approved for prevention, with indications varying by jurisdiction. Use only according to the plan agreed for your specific medicine; this article gives no preventive schedule.</p>
+
+      <p><em>This article is for general education and does not provide individualized prescribing, dosing, switching or combining instructions.</em></p>
     `,
   },
   {
@@ -7733,141 +7735,131 @@ const posts: BlogPost[] = [
   },
   {
     slug: "magnesium-for-migraine",
-    title: "Magnesium for Migraine: Which Type, How Much, and What the Evidence Says",
+    title: "Magnesium for Migraine: Forms, Safety and What the Evidence Says",
     excerpt:
-      "Magnesium is one of the most recommended supplements for migraine prevention. Here's what the research shows, the differences between forms, typical doses, and side effects to know.",
+      "Call emergency services now for sudden extremely severe headache or new neurological symptoms. Do not start high-dose magnesium without professional guidance.",
     date: "September 26, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Research suggests magnesium may help some people prevent migraine, but forms and amounts differ, and high-dose use needs professional supervision. Learn what to ask before starting.",
+      safetyNotice: ["For sudden, extremely severe headache, new weakness, speech difficulty, sudden vision loss, confusion or a seizure, call your local emergency services now. Do not drive or wait for a supplement or app.", "Magnesium is not an emergency headache treatment. Clinical studies have used supplemental amounts that can be greater than usual safety limits. Do not start high-dose magnesium or increase it without guidance from a qualified healthcare professional, especially if you have kidney disease, take other medicines, are pregnant or are breastfeeding."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "For a familiar migraine pattern that your clinician has assessed, MigraineCast can optionally help keep a diary of symptoms, dates and impact for a scheduled review. It cannot determine supplement safety, optimal amounts, treatment effectiveness or need for care.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>Ask anyone with migraine about supplements, and magnesium will probably come up first. It's inexpensive, widely available, and recommended by many headache specialists. But with so many forms on the shelf, it's hard to know what to choose.</p>
+      <p>If you are looking into migraine prevention, magnesium is likely to appear among the suggestions. The hard part is making sense of the labels: magnesium oxide, citrate, glycinate and other compounds can all look like versions of the same product. But the amount on a label, the amount studied for migraine and the amount that is safe for you are separate questions.</p>
 
-      <h2>Why Magnesium Matters in Migraine</h2>
+      <h2>What the research does and does not show</h2>
 
-      <p>Magnesium plays a role in nerve signaling, blood vessel tone, and energy production in cells. Some research has found lower magnesium levels in people with migraine, and magnesium may help regulate the processes involved in cortical spreading depression, the wave of brain activity behind <a href="/blog/migraine-with-aura-symptoms">aura</a>, and in pain signaling.</p>
+      <p>Magnesium is a mineral involved in several normal body functions, including nerve and muscle function. Researchers have investigated whether oral magnesium can reduce migraine frequency. One older placebo-controlled clinical trial, published in 1996, enrolled 81 adults and reported a greater reduction in attack frequency with magnesium than placebo; digestive side effects also occurred. The study does not establish that magnesium works for everyone. Across studies, findings and formulations vary. The 2023 U.S. VA/DoD headache guideline gives oral magnesium a weak positive recommendation for migraine prevention, while the U.S. National Center for Complementary and Integrative Health (NCCIH) describes the evidence as limited. That supports discussing the option with your clinician, not self-prescribing it.</p>
 
-      <h2>What the Evidence Says</h2>
+      <h2>Why the form on the label matters</h2>
 
-      <p>Several studies have suggested oral magnesium can modestly reduce migraine frequency, and major headache organizations list it as a "probably effective" option for prevention. The evidence is not as strong as for prescription preventives, but it's considered reasonable to try because it's low-cost and generally safe. Some evidence suggests it may be particularly helpful for migraine with aura and <a href="/blog/menstrual-migraine-guide">menstrual migraine</a>. IV magnesium is also used in emergency settings for acute attacks.</p>
+      <p>A supplement package can name a magnesium compound and list an amount of magnesium itself. These are not necessarily the same thing: elemental magnesium describes the magnesium content rather than the weight of the entire compound. Check the complete label when discussing a product with a clinician or pharmacist. Differences in absorption between magnesium compounds do not, on their own, establish that any particular form is superior for preventing migraine. The studies do not provide a universal best form or single dose for every person.</p>
 
-      <h2>Which Form?</h2>
+      <h2>Why study amounts are not a DIY instruction</h2>
+
+      <p>The NIH Office of Dietary Supplements notes that amounts used in migraine research can exceed the usual tolerable upper intake level for magnesium from supplements and medications. This is different from magnesium naturally present in food. A research protocol is not a recommendation to copy an amount, adjust it yourself or combine magnesium products. Review the total from every source with your healthcare professional, including multivitamins and magnesium-containing antacids or laxatives.</p>
+
+      <h2>Who should raise safety questions first?</h2>
+
+      <p>Supplemental magnesium can cause digestive problems such as diarrhea, nausea and abdominal discomfort. Excessive amounts can cause serious toxicity. Impaired kidney function increases that risk because the body may have difficulty clearing excess magnesium. Certain medicines, including some antibiotics and medicines used for osteoporosis, may interact with magnesium; other medicines can affect magnesium levels. Pregnancy, breastfeeding and use in children deserve an individual assessment rather than an online dosing plan. Bring the label, your medical history and all medicines and supplements to your clinician or pharmacist. If you think you are having a serious reaction, or experience trouble breathing or collapse, obtain urgent emergency help.</p>
+
+      <h2>A practical review: read the label before the appointment</h2>
+
+      <p>Bring a photo of the front and supplement facts panel, the full list of other products and medicines, and the number of migraine-feature days you have observed if your clinician has already assessed the pattern. Ask: Is magnesium an appropriate option for me? Which formulation evidence applies? Does my kidney health or medication list change the safety assessment? How would we judge benefit and side effects, and when should we review the plan? Do not add, combine or change a supplement in response to an app or diary.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>Is one magnesium form best for migraine?</h3>
+      <p>Studies have used different formulations; evidence does not establish a single best form for every individual. Discuss the exact product with a professional.</p>
+
+      <h3>How much magnesium should I take for migraine?</h3>
+      <p>There is no suitable universal amount for this article to recommend. Research amounts can exceed usual safety limits. Your clinician and pharmacist can assess your situation and, if appropriate, advise on the product and amount.</p>
+
+      <h3>How do I know if it is helping?</h3>
+      <p>Track the outcomes your healthcare professional agrees are relevant. A change in the diary does not prove a supplement caused it, and there is no guaranteed time to benefit.</p>
+
+      <h2>Sources</h2>
       <ul>
-        <li><strong>Magnesium oxide:</strong> commonly used in migraine studies and inexpensive, but less well absorbed and more likely to cause diarrhea.</li>
-        <li><strong>Magnesium citrate:</strong> better absorbed, but can also have a laxative effect.</li>
-        <li><strong>Magnesium glycinate:</strong> well absorbed and generally gentler on the stomach, a popular choice for people with sensitive digestion.</li>
-        <li><strong>Magnesium threonate:</strong> marketed for brain benefits, though evidence specific to migraine is limited.</li>
+        <li><a href="https://ods.od.nih.gov/factsheets/magnesium-HealthProfessional/">NIH ODS: Magnesium</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/8792038/">Peikert et al. (1996): placebo-controlled trial</a></li>
+        <li><a href="https://www.nccih.nih.gov/health/providers/digest/headaches-and-complementary-health-approaches-science">NCCIH: Headaches and complementary health approaches</a></li>
+        <li><a href="https://www.healthquality.va.gov/guidelines/pain/headache/VA-DoD-CPG-Headache-Full-CPG.pdf#page=178">2023 U.S. VA/DoD Headache guideline</a></li>
+        <li><a href="https://www.nccih.nih.gov/health/using-dietary-supplements-wisely">NCCIH: Using dietary supplements wisely</a></li>
+        <li><a href="https://www.nccih.nih.gov/health/know-science/how-medications-and-supplements-can-interact/talk-with-your-health-care-providers">NCCIH: Talk with your health care providers</a></li>
+        <li><a href="https://www.nhs.uk/conditions/migraine/">NHS: Migraine</a></li>
       </ul>
-
-      <p>There isn't strong evidence that one form is clearly better for migraine. Many people choose based on tolerance.</p>
-
-      <h2>How Much?</h2>
-
-      <p>Studies often used around 400 to 600 mg per day of elemental magnesium. Check labels carefully, since products list different amounts. Many doctors suggest starting lower and increasing gradually to reduce stomach upset. It can take two to three months to judge effect. Always confirm the right dose with your doctor or pharmacist.</p>
-
-      <h2>Side Effects and Safety</h2>
-      <ul>
-        <li>Diarrhea and stomach cramps are the most common side effects</li>
-        <li>People with kidney disease should not take magnesium supplements without medical advice</li>
-        <li>Magnesium can interact with some antibiotics, osteoporosis medications, and other drugs, so spacing doses may be needed</li>
-        <li>If you're pregnant, talk to your doctor before starting</li>
-      </ul>
-
-      <h2>Food Sources</h2>
-
-      <p>Leafy greens, nuts, seeds, legumes, whole grains, and dark chocolate contain magnesium. Our post on <a href="/blog/what-to-eat-to-prevent-migraines">what to eat to prevent migraines</a> has more. Diet alone usually doesn't reach study doses, but it supports overall intake.</p>
-
-      <p>Magnesium is often combined with other supplements. See <a href="/blog/riboflavin-coq10-migraine">riboflavin and CoQ10 for migraine</a>. For other non-drug options, see <a href="/blog/natural-migraine-relief">natural migraine relief</a>.</p>
-
-      <h2>Is It Working?</h2>
-
-      <p>Supplements are hard to judge because effects are modest and gradual. A good test needs a clear before-and-after count of migraine days. Logging attacks in MigraineCast gives you that baseline and lets you compare after a few months. Because the app tracks weather too, you can tell whether a better month reflected the magnesium or just calmer weather.</p>
-
-      <blockquote>
-        <p>Give your supplement a fair test with real numbers. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>What type of magnesium is best for migraines?</h3>
-      <p>Studies often used magnesium oxide, but glycinate and citrate are better absorbed. Glycinate is often easier on the stomach. There's no strong evidence that one form is clearly superior for migraine.</p>
-
-      <h3>How much magnesium should I take for migraines?</h3>
-      <p>Studies often used about 400 to 600 mg of elemental magnesium daily. Confirm the right dose with your doctor, especially if you have kidney issues or take other medications.</p>
-
-      <h3>How long does magnesium take to work for migraines?</h3>
-      <p>It typically takes two to three months of consistent use to judge whether it's helping.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p><em>This information is educational and is not a diagnosis or treatment recommendation. Ask your clinician or pharmacist before starting or changing supplements. Seek emergency or urgent care when indicated; do not use a supplement as a substitute for medical assessment.</em></p>
     `,
   },
   {
     slug: "riboflavin-coq10-migraine",
     title: "Riboflavin and CoQ10 for Migraine Prevention: What Research Supports",
     excerpt:
-      "Riboflavin (vitamin B2) and coenzyme Q10 support energy production in brain cells, and both have been studied for migraine prevention. Here's what the evidence shows and how people use them.",
+      "Call emergency services now for sudden extremely severe headache or new neurological symptoms. Do not combine supplements without professional advice.",
     date: "September 28, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Riboflavin and CoQ10 have been studied for migraine prevention, but evidence is limited. Compare the research and the safety questions worth discussing with your clinician or pharmacist.",
+      safetyNotice: ["For sudden, extremely severe headache, new weakness, speech trouble, sudden vision loss, confusion or a seizure, call your local emergency services now. Do not drive or wait for a supplement.", "Riboflavin and CoQ10 are not emergency headache treatments, and supplements can interact with medicines. Do not copy trial amounts, combine products or change your existing care plan without discussing it with a healthcare professional. This is especially important during pregnancy or breastfeeding, when giving supplements to children, or when taking anticoagulants, diabetes medicines or cancer treatments."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "If your clinician has assessed your familiar migraine pattern, MigraineCast can optionally help you record the dates, symptoms and effects on daily life for a planned review. It cannot prove a supplement is working, check interactions or determine whether a supplement is safe.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>Alongside <a href="/blog/magnesium-for-migraine">magnesium</a>, two other supplements come up often in migraine prevention: riboflavin (vitamin B2) and coenzyme Q10 (CoQ10). Both play roles in how cells produce energy, and that's exactly why researchers became interested in them.</p>
+      <p>Riboflavin (vitamin B2) and coenzyme Q10 (CoQ10) are often mentioned together when discussing migraine prevention. They are different substances, and the evidence for one should not automatically be applied to the other. The useful question is not whether a supplement is natural; it is what researchers actually observed, how certain that observation is and whether the option is safe for a particular person.</p>
 
-      <h2>The Energy Theory of Migraine</h2>
+      <h2>Riboflavin: a promising finding, not a guarantee</h2>
 
-      <p>One theory suggests that brains of people with migraine may have trouble meeting energy demands, particularly in mitochondria, the parts of cells that produce energy. When energy supply is stretched, the brain may be more vulnerable to triggers. That could help explain why things like <a href="/blog/skipping-meals-migraine-trigger">skipped meals</a>, <a href="/blog/lack-of-sleep-migraine-trigger">poor sleep</a>, and stress can tip the balance. Riboflavin and CoQ10 both support mitochondrial function.</p>
+      <p>Riboflavin has roles in normal cellular metabolism. Researchers have investigated migraine and mitochondrial function, but this hypothesis does not prove that a person with migraine has a riboflavin deficiency. In a placebo-controlled randomized study published in 1998, involving 55 people, riboflavin was associated with fewer attacks and headache days over the study period. The NIH Office of Dietary Supplements summarizes a broader set of small studies, not all of which found benefit. The results are encouraging, but a small positive trial is not enough to predict your own response.</p>
 
-      <h2>Riboflavin (Vitamin B2)</h2>
+      <h2>CoQ10: what has actually been studied?</h2>
 
-      <p><strong>Evidence:</strong> Several small trials found that high-dose riboflavin reduced migraine frequency compared with placebo. Headache guidelines have rated it as "probably effective" for prevention.</p>
+      <p>CoQ10 is involved in cellular energy processes. In a small randomized controlled trial published in 2005, 42 patients were studied and investigators observed better attack-frequency outcomes with CoQ10 than placebo. The NCCIH's review of the wider evidence describes possible improvements in attack frequency and duration, but not a clear reduction in severity, and concludes that uncertainties remain. In the 2023 U.S. VA/DoD headache guideline, the available evidence was considered insufficient to endorse or reject vitamin B2 or CoQ10 for headache prevention. This is a more cautious interpretation than treating either as reliably effective for everyone.</p>
 
-      <p><strong>Typical dose used in studies:</strong> 400 mg daily, far more than dietary intake.</p>
+      <h2>Why the combination label deserves a closer look</h2>
 
-      <p><strong>Time to work:</strong> Often around three months.</p>
+      <p>A product marketed for migraine may include multiple vitamins, minerals or plant extracts, each of which can have its own risks. There is no reason to assume that a mixture duplicates the benefits observed in studies of individual substances. Nor does an absence of an established upper limit for riboflavin imply that any amount is safe: high-intake safety evidence has limitations. You may already take the same ingredient in a multivitamin. Bring all supplement containers to your pharmacist for review rather than selecting a blend or changing a product yourself.</p>
 
-      <p><strong>Side effects:</strong> Generally well tolerated. It commonly turns urine bright yellow, which is harmless. Occasional mild stomach upset.</p>
+      <h2>Safety considerations are different for the two substances</h2>
 
-      <h2>Coenzyme Q10</h2>
+      <p>For riboflavin, the very limited reports of adverse effects in existing research are not proof of unlimited safety. For CoQ10, the NIH's NCCIH notes mild effects including digestive discomfort or disturbed sleep and identifies possible interactions with warfarin and insulin, as well as incompatibility with some cancer treatments. That does not mean these are the only concerns. Individual review is particularly important if you are pregnant, nursing, planning pregnancy, caring for a child or using other medicines. A pharmacist or clinician can check the ingredients and your treatment plan; do not stop prescribed medicines to replace them with supplements.</p>
 
-      <p><strong>Evidence:</strong> Small trials suggest CoQ10 may reduce migraine frequency. Guidelines have rated it as "possibly effective." Some research also suggests people with migraine may have lower CoQ10 levels.</p>
+      <h2>A useful shared-decision example</h2>
 
-      <p><strong>Typical doses used in studies:</strong> Often 100 mg three times daily, or 150 to 300 mg daily in other studies.</p>
+      <p>Imagine that after a clinician-directed change, a person records six migraine-feature days in one month and four in the next. That may be worth discussing, but even a good diary does not establish the supplement caused the difference: ordinary variation, other treatments, missing entries and several simultaneous changes can affect the count. At a planned follow-up, take the ingredient labels, changes already agreed with your clinician, headache-day records, daily function, side effects and any concerns. Ask what outcome would matter for you, how long the clinician wants to assess it, what risks or interactions need consideration, and when the plan will be reviewed. Do not make a supplement trial or combination decision from that hypothetical example.</p>
 
-      <p><strong>Time to work:</strong> Around three months.</p>
+      <h2>Frequently asked questions</h2>
 
-      <p><strong>Side effects:</strong> Usually mild, such as stomach upset or trouble sleeping if taken late. It may interact with blood thinners like warfarin and possibly with blood pressure medications.</p>
+      <h3>Does vitamin B2 prevent migraine?</h3>
+      <p>Small studies suggest possible benefit but findings are not uniform. It is not a guaranteed prevention treatment.</p>
 
-      <h2>Combination Products</h2>
+      <h3>Does CoQ10 work better than riboflavin?</h3>
+      <p>These studies do not establish which is better for a particular person. Discuss their evidence and your circumstances with a professional instead of ranking them by online claims.</p>
 
-      <p>Some supplements combine riboflavin, CoQ10, and magnesium, sometimes with feverfew or other ingredients. These can be convenient, but check the doses of each ingredient to make sure they match what's been studied.</p>
+      <h3>Can I take both together or add magnesium?</h3>
+      <p>The article cannot determine whether a combination is appropriate or safe. Ask a clinician or pharmacist to review the full ingredient and medication list before any change.</p>
 
-      <h2>Safety Notes</h2>
+      <h3>How much should I take?</h3>
+      <p>The correct amount, if a supplement is appropriate at all, requires individual advice. No treatment dose or dosing schedule is recommended here.</p>
+
+      <h2>Sources</h2>
       <ul>
-        <li>Talk to your doctor before starting, especially if you take other medications or are pregnant or breastfeeding</li>
-        <li>Supplements aren't regulated as strictly as medications, so choose reputable brands with third-party testing</li>
-        <li>Supplements can complement, but don't replace, medical treatment for frequent or severe migraines</li>
+        <li><a href="https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/">NIH ODS: Riboflavin</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/9484373/?dopt=Abstract">Schoenen et al. (1998): placebo-controlled trial</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/15728298/">Sándor et al. (2005): randomized controlled trial</a></li>
+        <li><a href="https://www.nccih.nih.gov/health/coenzyme-q10">NCCIH: Coenzyme Q10</a></li>
+        <li><a href="https://www.nccih.nih.gov/health/providers/digest/headaches-and-complementary-health-approaches-science">NCCIH: Headaches and complementary health approaches</a></li>
+        <li><a href="https://www.healthquality.va.gov/guidelines/pain/headache/VA-DoD-CPG-Headache-Full-CPG.pdf#page=178">2023 U.S. VA/DoD Headache guideline</a></li>
+        <li><a href="https://www.nccih.nih.gov/health/using-dietary-supplements-wisely">NCCIH: Using dietary supplements wisely</a></li>
+        <li><a href="https://www.nccih.nih.gov/health/know-science/how-medications-and-supplements-can-interact/talk-with-your-health-care-providers">NCCIH: Talk with your health care providers</a></li>
+        <li><a href="https://www.nhs.uk/conditions/migraine/">NHS: Migraine</a></li>
       </ul>
-
-      <p>For a broader look at non-drug options, see our <a href="/blog/natural-migraine-relief">natural migraine relief</a> guide.</p>
-
-      <h2>How to Test It Fairly</h2>
-
-      <p>Because these supplements take months and effects are modest, you need a clear before-and-after comparison. Start one at a time if you can, so you know what's making a difference.</p>
-
-      <p>Logging attacks in MigraineCast gives you a monthly baseline before starting and a comparison after three months. The app's weather tracking matters here too: if the three months you're testing happen to be a stormy season, you'll want to know that before deciding the supplement didn't work. The Insights tab and Download Report make that comparison easy to share with your doctor.</p>
-
-      <blockquote>
-        <p>Find out whether your supplement is pulling its weight. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Does riboflavin help migraines?</h3>
-      <p>Studies suggest high-dose riboflavin (typically 400 mg daily) may reduce migraine frequency for some people. It's considered probably effective for prevention.</p>
-
-      <h3>How much CoQ10 should I take for migraines?</h3>
-      <p>Studies have used doses from about 150 to 300 mg daily, often divided. Ask your doctor what's appropriate for you.</p>
-
-      <h3>Can I take magnesium, riboflavin, and CoQ10 together?</h3>
-      <p>Many people do, and combination products exist. Talk to your doctor first, especially if you take other medications.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p><em>Educational only; not a diagnosis, prescription or recommendation to start, combine or change supplements. Consult a qualified clinician or pharmacist for your circumstances. Seek urgent or emergency care when indicated.</em></p>
     `,
   },
   {

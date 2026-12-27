@@ -24,7 +24,10 @@ for (const [slug,date,category,checks] of cases) {
  });
 }
 test('safety notice is scoped, rendered between the excerpt and hero, and not a form',()=>{
- assert.equal(source.match(/      safetyNotice: \[/g)?.length,5);
+ // Future reviewed safety articles may also use this opt-in field. Every opt-in must have a routine-only footer.
+ const posts = source.split(/\n    slug: "/).filter(post => post.includes('      safetyNotice: ['));
+ assert.ok(posts.length >= cases.length);
+ for (const post of posts) assert.ok(post.includes('For routine follow-up only'));
  const start=template.indexOf('editorial?.safetyNotice?.length');
  assert.ok(start>template.indexOf('{post.excerpt}'));
  assert.ok(start<template.indexOf('The postdrome illustration appears'));
