@@ -3300,62 +3300,70 @@ const posts: BlogPost[] = [
   },
   {
     slug: "storm-headaches-explained",
-    title: "Storm Headaches Explained: Why Thunderstorms Set Off Migraines",
+    title: "Storm Headaches Explained: Can Thunderstorms Trigger Migraine?",
     excerpt:
-      "If you can feel a storm coming before the first raindrop falls, you're not imagining it. Here's what's actually happening in the atmosphere — and in your nervous system — when a storm rolls in.",
+      "Headaches before or during a storm can feel predictable. Learn what pressure and lightning research shows, what it cannot predict and how to track your own pattern.",
     date: "July 14, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "Keep weather context and your symptom history together", description: "Use MigraineCast to keep clearer notes for your next conversation with your healthcare team.", label: "Download MigraineCast free on iOS" },
+    },
     content: `
-      <p>Some people check the radar to know a storm is coming. Others just know — because the pressure behind their eyes told them hours before the sky darkened.</p>
+      <p>The weather looks calm this morning. By lunchtime your head hurts, and the storm does not arrive until evening. You might wonder whether the weather has something to do with it. That is a reasonable question, especially if you have noticed similar timing before. But a headache before a thunderstorm does not prove that the storm caused it.</p>
+      <p>Some people living with migraine report sensitivity to weather. A “storm headache” is not a diagnosis, and no forecast can reliably identify the cause of an individual attack or tell you when it will start. Here is how to understand the possible connection without letting the weather dictate your day.</p>
 
-      <p>"Storm headaches" aren't an official diagnosis, but the pattern is one of the most commonly reported in weather-sensitive migraine sufferers: an attack that begins hours or even a day before a thunderstorm arrives, often peaking as the storm hits. Here's what's actually going on.</p>
+      <h2>Why might headaches occur before a thunderstorm?</h2>
+      <p>Weather systems can bring changes in atmospheric pressure, temperature, humidity, wind and light. These variables often change together. According to the <a href="https://www.weather.gov/spotterguide/life">National Weather Service thunderstorm life-cycle guide</a>, storms can develop locally as rising air builds a cloud and rain and downdrafts develop later. A moving weather system can also reach different places at different times. Neither all storms nor their pressure patterns follow a fixed 12–48-hour lead time.</p>
+      <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/41245912/">2025 systematic review of barometric pressure and migraine</a> found inconsistent results across 14 studies. Some reported associations with attack frequency, while findings about severity were less clear. The studies do not establish a universal pressure change or time interval that predicts an attack.</p>
+      <p>It is also important to distinguish a pressure change over time from a spatial pressure gradient. For example, 1014 to 1006 hPa at the same location over 12 hours is a fall of 8 hPa. This describes the weather, not your medical risk. Our <a href="/blog/barometric-pressure-gradient-explained">pressure gradient and pressure change guide</a> explains the difference.</p>
 
-      <h2>The Storm Starts Working on You Before It Arrives</h2>
+      <h2>What does the research say about lightning and migraine?</h2>
+      <p>A <a href="https://journals.sagepub.com/doi/abs/10.1177/0333102412474502">2013 observational study in Cephalalgia</a> followed 90 people with migraine in two US regions. Headaches were more frequent on days with lightning; the association weakened after statistical adjustment for other storm-related weather variables but remained in that dataset. The authors advised caution until replicated.</p>
+      <p>This was a comparison of days, not the exact hour before a thunderstorm. It does not show that lightning directly causes an attack, establish an electrical or chemical mechanism, or provide an individual risk estimate. Our <a href="/blog/hour-before-thunderstorm-migraine-risk">guide to headaches in the hour before a storm</a> discusses why the timing matters for your diary but is not a special medical warning window.</p>
 
-      <p>A thunderstorm is, atmospherically speaking, a low-pressure event. As a storm system approaches, barometric pressure begins falling — often 12 to 48 hours ahead of the storm itself. For pressure-sensitive people, that decline is the trigger, not the rain or thunder.</p>
+      <h2>A storm may coincide with several changes at once</h2>
+      <ul>
+      <li><strong>Pressure:</strong> Note the direction, amount and time interval, using a consistent weather source.</li>
+      <li><strong>Temperature and humidity:</strong> Note changes without assuming a fixed amount triggers migraine. See our <a href="/blog/temperature-drop-migraine-trigger">temperature-drop and migraine guide</a>.</li>
+      <li><strong>Wind and sensory conditions:</strong> Wind, flashing light or thunder may feel uncomfortable, especially during an attack. See our <a href="/blog/wind-gusts-migraine-trigger">wind gusts guide</a>.</li>
+      <li><strong>Daily routine:</strong> A night of interrupted sleep, changes to meals or other circumstances can coincide with a storm. Record them too rather than assuming pressure explains everything.</li>
+      </ul>
+      <p>The <a href="https://migrainetrust.org/live-with-migraine/self-management/common-triggers/">Migraine Trust's trigger guide</a> explains that multiple factors may contribute, and that some experiences assumed to be triggers may actually be early migraine symptoms. Not everyone has identifiable triggers.</p>
 
-      <p>This is why storm headaches feel so uncannily predictive. Your nervous system isn't forecasting the storm; it's responding to the pressure drop that <em>precedes</em> the storm. By the time lightning shows up, the trigger fired long ago.</p>
+      <h2>What to do when a storm is forecast</h2>
+      <ol>
+      <li>Check trusted local weather alerts for actual storm hazards. The <a href="https://www.weather.gov/safety/lightning">National Weather Service lightning safety guidance</a> is a useful resource; follow the relevant weather authority where you live.</li>
+      <li>Look at the forecast as weather context, not a medical countdown. Our <a href="/blog/48-hour-warning-window">two-day weather outlook guide</a> explains how to follow a pressure trend without assuming symptoms are due.</li>
+      <li>Maintain a routine that works for you, including regular meals, sleep and hydration. Have your usual clinician-agreed migraine plan accessible. Do not start, stop or reschedule medication based solely on a storm prediction.</li>
+      <li>Record a short note if symptoms occur. If it is helpful, compare it with actual local observations later; you do not have to keep refreshing a forecast throughout the day.</li>
+      </ol>
+      <p>The <a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">Migraine Trust's weather advice</a> encourages manageable preparation without allowing a forecast to rule daily life. You have not missed a treatment window simply because rain arrived or the sky darkened.</p>
 
-      <p>The steeper and faster the pressure drop, the more people tend to report symptoms. Severe thunderstorms and fast-moving squall lines produce sharper drops than slow drizzly systems, which may be why dramatic storms seem to produce more dramatic headaches.</p>
+      <h2>A simple way to compare storm days and symptom-free days</h2>
+      <p>Instead of remembering only the storms that preceded headaches, record the same information on days with and without symptoms. For example, here are three fictional diary entries; the pressure readings are changes over 12 hours and are not medical thresholds.</p>
+      <p class="sm:hidden text-sm">Swipe the table horizontally to see all columns.</p><div class="overflow-x-auto"><table class="min-w-[420px] text-text"><thead><tr><th>Observation</th><th>Pressure change</th><th>Symptoms / other context</th></tr></thead><tbody>
+      <tr><td class="text-text">Stormy afternoon</td><td class="text-text">−8 hPa</td><td class="text-text">Headache at 13:15; interrupted sleep the previous night</td></tr>
+      <tr><td class="text-text">Stormy evening</td><td class="text-text">−8 hPa</td><td class="text-text">No symptoms; usual sleep and meals</td></tr>
+      <tr><td class="text-text">Dry afternoon</td><td class="text-text">−1 hPa</td><td class="text-text">Headache at 15:00; missed lunch</td></tr>
+      </tbody></table></div>
+      <p>These invented examples illustrate why one match is not proof of causation and why non-matching days matter. Compare measurements from the same source, location, measurement type and interval. The free <a href="/tools/barometric-pressure-calculator">barometric pressure calculator</a> calculates differences, while the <a href="/tools/pressure-journal">Pressure and Migraine Journal</a> helps you keep observations together. Neither provides a medical diagnosis.</p>
+      <p>Our own <a href="/research/air-pressure-2025">2025 comparison of 16 city weather stations using NOAA data</a> shows why local pressure patterns can differ greatly. It contains weather observations only, no patient records, and does not rank cities by migraine risk. The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust diary guide</a> describes how to make a useful record to share with your healthcare team.</p>
 
-      <h2>It's Not Just Pressure</h2>
-
-      <p>Thunderstorms stack several potential triggers on top of each other:</p>
-
-      <p><strong>Humidity spikes.</strong> The muggy, heavy air ahead of a storm is a frequently reported trigger on its own, and it compounds pressure sensitivity.</p>
-
-      <p><strong>Temperature swings.</strong> Storm fronts often drop the temperature 10–20 degrees in a few hours — another documented headache correlate.</p>
-
-      <p><strong>Lightning itself.</strong> A University of Cincinnati study found that migraine risk rose measurably on days with nearby lightning activity, even after controlling for other weather factors. The mechanism isn't settled — electromagnetic changes, ozone, and storm-driven changes in airborne particles have all been proposed.</p>
-
-      <p><strong>Sensory and sleep disruption.</strong> Nighttime storms fragment sleep, and poor sleep is one of the most reliable migraine triggers there is. A storm that wakes you at 3 a.m. can hand you a next-day migraine through the sleep pathway alone.</p>
-
-      <h2>What You Can Do About Storm Headaches</h2>
-
-      <p><strong>Move your warning window forward.</strong> If you wait for dark clouds, you've missed your intervention window. Watch the pressure trend in the forecast, not the rain icon — a falling trend today means your risk window opens tonight and tomorrow. Our guide to <a href="/blog/48-hour-warning-window">reading forecasts like a neurologist</a> walks through exactly what to look for.</p>
-
-      <p><strong>Front-load the basics.</strong> In the 24 hours before a forecasted storm: hydrate deliberately, protect your sleep, keep caffeine steady, and avoid stacking other known triggers like alcohol or skipped meals. You can't stop the storm, but you can lower the total load on your system while it passes.</p>
-
-      <p><strong>Have your acute plan ready.</strong> Many people do best treating at the first prodrome sign rather than waiting to see if the headache "really" develops. If you're unsure whether your acute medication is pulling its weight, our free <a href="/tools/medication-effectiveness-calculator">Medication Effectiveness Calculator</a> can help you frame that conversation with your doctor.</p>
-
-      <p><strong>Confirm it's actually storms.</strong> Memory is a poor scientist. Run your past attack dates through the <a href="/tools/weather-trigger-checker">Weather Trigger Checker</a> to see whether pressure drops really preceded them — some people discover their "storm headaches" track better with sleep or hormones than weather.</p>
-
-      <h2>When a Storm Headache Isn't a Storm Headache</h2>
-
-      <p>A sudden, severe, "worst of my life" headache during any weather deserves immediate medical attention — that's true regardless of storms. And if your headaches are changing in character, frequency, or intensity, that's a conversation for a doctor, not a weather app.</p>
+      <h2>When not to assume a headache is caused by weather</h2>
+      <p>Seek emergency medical care for a sudden, extremely severe headache (often called a thunderclap headache), especially if there are new neurological symptoms such as weakness or confusion. A headache with fever and a stiff neck can also need urgent assessment. New or changing headache patterns deserve medical review. See the <a href="https://www.mayoclinic.org/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201?p=1">Mayo Clinic guidance on when to seek care</a>. A thunderstorm is not a reason to dismiss a red-flag symptom.</p>
+      <p>When weather timing keeps coming up in your own diary, a useful next step is to review that record with your doctor or headache specialist rather than treating every storm as a medical warning.</p>
 
       <h2>Frequently Asked Questions</h2>
-
-      <h3>Why do I get a headache before a thunderstorm?</h3>
-      <p>Barometric pressure starts falling 12–48 hours before a storm arrives. For pressure-sensitive migraine sufferers, that pre-storm decline is the actual trigger — which is why the headache often begins well before the rain does.</p>
-
-      <h3>Can lightning trigger migraines?</h3>
-      <p>One well-known study found migraine risk increased on days with nearby lightning activity, independent of other weather factors. The mechanism isn't confirmed, but electromagnetic changes and storm-related air chemistry are leading hypotheses.</p>
-
-      <h3>How do I prevent storm headaches?</h3>
-      <p>You can't prevent the storm, but you can use the warning window: watch pressure trends in the forecast, hydrate and protect sleep in the 24–48 hours beforehand, avoid stacking other triggers, and have your acute treatment plan ready at the first warning sign.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. If your headaches are severe, sudden, or changing in pattern, see a doctor promptly.</em></p>
+      <h3>Can you get a headache before a thunderstorm?</h3>
+      <p>Yes. Some people report symptoms before storms, and weather may matter for some people with migraine. Timing alone does not establish that the weather caused an attack.</p>
+      <h3>Can lightning trigger migraine?</h3>
+      <p>A small observational study found more headaches on lightning days, but did not prove a direct biological mechanism or predict individual attacks.</p>
+      <h3>How can I prevent storm headaches?</h3>
+      <p>No weather forecast or diary can guarantee prevention. A regular routine and a clinician-agreed migraine plan may help you manage your condition, and a diary may help you identify patterns to discuss with your healthcare team.</p>
+      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment, consult your doctor or headache specialist.</em></p>
     `,
   },
   {

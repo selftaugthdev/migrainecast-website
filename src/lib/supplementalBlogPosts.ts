@@ -146,6 +146,83 @@ const missingDaysRevision: Partial<BlogPost> = {
   `,
 };
 
+// Editorial overrides preserve the original topic slug, index-based publication date,
+// category, and image. Only these explicitly selected articles are replaced.
+type DiaryRevision = Pick<BlogPost, "title" | "excerpt" | "editorial" | "content">;
+const diaryRevisions: Partial<Record<string, DiaryRevision>> = {
+  "how-to-review-a-new-preventive-treatment-when-your-migraine-pattern-already-varies-month-to-month": {
+    title: "Is Your Migraine Prevention Helping? How to Compare Months",
+    excerpt: "Compare migraine days, daily function and treatment changes across months, without mistaking a single good or bad week for a treatment result.",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Keep a record between appointments", "description": "Use MigraineCast to log attacks, symptoms and daily context for discussion with your prescriber. A diary cannot establish that treatment caused a change.", "label": "Download MigraineCast free for iPhone"},
+    },
+    content: `
+    <p>You start a new preventive treatment and the next month feels better. Is that the treatment working, or simply the kind of good month you sometimes have anyway? If your migraine pattern naturally fluctuates, one month can tell you less than you expect. A useful treatment review compares several observations over time and includes how migraine affects your everyday life, not just how many attacks you can remember.</p>
+    <p>Prevention and acute treatment answer different questions. Acute treatment is used in connection with an attack; preventive treatment aims to reduce the future burden of migraine. Your prescriber will tell you when to assess your particular treatment, given its expected effects, risks and dosing schedule. <a href="https://www.nice.org.uk/guidance/cg150/resources/headaches-in-over-12s-diagnosis-and-management-pdf-35109624582853#page=16">NICE guideline CG150, recommendation 1.3.27</a>, recommends revisiting whether preventive treatment should continue within a three-to-six-month period after starting it; individual treatments may have their own assessment rules. This is not a reason to postpone contacting a clinician about side effects or concerning symptoms.</p>
+    <h2>Compare a baseline rather than your worst month</h2>
+    <p>If you already have records, keep the months before the treatment visible. Record the start date and any clinician-directed changes alongside subsequent diary data. Use the same definition of a migraine day each time, record days with any headache and days with acute medication separately, and include days you could not do usual activities. Mark missing days as unknown, rather than assuming they were symptom-free. Do not delay prescribed care just to collect a baseline.</p>
+    <p>An invented example: in three 28-day baseline periods, Alex logged 7, 11 and 8 migraine-feature days with all days recorded (mean 8.7). In three follow-up periods Alex recorded 6, 8 and 5 (mean 6.3), again with all days recorded. The first follow-up alone could be ordinary variation; the sequence gives a more useful picture. Alex also logged fewer days of interrupted work, but new bothersome side effects. These numbers illustrate a diary technique, not a response threshold or treatment recommendation.</p>
+    <h2>Bring a summary that makes the appointment useful</h2>
+    <p>Include the comparison periods, number of fully recorded days, medication and prescribed changes, headache/migraine-feature days, acute medication days, functional impact and potential adverse effects. Ask the clinician which measure is most appropriate for this treatment, what changes would be meaningful in your situation, and when they want to review the plan. Do not alter or discontinue prescribed medication based only on the diary or an app. If you have new symptoms or side effects, ask for clinical guidance rather than waiting for the scheduled review.</p>
+    <p>MigraineCast can help you keep a diary between appointments. Your records support a conversation with a clinician; they cannot establish whether a medication caused a change. For the day-by-day counting method, see the companion <a href="/blog/counting-migraine-days-vs-attacks-a-plain-english-walkthrough-with-a-sample-month">guide to migraine days versus attacks</a>.</p>
+    <p>Sources: <a href="https://www.nice.org.uk/guidance/cg150/resources/headaches-in-over-12s-diagnosis-and-management-pdf-35109624582853#page=11">NICE CG150 recommendation 1.3.1 (headache diaries)</a>, <a href="https://www.nice.org.uk/guidance/cg150/resources/headaches-in-over-12s-diagnosis-and-management-pdf-35109624582853#page=16">recommendation 1.3.27 (preventive treatment review)</a> and <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=24">ICHD-3 section 1.3 (chronic migraine)</a>.</p>
+    <p><em>General education, not individual medical advice or a treatment recommendation.</em></p>
+    `,
+  },
+  "counting-migraine-days-vs-attacks-a-plain-english-walkthrough-with-a-sample-month": {
+    title: "Migraine Days vs. Attacks: Count Both With a Sample Month",
+    excerpt: "One migraine attack may span several calendar days. See how to record headache days, migraine-feature days and attack starts without double-counting.",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Record the observations, not just a count", "description": "Use MigraineCast to log familiar attack symptoms and timing between appointments. Discuss the right counting method with your clinician.", "label": "Download MigraineCast free for iPhone"},
+    },
+    content: `
+    <p>A migraine that starts before bedtime and continues the next morning may span two calendar days, even if it is one continuous episode. Counting attack starts tells you something different from counting affected days. For a useful diary, record both without forcing them to be equal.</p>
+    <p>For this example, a headache day means a calendar date with any headache, and a migraine-feature day means a date with the migraine features you are already tracking with your clinician. An attack start is the beginning of a distinct episode when that can reasonably be identified. These are practical diary labels, not diagnostic criteria. Agree on definitions with your clinician if your symptoms include aura without pain or frequent, continuous headache.</p>
+    <h2>Follow this fictional 30-day calendar</h2>
+    <p>Days 2–3: head pain with familiar migraine features starts at 8 pm on day 2 and continues until noon day 3. Day 8: a familiar migraine episode starts and resolves on the same date. Day 12: mild headache without the migraine features being tracked. Days 19–21: one continuous familiar event starts on day 19 and resolves on day 21. Day 24: no diary entry; mark as unknown. All other dates: explicitly recorded symptom-free.</p>
+    <p class="sm:hidden text-sm">Swipe the table horizontally to see all columns.</p><div class="overflow-x-auto"><table class="min-w-[420px] text-text"><caption class="text-text font-medium">Fictional 30-day calendar: observed counts only</caption><thead><tr><th scope="col">Days</th><th scope="col">Headache days</th><th scope="col">Migraine-feature days</th><th scope="col">Observed starts</th></tr></thead><tbody><tr><th scope="row">2–3</th><td class="text-text">2</td><td class="text-text">2</td><td class="text-text">1</td></tr><tr><th scope="row">8</th><td class="text-text">1</td><td class="text-text">1</td><td class="text-text">1</td></tr><tr><th scope="row">12</th><td class="text-text">1</td><td class="text-text">0</td><td class="text-text">0</td></tr><tr><th scope="row">19–21</th><td class="text-text">3</td><td class="text-text">3</td><td class="text-text">1</td></tr><tr><th scope="row">24 (unknown)</th><td class="text-text">Unknown</td><td class="text-text">Unknown</td><td class="text-text">Unknown</td></tr><tr><th scope="row">Other 22 dates</th><td class="text-text">0</td><td class="text-text">0</td><td class="text-text">0</td></tr><tr><th scope="row">Observed totals</th><td class="text-text">7</td><td class="text-text">6</td><td class="text-text">3</td></tr></tbody></table></div>
+    <p>Totals: 7 headache days; 6 migraine-feature days; 3 identified starts; 29 recorded days out of 30. These are observed totals, not a promise that nothing happened on day 24. If acute medication was taken on days 2 and 19, record two medication days separately. Never count multiple doses on the same calendar date as multiple medication days. This is a count of dates, not a recommendation about doses or frequency of treatment.</p>
+    <h2>What if an episode never completely stops?</h2>
+    <p>Record what happened on every date, including severity, symptoms and changes in function. If you cannot tell where an attack ends and another begins, mark the start/end uncertain and keep the daily record. The <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=24">International Headache Society’s classification (ICHD-3, section 1.3)</a> recognizes that counting individual episodes can be especially difficult in frequent or continuous headache. A day-by-day record can be more informative than a forced attack count. Your clinician can apply the correct clinical definitions, including for chronic migraine; self-counting alone does not establish a diagnosis.</p>
+    <p>Seek emergency medical help for a severe sudden headache or new neurological symptoms such as weakness, trouble speaking or new vision loss. Do not rely on the count to decide whether concerning symptoms need attention. See <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a>.</p>
+    <p>Use the MigraineCast diary to record symptoms and dates as they occur. If symptoms stop and later return, see the companion <a href="/blog/is-this-a-new-migraine-or-the-same-attack-returning-what-to-record">guide to recording recurrence</a> instead of deciding automatically that a new attack has begun. For longer-term charts, see our <a href="/blog/how-to-review-a-new-preventive-treatment-when-your-migraine-pattern-already-varies-month-to-month">preventive treatment review</a>.</p>
+    <p>Sources: <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=24">ICHD-3 chronic migraine</a> and <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=209">definition of terms</a>; <a href="https://www.nice.org.uk/guidance/cg150/resources/headaches-in-over-12s-diagnosis-and-management-pdf-35109624582853#page=7">NICE CG150 headache diary</a>; <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine</a>.</p>
+    <p><em>General education, not a diagnosis or individual treatment advice.</em></p>
+    `,
+  },
+  "is-this-a-new-migraine-or-the-same-attack-returning-what-to-record": {
+    title: "Is It a New Migraine Attack or the Same One Returning?",
+    excerpt: "Learn what to log when migraine pain improves and later returns, including symptom-free intervals and uncertainty, for a clearer clinical discussion.",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Bring a clearer timeline to your clinician", "description": "Keep familiar attack timing and symptoms in MigraineCast. The diary cannot determine whether a returning symptom is safe or a separate attack.", "label": "Download MigraineCast free for iPhone"},
+    },
+    content: `
+    <p>You feel relief after a migraine, then the familiar pain comes back later. It is natural to wonder whether this is a separate attack. A diary does not have to settle that question. A precise timeline can be more helpful than choosing an attack label before you know the answer.</p>
+    <p>The <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=209">International Headache Society (ICHD-3 definition of terms)</a> notes that symptoms returning within 48 hours after successful relief with medication can reflect either a relapse or another attack. This is not a universal 48-hour cutoff for deciding what happened. It matters whether pain truly stopped, whether other symptoms continued, exactly when the symptoms returned, and whether the later episode was typical of your previous migraine.</p>
+    <h2>Example: capture the interval rather than assume the answer</h2>
+    <p>Monday 7 am: familiar headache with nausea begins. 9 am: Alex takes the acute treatment already prescribed by their clinician. 11 am: pain improves but never reaches zero; light sensitivity remains. 6 pm: pain worsens again. This is an observed worsening after partial relief, not a confidently identified new start.</p>
+    <p>In another fictional scenario, Monday 11 am: Alex is pain-free and nausea resolves. Tuesday 8 am: familiar pain and nausea return. Log the pain-free interval, whether any other symptoms remained, and the return as separate observations. Do not label it automatically as a new attack or use the interval to decide whether to take another dose.</p>
+    <h2>Five details to put in the diary</h2>
+    <ol><li>When the first symptom began.</li><li>The time and degree of any relief.</li><li>Symptoms that persisted during relief.</li><li>Whether and when you were completely symptom-free.</li><li>The time and character of returning symptoms.</li></ol>
+    <p>If you were asleep or unable to measure the interval, say so. Record medication taken as directed, without changing your regimen to test the pattern. With prolonged or frequently recurring migraine, a day count may still be useful even when attack boundaries are unclear.</p>
+    <h2>When the returning symptoms need assessment</h2>
+    <p>A severe headache that begins suddenly, new weakness, speech difficulty, new loss of vision, confusion or a seizure needs emergency assessment. Do not drive yourself in an emergency. A migraine-like episode lasting beyond 72 hours, aura lasting over an hour, or an attack during pregnancy or just after childbirth warrants urgent clinical advice. A marked change from your usual pattern also deserves medical review. Follow <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine urgent and emergency guidance</a>. Do not wait for an app or diary to classify the episode before seeking help. If a treatment repeatedly gives relief followed by returning symptoms, discuss the timeline with the prescribing clinician rather than adjusting medication yourself.</p>
+    <p>MigraineCast can help preserve the times and observations for your next conversation with a healthcare professional. Recording uncertain attack boundaries is useful information, not a mistake. See the separate <a href="/blog/counting-migraine-days-vs-attacks-a-plain-english-walkthrough-with-a-sample-month">migraine days versus attacks article</a> for calendar-day totals and the <a href="/blog/how-to-review-a-new-preventive-treatment-when-your-migraine-pattern-already-varies-month-to-month">preventive treatment review</a> for longer-term comparison.</p>
+    <p>Sources: <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=209">ICHD-3 definition of terms</a>; <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine urgent and emergency guidance</a>.</p>
+    <p><em>General education, not a diagnosis or advice on when to take medication.</em></p>
+    `,
+  },
+};
+
 export const supplementalPosts: BlogPost[] = topics.map((topic, index) => ({
   ...imageForCategory[topic.category],
   slug: slugify(topic.title),
@@ -155,4 +232,5 @@ export const supplementalPosts: BlogPost[] = topics.map((topic, index) => ({
   category: topic.category,
   content: bodyFor(topic),
   ...(slugify(topic.title) === "how-to-compare-two-months-of-migraine-records-when-you-missed-some-check-ins" ? missingDaysRevision : {}),
+  ...diaryRevisions[slugify(topic.title)],
 }));
