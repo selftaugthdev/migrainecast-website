@@ -2284,91 +2284,38 @@ const posts: BlogPost[] = [
   },
   {
     slug: "silent-migraine-symptoms",
-    title: "Silent Migraine Symptoms: When the Aura Arrives Without the Headache",
-    excerpt:
-      "Zigzag lines in your vision, tingling in your hand, a spreading blind spot — and then nothing. No headache. Silent migraine is real, common in older adults, and frequently mistaken for something more serious.",
+    title: "Silent Migraine Symptoms: Aura Without Headache and Urgent Signs",
+    excerpt: "Aura can occur without head pain, but first-time or new neurological or visual symptoms need emergency assessment. Do not wait for headache.",
     date: "May 26, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Record familiar, assessed aura symptoms", "description": "After appropriate clinical assessment, use MigraineCast to log familiar symptoms and timing for follow-up. It cannot distinguish aura from a new emergency.", "label": "Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>Imagine you're going about your day and a small patch of shimmering light appears in your vision. It slowly expands into an arc of jagged, flickering lines. Part of your visual field disappears. Your hand starts tingling. You're certain something is seriously wrong — possibly a stroke, possibly your eyes.</p>
-
-      <p>Twenty minutes later, everything resolves completely. No headache follows. Nothing.</p>
-
-      <p>What just happened is almost certainly a silent migraine — also called acephalgic migraine, ocular migraine, or migraine equivalent. It's a real and recognized neurological phenomenon, more common than most people realize, and frequently mistaken for something more alarming.</p>
-
-      <h2>What Makes a Migraine "Silent"</h2>
-
-      <p>A silent migraine is a migraine aura that occurs without a subsequent headache phase. In a typical <a href="/blog/migraine-with-aura-symptoms">migraine with aura</a>, the aura lasts 20 to 60 minutes and is followed by a headache. In a silent migraine, the aura comes and goes without triggering the head pain — but everything else about the aura is identical to what would precede a headache.</p>
-
-      <p>The underlying neurology is the same: cortical spreading depression (a slow wave of electrical changes across the cortex) produces the visual, sensory, or other neurological symptoms that define aura. For reasons that aren't fully understood, the subsequent cascade that leads to headache pain doesn't always follow.</p>
-
-      <h2>Common Symptoms of Silent Migraine</h2>
-
-      <p>Silent migraine symptoms are the same as aura symptoms in any migraine with aura. The most common:</p>
-
-      <h3>Visual Disturbances</h3>
-
-      <p>Visual symptoms are by far the most frequently reported. They include:</p>
-
+      <p>You notice a shimmering shape, tingling or a missing patch in your vision, but no headache follows. Migraine aura can occur without head pain, often called silent migraine. However, the absence of headache does not establish that the episode was migraine or that it was harmless. Some of the same symptoms occur with stroke, TIA and eye disorders.</p>
+      <p><strong>Call local emergency services immediately for first-time, new, sudden or unusual neurological or visual symptoms that could be aura or stroke, especially new vision loss, weakness, numbness, facial droop, speech difficulty, confusion, loss of balance or a sudden extremely severe headache.</strong> Request an ambulance, do not drive yourself, and do not wait for a headache or for the symptoms to clear. Even if they resolve, assessment is still needed. See <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke signs</a> and <a href="https://www.nhs.uk/conditions/stroke/symptoms/">NHS stroke guidance</a>.</p>
+      <h2>What is typical aura without headache?</h2>
+      <p>The International Headache Society recognizes a subtype called typical aura without headache. It involves reversible visual, sensory or speech/language symptoms that fulfill clinical aura criteria, without an accompanying or subsequent headache in the specified diagnostic window. This is a diagnosis requiring clinical judgment, particularly because mimics can be difficult to distinguish when there is no head pain. See <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=21">ICHD-3, section 1.2.1.2</a>.</p>
+      <p>People with migraine may experience different types of attacks at different times. Some have aura with headache and other episodes without one. The term “silent migraine” is not a home diagnosis, and it should not be used interchangeably with retinal migraine or other eye conditions.</p>
+      <h2>What symptoms might a clinician ask about?</h2>
       <ul>
-        <li>A scintillating scotoma — a shimmering, flickering arc of zigzag light that typically starts near the center of vision and slowly expands toward the periphery over 15 to 30 minutes, with a blind spot in its center</li>
-        <li>Flashing or flickering lights in part of the visual field</li>
-        <li>A gray or blank area in vision (scotoma without the flickering edge)</li>
-        <li>Visual distortion — things appearing wavy, stretched, or pixelated</li>
-        <li>Tunnel vision or loss of peripheral vision</li>
+        <li><strong>Visual:</strong> a shimmering edge, zigzag line or area where part of the view seems missing. Our <a href="/blog/scintillating-scotoma-explained">scintillating scotoma guide</a> shows one possible visual sequence.</li>
+        <li><strong>Sensory:</strong> tingling or altered sensation, sometimes changing location as it develops.</li>
+        <li><strong>Language:</strong> difficulty using or understanding words; see our <a href="/blog/migraine-aphasia">language aura guide</a>.</li>
       </ul>
-
-      <p>These symptoms affect the visual field, not just one eye — which means they're related to how the brain processes vision, not to anything wrong with the eye itself.</p>
-
-      <h3>Sensory Symptoms</h3>
-
-      <p>Tingling, numbness, or "pins and needles" that typically start in the hand and slowly move up the arm, sometimes spreading to the face or lips on the same side. The gradual march of these symptoms over several minutes is characteristic.</p>
-
-      <h3>Other Possible Symptoms</h3>
-
-      <p>Confusion, <a href="/blog/migraine-brain-fog">brain fog</a>, <a href="/blog/migraine-aphasia">difficulty finding words (dysphasia)</a>, and nausea can all occur as part of a silent migraine even without headache. Some people experience significant <a href="/blog/vestibular-migraine">dizziness or balance disturbances</a> (vestibular migraine can overlap with this).</p>
-
-      <h2>Who Gets Silent Migraines?</h2>
-
-      <p>Silent migraine is particularly common in middle age and beyond. People who have had migraine with aura throughout their life often find that as they get older, the headache phase becomes less prominent or disappears entirely — leaving only the aura. This is especially common in women around perimenopause and menopause, when falling estrogen levels can shift migraine patterns significantly.</p>
-
-      <p>Interestingly, some people experience silent migraine having never had any prior history of migraine at all. This can make the first episode particularly alarming.</p>
-
-      <h2>Silent Migraine vs. TIA or Stroke</h2>
-
-      <p>The most important differential is transient ischemic attack (TIA). Both silent migraine and TIA can produce sudden, reversible neurological symptoms that resolve completely — and both can occur without obvious cause in the moment.</p>
-
-      <p>Key distinguishing features of migraine aura that differ from TIA:</p>
-
-      <ul>
-        <li><strong>Gradual onset:</strong> Migraine aura develops slowly over 5 to 20 minutes. TIA typically appears suddenly and at full intensity.</li>
-        <li><strong>Spreading or marching:</strong> Migraine aura spreads slowly (the zigzag arc expanding, tingling moving up the arm). TIA symptoms usually don't spread this way.</li>
-        <li><strong>Positive visual phenomena:</strong> The flickering, shimmering, zigzag elements of visual aura are characteristic of migraine. TIA more commonly causes loss of vision (darkness or blurring) without the shimmering.</li>
-        <li><strong>Duration:</strong> Migraine aura typically resolves within 60 minutes. TIA symptoms can last minutes to hours.</li>
-      </ul>
-
-      <p>If you're experiencing these symptoms for the first time, or if they feel different from your usual pattern, or if they persist beyond 60 minutes, seek medical evaluation. The diagnosis of silent migraine — as opposed to TIA — requires ruling out vascular causes, which your doctor can do with appropriate testing. Once you have a confirmed diagnosis and a known personal pattern, subsequent episodes become much less alarming.</p>
-
-      <h2>Treatment and Management</h2>
-
-      <p>Since there's no headache to treat, the approach to silent migraine focuses on the aura itself and on prevention. Many people find that identifying triggers — stress, sleep disruption, barometric pressure changes, hormonal fluctuations — and managing them reduces episode frequency. For people with very frequent episodes, preventive migraine medications can reduce both aura and headache frequency.</p>
-
-      <p>Keeping a detailed record of when silent migraines occur, alongside environmental factors like weather conditions, helps identify patterns. If pressure drops are a trigger for you, having advance warning of frontal systems moving through gives you the same preparation window as for headache-type attacks.</p>
-
-      <blockquote>
-        <p><a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Track your silent migraine episodes with MigraineCast</a> — log the aura alongside weather data to see whether pressure changes are part of your pattern, even without the headache.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>What is a silent migraine?</h3>
-      <p>A silent migraine (acephalgic migraine) is a migraine aura that occurs without a subsequent headache. The visual, sensory, or other neurological symptoms are identical to what precedes a typical migraine with aura — they develop gradually over 5–20 minutes and resolve within an hour — but the pain phase never arrives. Silent migraine is most common in people over 50 and in women around perimenopause.</p>
-
-      <h3>Are silent migraines dangerous?</h3>
-      <p>Silent migraines themselves are not dangerous — the underlying mechanism (cortical spreading depression) is the same benign process as typical aura. The risk comes from misidentifying them as a TIA or stroke, or from missing another diagnosis. Anyone experiencing neurological symptoms for the first time should be evaluated medically. Once a pattern is established and confirmed, subsequent episodes are typically benign and manageable.</p>
-
-      <h3>How is a silent migraine different from a TIA?</h3>
-      <p>Key differences: silent migraine aura develops gradually over 5–20 minutes (TIA symptoms appear suddenly at full intensity); migraine aura typically spreads or "marches" slowly (TIA symptoms don't spread this way); visual aura in migraine usually features flickering and shimmering positive phenomena (TIA more commonly causes sudden vision loss or darkening without shimmering). If symptoms appear suddenly, persist beyond 60 minutes, affect only one eye, or include weakness or speech difficulty you don't normally have — seek emergency care.</p>
+      <p>These are examples described in the <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=20">ICHD-3 aura classification</a>, not a checklist for deciding at home that a symptom is aura. Weakness, confusion and new vision loss should not be explained away as typical aura without assessment.</p>
+      <h2>Why a 20-minute episode is not a stroke test</h2>
+      <p>Typical migraine aura can develop gradually and individual symptoms often last five to sixty minutes, but the timing is not a reliable way to distinguish serious conditions. A TIA can cause temporary neurological symptoms even when head pain is absent; recovery does not remove the need for emergency assessment. There is no safe waiting interval for first-time, sudden, new or unusual symptoms. See <a href="https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/symptoms/">NHS TIA guidance</a>.</p>
+      <p>Sudden new vision loss, particularly in one eye, needs emergency assessment. Isolated first-time or suddenly increasing flashes or floaters, a moving dark curtain, or symptoms with eye pain require urgent eye assessment; if there is sudden vision loss or possible stroke, seek emergency help. The <a href="https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/">NHS eye symptom guide</a> explains these warning signs. Home eye-cover tests cannot rule out eye or neurological disease.</p>
+      <h2>Two different situations: what to do</h2>
+      <p><strong>Fictional situation A:</strong> a person with no prior assessed aura develops trouble understanding words and a new patch of missing vision. The symptoms clear shortly afterward and no headache follows. The appropriate action is an emergency assessment, not a diary experiment or a self-diagnosis of silent migraine.</p>
+      <p><strong>Fictional situation B:</strong> a person with a clinician-assessed recurring aura has an episode completely consistent with an individualized action plan. They follow that plan and contact their clinician if the pattern changes. Any first-time, new, sudden, unusual symptom or doubt about the cause requires emergency help; a previous migraine diagnosis is not a guarantee of safety.</p>
+      <h2>What to record for a follow-up appointment</h2>
+      <p>Once you are safe and have had appropriate assessment, describe the first symptom, its start and end times if known, what you saw or felt, when any headache appeared, and whether the experience differed from previously assessed episodes. “Not sure” is useful information. Do not keep checking whether head pain eventually appears in order to decide if emergency help is needed. Ask your clinician whether an ongoing pattern needs further assessment. The <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a> also recommends urgent advice for an aura symptom lasting longer than an hour, but do not wait an hour when emergency signs are present.</p>
+      <p><em>General educational information, not a diagnosis or a way to rule out stroke, TIA or eye disease.</em></p>
     `,
   },
   {
@@ -6768,79 +6715,36 @@ const posts: BlogPost[] = [
   },
   {
     slug: "migraine-aphasia",
-    title: "Migraine Aphasia: When You Can't Find the Words You Mean",
-    excerpt:
-      "Mixing up words, struggling to speak, or not understanding what you're reading can happen during migraine with aura. It's frightening, and it's also one of the symptoms that deserves careful evaluation.",
+    title: "Migraine Aphasia: Speech and Language Symptoms, When to Get Help",
+    excerpt: "Migraine aura can affect language, but new or sudden speech or language trouble needs emergency help immediately, even if it clears.",
     date: "September 6, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Bring a clearer symptom timeline to your clinician", "description": "When you are safe and have received appropriate assessment, MigraineCast can help record familiar symptom timing. It cannot assess an emergency symptom.", "label": "Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>You go to say "coffee" and "kettle" comes out. You stare at a text message and the words won't make sense. You know exactly what you want to say but can't get it out. For some people with migraine, language problems are part of an attack. It's called migraine-related aphasia, and it can be one of the scariest symptoms to experience.</p>
-
-      <h2>What Migraine Aphasia Is</h2>
-
-      <p>Aphasia means difficulty with language. In migraine, it's usually a form of aura, the same category of temporary neurological symptoms as the visual disturbances many people know. Our guide to <a href="/blog/migraine-with-aura-symptoms">migraine with aura symptoms</a> covers the full range.</p>
-
-      <p>It can include:</p>
+      <p>Trying to ask a question but the words come out wrong, or reading a sentence that suddenly makes no sense, can be frightening. Language difficulties can occur with migraine aura, but they can also be signs of stroke or a transient ischemic attack (TIA). The cause cannot be established at home by the way the episode feels.</p>
+      <p><strong>If you or someone nearby develops first-time, new, sudden or unusual difficulty speaking, finding words, reading or understanding speech, call your local emergency services now and request an ambulance.</strong> Other warning signs include new facial droop, weakness or numbness on one side, sudden vision loss, confusion, severe sudden headache or new loss of balance. Do not wait to see whether symptoms spread, improve or turn into head pain. Do not drive yourself. Even if the symptoms clear, emergency assessment is still needed. See <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke emergency guidance</a> and the <a href="https://www.nhs.uk/conditions/transient-ischaemic-attack-tia/symptoms/">NHS TIA symptom guide</a>.</p>
+      <h2>What does migraine-related aphasia mean?</h2>
+      <p>Aphasia describes an impairment in using or understanding language. Someone may use a different word from the one they intend, be unable to form a sentence, struggle to understand others, or have difficulty reading and writing. The <a href="https://www.nhs.uk/conditions/aphasia/">NHS aphasia guide</a> explains these communication changes and other possible causes.</p>
+      <p>Slurred or unclear speech can be a different problem, called dysarthria, which affects the physical production of speech rather than language itself (<a href="https://www.nhs.uk/conditions/dysarthria/">NHS dysarthria guidance</a>). The two may overlap. You do not need to tell them apart in an emergency; new difficulties with either require assessment.</p>
+      <p>In some people with migraine, reversible speech or language symptoms are part of aura. Visual or sensory symptoms may occur too, and headache may be present, follow later or be absent. The <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf#page=20">International Classification of Headache Disorders (ICHD-3, section 1.2)</a> describes these patterns. See our <a href="/blog/migraine-with-aura-symptoms">aura overview</a> and <a href="/blog/silent-migraine-symptoms">aura without headache guide</a>. A clinician must determine whether the symptoms are actually related to migraine.</p>
+      <h2>Why timing cannot tell you it is safe</h2>
+      <p>Typical aura can develop gradually and individual symptoms often last between five and sixty minutes, but that is a description used in clinical assessment, not an emergency waiting period. A TIA or stroke can also cause symptoms that clear. Having previously diagnosed migraine aura does not rule out a new neurological problem. If the language change is new, sudden, unusual, not resolving as expected or you are unsure whether it matches an assessed pattern, seek emergency help.</p>
+      <p>General difficulty concentrating during a migraine is different from difficulty using or understanding language, but it is not always possible to distinguish them from a description alone. New confusion also needs emergency assessment. See <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a>.</p>
+      <h2>How someone nearby can help</h2>
       <ul>
-        <li>Trouble finding words</li>
-        <li>Using the wrong word or jumbled words</li>
-        <li>Slurred or halting speech</li>
-        <li>Difficulty understanding speech or reading</li>
-        <li>Trouble writing or typing</li>
+        <li>For possible stroke or TIA, call the emergency number immediately rather than asking the person to complete speech exercises or prove that this is aura.</li>
+        <li>Tell dispatchers the observed language or speech change and when it started, or when the person was last known to be well if the onset is unclear. Note other observed symptoms without delaying the call. Follow their instructions.</li>
+        <li>If the change is a familiar, previously assessed aura and an individualized clinician-agreed plan exists, follow that plan only when you are confident this is its expected pattern. Any new feature or doubt means seek emergency help.</li>
       </ul>
-
-      <h2>How It Typically Behaves</h2>
-
-      <p>Migraine aura usually develops gradually over 5 minutes or more, lasts up to about an hour, and fully resolves. Language aura often follows visual aura or numbness, and headache may come after, though not always. Many people with language aura also have tingling that spreads in the hand or face.</p>
-
-      <p>This is different from the general <a href="/blog/migraine-brain-fog">brain fog</a> many people get, where thinking feels slow. True aphasia is a specific breakdown in language processing.</p>
-
-      <h2>Why It Happens</h2>
-
-      <p>Aura is thought to be caused by cortical spreading depression, a slow wave of altered electrical activity moving across the brain's surface. When that wave passes through areas involved in language, usually on the left side, speech and comprehension are temporarily affected.</p>
-
-      <h2>Why It Needs Medical Attention</h2>
-
-      <p>Language problems are also a classic sign of stroke. The key differences are that stroke symptoms usually start suddenly rather than spreading gradually, and they don't fully resolve on their own. But it is not always possible to tell the difference yourself.</p>
-
-      <p><strong>Call emergency services if:</strong></p>
-      <ul>
-        <li>This is the first time you've had language problems</li>
-        <li>Symptoms start suddenly or come with weakness, facial drooping, or vision loss</li>
-        <li>Symptoms last longer than an hour or don't fully go away</li>
-        <li>The episode is different from your usual pattern</li>
-      </ul>
-
-      <p>Even if you have a known diagnosis, talk to your doctor about language aura. It can affect which treatments are appropriate. Our post on <a href="/blog/hemiplegic-migraine">hemiplegic migraine</a> and our <a href="/blog/migraine-red-flags-urgent-care">migraine red flags guide</a> have more.</p>
-
-      <h2>Living With Language Aura</h2>
-      <ul>
-        <li>Let close people know what your aura looks like so they can recognize it and help</li>
-        <li>Keep a card or phone note explaining that you have migraine with aura</li>
-        <li>Avoid driving or important conversations during aura</li>
-        <li>Rest somewhere quiet until it passes</li>
-      </ul>
-
-      <h2>Record It While It's Fresh</h2>
-
-      <p>Aura episodes are easy to forget once they're over, but they're important information for your doctor. When you log an attack in MigraineCast, recording aura symptoms like speech trouble, along with timing, helps you build a reliable record you can export with the Download Report feature in Insights and bring to your next appointment.</p>
-
-      <blockquote>
-        <p>Bring your doctor a clear record, not a fuzzy memory. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Can a migraine affect your speech?</h3>
-      <p>Yes. Some people experience language aura, which can cause trouble finding words, jumbled speech, or difficulty understanding language. It's usually temporary.</p>
-
-      <h3>How long does migraine aphasia last?</h3>
-      <p>Language aura usually lasts from a few minutes up to about an hour and then fully resolves.</p>
-
-      <h3>How do I know if it's a migraine or a stroke?</h3>
-      <p>You can't always tell. Stroke symptoms often start suddenly and don't fully resolve, while aura tends to spread gradually and go away. Any first-time, sudden, or unusual language problem should be treated as an emergency.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <h2>Describe a familiar episode after you are safe</h2>
+      <p>For a clinician follow-up, after appropriate assessment, compare what you noticed with what someone else observed. A fictional example: “14:10, knew the intended word but said a different one; reading felt difficult; partner noticed pauses in sentences; exact end time not known.” Add whether head pain or other symptoms occurred and whether the experience differed from your assessed pattern.</p>
+      <p>Use a brief private note or diary if it is helpful, but no record is required before getting help. Ask your clinician to clarify when a familiar symptom can be managed according to your individual plan, when it needs emergency assessment and whether you should avoid driving. If you have not been assessed, do not assume migraine is the cause.</p>
+      <p><em>General educational information, not a diagnosis or emergency assessment.</em></p>
     `,
   },
   {
@@ -7227,85 +7131,59 @@ const posts: BlogPost[] = [
   },
   {
     slug: "hemiplegic-migraine",
-    title: "Hemiplegic Migraine: Symptoms, Red Flags, and Why It Needs Medical Attention",
+    title: "Hemiplegic Migraine: Symptoms and Stroke Warning Signs",
     excerpt:
-      "Hemiplegic migraine causes temporary weakness on one side of the body as part of the aura. It's rare, it can look like a stroke, and it changes which treatments are safe.",
+      "Hemiplegic migraine can resemble stroke. Call emergency services now for new or unusual weakness or other neurological symptoms, even if they clear.",
     date: "September 15, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "After any necessary emergency care and clinical evaluation, use MigraineCast to record familiar symptoms for your clinician. It cannot determine whether a neurological symptom is safe.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>Hemiplegic migraine is a rare form of migraine with aura in which the aura includes temporary weakness on one side of the body. It can be frightening and can closely resemble a stroke, which is why it always needs proper medical evaluation.</p>
+      <p><strong>If you have new weakness or numbness, facial drooping, difficulty speaking, sudden changes in vision, loss of balance or a sudden extremely severe headache, call your local emergency services now. Do not drive yourself or wait to see if symptoms pass.</strong> These may be signs of stroke, even if you have previously been diagnosed with migraine.</p>
+      <p>Hemiplegic migraine is a rare form of migraine with aura that can include weakness affecting one side of the body. The resemblance to stroke or a transient ischemic attack (TIA) is why a diagnosis must come from a healthcare professional, not a symptom checklist or app.</p>
 
-      <h2>What Makes It Different</h2>
+      <h2>What is hemiplegic migraine?</h2>
+      <p>The <a href="https://ichd-3.org/1-migraine/1-2-migraine-with-aura/1-2-3-hemiplegic-migraine/">International Classification of Headache Disorders (ICHD-3)</a> describes hemiplegic migraine as migraine aura involving reversible motor weakness together with reversible disturbance of vision, sensation or language. Motor weakness means difficulty moving a body part, not just altered sensation, although these can be difficult to tell apart.</p>
+      <p>Someone who has been medically diagnosed may describe difficulty lifting an arm or moving a leg, sometimes with visual changes, tingling or difficulty finding words. Other migraine symptoms such as headache, nausea and sensitivity to light or sound may occur. The <a href="https://migrainetrust.org/understand-migraine/types-of-migraine/hemiplegic-migraine/">Migraine Trust's hemiplegic migraine guide</a> describes these features. Their presence does not establish that a current episode is migraine.</p>
+      <p>Under the clinical classification, motor symptoms generally last under 72 hours but can persist longer in some patients. This describes diagnosed hemiplegic migraine; it is <strong>not</strong> a safe amount of time to wait for new, changed or unexplained weakness to resolve.</p>
 
-      <p>In typical migraine with aura, people may have visual changes, tingling, or speech problems. In hemiplegic migraine, the aura also includes motor weakness, which can affect the face, arm, or leg on one side. Our <a href="/blog/migraine-with-aura-symptoms">guide to migraine with aura</a> explains the other aura types.</p>
+      <h2>Hemiplegic migraine or stroke: why timing cannot settle it at home</h2>
+      <p>Some diagnosed migraine auras develop gradually, with symptoms appearing in sequence. But symptom patterns can overlap, and a gradual start does not rule out a stroke. Nor does recovery prove that symptoms were caused by migraine. It is not possible to reliably distinguish hemiplegic migraine from stroke or TIA from an online description.</p>
+      <p>Seek emergency help immediately for a first episode of motor or other neurological symptoms, anything new or different from your clinician-established pattern, sudden deficits, or unusual prolonged or severe symptoms. If you are uncertain whether symptoms could represent a stroke, call emergency services. Do not wait for headache to appear or for symptoms to clear.</p>
+      <p>The <a href="https://www.stroke.org/en/about-stroke/stroke-symptoms">American Stroke Association's warning signs</a> include sudden balance or vision changes, facial drooping, arm weakness and speech difficulties. The <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke guidance</a> also advises calling for an ambulance and telling the team when symptoms began, if known. Even symptoms that resolve may be a TIA and need emergency evaluation.</p>
+      <p>Other emergency signs, such as a seizure, loss of consciousness or headache with high fever and stiff neck, are not reasons to assume this is a severe migraine. See our <a href="/blog/migraine-red-flags-urgent-care">headache emergency warning signs guide</a> and the <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a>.</p>
 
-      <h2>Symptoms</h2>
+      <h2>How is hemiplegic migraine diagnosed?</h2>
+      <p>Emergency clinicians first assess possible urgent causes. Once serious causes have been investigated, a doctor or headache specialist may review the symptom sequence, personal history and family history, and decide whether further tests are needed. Brain imaging or other investigations may form part of that assessment. The diagnosis is not based on weakness alone.</p>
+      <p>Clinicians distinguish familial hemiplegic migraine, where relatives also have similar medically diagnosed attacks, from sporadic hemiplegic migraine, where that family pattern is absent. Genetic assessment may be considered in some cases. See the <a href="https://migrainetrust.org/understand-migraine/types-of-migraine/hemiplegic-migraine/">Migraine Trust diagnostic guidance</a> and <a href="https://ichd-3.org/1-migraine/1-2-migraine-with-aura/1-2-3-hemiplegic-migraine/">ICHD-3 classification</a>. Family history does not rule out new emergencies.</p>
+
+      <h2>Living with a clinician-established diagnosis</h2>
+      <p>If you have already been diagnosed, ask your healthcare professional for a written action plan that explains how to manage familiar episodes and when to call for emergency help. Plans must be individualized. A previous diagnosis does not make a future episode automatically safe.</p>
       <ul>
-        <li>Weakness on one side of the body</li>
-        <li>Visual aura such as zigzag lines or blind spots</li>
-        <li>Numbness or tingling, often spreading</li>
-        <li>Speech or language problems; see <a href="/blog/migraine-aphasia">migraine aphasia</a></li>
-        <li>Confusion or drowsiness in some cases</li>
-        <li>Headache, which may come before, during, or after the aura</li>
+      <li>Discuss which symptoms have been evaluated and which changes should prompt emergency services.</li>
+      <li>Ask which treatments are appropriate for your condition and medical history. Do not start, stop or change treatment based on this article.</li>
+      <li>Share the action plan with someone you trust and keep relevant medical information accessible for healthcare staff.</li>
+      <li>Discuss driving and returning to normal activities with your clinician. Do not drive during neurological symptoms or when seeking emergency care.</li>
       </ul>
 
-      <p>Weakness can last from minutes to, in some cases, days. Rarely, more severe attacks can include fever, seizures, or reduced consciousness.</p>
-
-      <h2>Types</h2>
-
-      <p><strong>Familial hemiplegic migraine</strong> runs in families and is linked to specific gene variants. <strong>Sporadic hemiplegic migraine</strong> occurs in people without a family history. Genetic testing may be offered in some cases.</p>
-
-      <h2>Why It Needs Medical Attention</h2>
-
-      <p><strong>It can mimic stroke.</strong> One-sided weakness is a classic stroke sign. A first episode should always be treated as an emergency. Call emergency services rather than waiting to see if it passes.</p>
-
-      <p><strong>Diagnosis requires ruling out other causes.</strong> Doctors may use brain imaging and other tests to exclude stroke, seizures, and other conditions.</p>
-
-      <p><strong>It affects treatment choices.</strong> Some medications commonly used for typical migraine, such as triptans, have traditionally been avoided in hemiplegic migraine because of theoretical concerns about blood vessel narrowing. Guidance is evolving, so decisions should be made with a specialist. Our explainers on <a href="/blog/triptans-explained">triptans</a> and <a href="/blog/gepants-for-migraine">gepants</a> cover these medication classes in general.</p>
-
-      <h2>Red Flags to Never Ignore</h2>
-
-      <p>Call emergency services if you have:</p>
-      <ul>
-        <li>First-ever one-sided weakness or numbness</li>
-        <li>Weakness that comes on suddenly rather than gradually</li>
-        <li>Symptoms different from your known pattern</li>
-        <li>Symptoms lasting longer than usual</li>
-        <li>Confusion, seizure, or loss of consciousness</li>
-        <li>A sudden, severe "worst headache of your life"</li>
-      </ul>
-
-      <p>Our full <a href="/blog/migraine-red-flags-urgent-care">migraine red flags guide</a> lists more.</p>
-
-      <h2>Living With Hemiplegic Migraine</h2>
-      <ul>
-        <li>Carry a medical alert card or phone note explaining your diagnosis</li>
-        <li>Share an action plan with family, coworkers, and close friends</li>
-        <li>Don't drive during or after aura; see <a href="/blog/driving-with-migraine-aura">driving with migraine aura</a></li>
-        <li>Work with a headache specialist on prevention and acute treatment</li>
-        <li>Track triggers carefully</li>
-      </ul>
-
-      <h2>Triggers and Tracking</h2>
-
-      <p>Triggers are similar to other migraines and can include stress, sleep loss, certain foods, and, for some people, weather changes. Keeping a detailed record is especially important when every attack carries more risk. Logging attacks in MigraineCast, including aura symptoms and timing, builds a history that your specialist can review via the Download Report in Insights, and the app's weather tracking helps you see whether pressure or temperature changes play a part.</p>
-
-      <blockquote>
-        <p>Give your specialist the full picture. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
 
       <h2>Frequently Asked Questions</h2>
+      <h3>What makes hemiplegic migraine different from other migraine aura?</h3>
+      <p>Its clinical definition includes reversible motor weakness as well as other aura symptoms. Only a healthcare professional can establish the diagnosis after evaluating other possible causes.</p>
+      <h3>Can hemiplegic migraine look like a stroke?</h3>
+      <p>Yes. New, unfamiliar, sudden or otherwise concerning neurological symptoms require immediate emergency care. Even if symptoms have disappeared, seek help.</p>
+      <h3>How long can weakness last?</h3>
+      <p>The duration varies in diagnosed hemiplegic migraine. Never use a stated typical duration to decide how long to wait before calling emergency services for new, changed or unexplained weakness.</p>
+      <h3>Does hemiplegic migraine require a different treatment plan?</h3>
+      <p>It may. A specialist can assess appropriate treatment options in light of your diagnosis and individual medical history. This article does not recommend any medication or dose.</p>
+      <h2>For routine clinical follow-up</h2>
+      <p>During routine follow-up, a symptom history can be useful. When an episode is over and any needed medical care has been received, note what you noticed first, which side was affected, what symptoms followed, how long they lasted and what happened during assessment. If you do not know a time, leave it unknown. The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust's diary guidance</a> offers a way to organise information for your specialist. Recording symptoms must never delay emergency help, and an app cannot determine whether a neurological symptom is caused by migraine or stroke.</p>
 
-      <h3>What is hemiplegic migraine?</h3>
-      <p>Hemiplegic migraine is a rare type of migraine with aura in which the aura includes temporary weakness on one side of the body, along with other aura symptoms.</p>
-
-      <h3>Is hemiplegic migraine dangerous?</h3>
-      <p>Most episodes resolve fully, but because the symptoms can mimic stroke and severe attacks can occur, it needs specialist evaluation and a clear plan.</p>
-
-      <h3>Can you take triptans with hemiplegic migraine?</h3>
-      <p>Triptans have traditionally been avoided in hemiplegic migraine, though guidance is evolving. Treatment decisions should be made with a headache specialist.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p><em>This article is educational and does not provide a diagnosis, emergency triage assessment or individualized treatment advice. Seek appropriate medical care.</em></p>
     `,
   },
   {
@@ -8149,74 +8027,61 @@ const posts: BlogPost[] = [
   },
   {
     slug: "migraine-red-flags-urgent-care",
-    title: "When a Headache Needs Urgent Care: Migraine Red Flags You Shouldn't Ignore",
+    title: "Migraine Red Flags: When to Seek Emergency Help",
     excerpt:
-      "Most headaches aren't dangerous, but some are warning signs of something serious. Here are the red flags that mean you should get urgent medical help, even if you've had migraines for years.",
+      "Sudden extremely severe headache or new neurological symptoms can signal an emergency. Call local emergency services now, even with a migraine history.",
     date: "October 1, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "After receiving any needed urgent care, keep notes about your usual symptoms for a future clinical appointment. MigraineCast cannot assess an emergency or tell you it is safe to stay home.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>If you live with migraine, you get used to headaches. That familiarity is useful, but it can also be dangerous. When a headache is caused by something more serious, it's easy to assume it's "just another migraine." Knowing the red flags helps you recognize when something is different.</p>
+      <p><strong>If you or someone nearby has a sudden, extremely severe headache, new weakness or numbness, difficulty speaking, sudden vision changes, or other possible stroke symptoms, call your local emergency services now. Do not wait for symptoms to resolve, and do not drive yourself.</strong> Even a previous migraine diagnosis does not rule out stroke or another medical emergency.</p>
+      <p>A familiar headache history can help your healthcare team understand your symptoms, but it is not a way to diagnose a new episode at home. Here is how to recognise situations in which you should seek help rather than assume it is migraine.</p>
 
-      <h2>Call Emergency Services If You Have</h2>
+      <h2>Call emergency services now for these warning signs</h2>
       <ul>
-        <li><strong>A sudden, severe headache</strong> that reaches peak intensity within a minute, often described as a "thunderclap" or "worst headache of my life"</li>
-        <li><strong>Weakness, numbness, or drooping</strong> on one side of the face or body</li>
-        <li><strong>Trouble speaking,</strong> slurred speech, or confusion that comes on suddenly</li>
-        <li><strong>Vision loss</strong> or double vision that comes on suddenly</li>
-        <li><strong>Loss of balance</strong> or trouble walking</li>
-        <li><strong>Seizure</strong> or loss of consciousness</li>
-        <li><strong>Fever with stiff neck,</strong> rash, or confusion</li>
-        <li><strong>Headache after a head injury,</strong> especially with vomiting, confusion, or drowsiness</li>
+      <li>A headache that starts abruptly and is extremely painful, sometimes described as a thunderclap.</li>
+      <li>New weakness, numbness or drooping affecting the face or limbs, especially on one side.</li>
+      <li>New difficulty speaking, understanding words, seeing, walking or keeping your balance; sudden confusion.</li>
+      <li>A seizure, loss of consciousness or unusual difficulty staying awake.</li>
+      <li>Headache with a high fever and stiff neck, confusion, or a rash that does not fade under pressure.</li>
+      <li>Headache after a recent head injury, especially if accompanied by vomiting, confusion or drowsiness.</li>
+      <li>A sudden severe eye pain with redness or visual changes.</li>
       </ul>
+      <p>These symptoms may have several causes, including stroke, bleeding in the brain and serious infections or eye conditions. They cannot be diagnosed using a checklist. The <a href="https://www.nhs.uk/symptoms/headaches/">NHS headache guidance</a>, <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke signs</a> and <a href="https://www.nhs.uk/conditions/glaucoma/">NHS guidance on sudden glaucoma symptoms</a> describe why immediate medical assessment matters.</p>
+      <p>Call for help even if possible stroke symptoms have already disappeared. A transient ischemic attack (TIA) can produce temporary symptoms and still requires emergency assessment. The <a href="https://www.stroke.org/en/about-stroke/stroke-symptoms">American Stroke Association</a> recommends emergency help even when symptoms resolve. If you know when the symptoms started, tell the emergency team; do not delay the call to work it out.</p>
 
-      <p>These can be signs of stroke, brain bleeding, meningitis, or other emergencies. Don't wait to see if it passes.</p>
+      <h2>What if I already have migraine with aura?</h2>
+      <p>Aura can involve visual, sensory or language symptoms. Some people have an established pattern that their clinician has evaluated and have specific instructions for managing it. However, the symptoms can overlap with stroke, including in people with a previous diagnosis of <a href="/blog/hemiplegic-migraine">hemiplegic migraine</a>.</p>
+      <p>First-ever, new or clearly different neurological symptoms, sudden deficits or uncertainty about whether symptoms could be stroke require immediate emergency help. Do not wait an hour to see whether you recover, and do not use symptom order, speed of onset or a previous diagnosis to rule out stroke at home. Discuss the management of an already diagnosed, familiar aura pattern with your clinician in advance. If you are unsure whether a current episode is different, seek emergency help.</p>
 
-      <h2>Get Prompt Medical Attention If</h2>
-      <ul>
-        <li>Your headache pattern changes significantly, like more frequent, more severe, or different in character</li>
-        <li>You have a new headache after age 50</li>
-        <li>Headaches get worse when coughing, straining, or bending over</li>
-        <li>Headaches wake you from sleep regularly, especially with vomiting</li>
-        <li>Headaches get worse when lying down or standing up</li>
-        <li>You have a headache with weight loss, night sweats, or other systemic symptoms</li>
-        <li>You're pregnant or recently gave birth and have a new or severe headache, especially with vision changes or swelling</li>
-        <li>You have a weakened immune system or cancer and develop new headaches</li>
-        <li>An aura lasts longer than an hour or is different from your usual pattern</li>
-        <li>You have pain around one eye with redness and vision changes, which can signal acute glaucoma</li>
-      </ul>
+      <h2>Other situations that need prompt medical assessment</h2>
+      <p>If there are no emergency signs above, contact a healthcare professional promptly for a new headache after age 50, a headache made worse by coughing or straining, an unusual change in your headache pattern, or repeated vomiting with headache. See the <a href="https://www.mayoclinic.org/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201?p=1">Mayo Clinic advice on when to seek care</a> and <a href="https://www.nhs.uk/symptoms/headaches/">NHS headache guidance</a>. Also seek prompt assessment for a new headache if you have cancer or a weakened immune system, a headache that changes markedly with body position, or unexplained weight loss or night sweats with headache. These are among the concerning features discussed in the <a href="https://www.aafp.org/afp/2021/0900/p316">American Family Physician summary of VA/DoD headache guidelines</a>. A repeated or worsening headache that is hard to manage also deserves medical assessment.</p>
+      <p>The <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a> advises urgent medical assessment for an attack lasting longer than 72 hours or an aura symptom lasting longer than an hour. These are reasons to seek care, not permission to delay: red-flag symptoms, including first or changed neurological symptoms, require emergency help immediately. Seek urgent medical attention earlier if you cannot keep fluids down.</p>
 
-      <h2>When Your Migraine Is Different</h2>
+      <h2>Headache during or after pregnancy</h2>
+      <p>Contact your maternity care team or seek urgent medical assessment for a new headache during pregnancy or after giving birth. Seek immediate medical care if you are pregnant or were pregnant within the past year and have a severe, persistent or worsening headache, especially with changes in vision or unusual swelling of the face or hands. Call emergency services for abrupt, extremely severe headache or neurological symptoms. Tell the medical team about the pregnancy, even if it ended months ago. The <a href="https://www.cdc.gov/hearher/maternal-warning-signs/index.html">CDC urgent maternal warning signs</a> explain these situations.</p>
 
-      <p>People with migraine can also have strokes or other conditions, so it's important to notice when an attack doesn't match your pattern. First-time aura symptoms, especially <a href="/blog/hemiplegic-migraine">one-sided weakness</a> or <a href="/blog/migraine-aphasia">speech trouble</a>, should be evaluated urgently. Our <a href="/blog/migraine-with-aura-symptoms">migraine with aura guide</a> describes typical aura.</p>
+      <h2>Consider carbon monoxide if several people feel ill</h2>
+      <p>If headaches, nausea or dizziness affect more than one person in a building, or symptoms improve when people leave, carbon monoxide exposure is one possibility. Go outside into fresh air, seek urgent medical advice and do not re-enter until you have been told it is safe. Call emergency services if someone is confused, weak, unconscious, has chest pain or difficulty breathing. See the <a href="https://www.nhs.uk/conditions/carbon-monoxide-poisoning/">NHS carbon monoxide guidance</a>. Do not delay leaving to investigate the source yourself.</p>
 
-      <h2>Status Migrainosus</h2>
 
-      <p>A migraine lasting more than 72 hours is called status migrainosus. If your usual treatments haven't worked and you're unable to function, can't keep fluids down, or are dehydrated, seek medical care. See our post on <a href="/blog/how-long-does-a-migraine-last">how long migraines last</a>.</p>
-
-      <h2>Carbon Monoxide</h2>
-
-      <p>Headache, dizziness, and nausea that improve when you leave home, or that affect several people at once, can signal carbon monoxide exposure. Leave the building and call for help. See our post on <a href="/blog/indoor-heating-winter-migraines">indoor heating and winter migraines</a>.</p>
-
-      <h2>Knowing Your Normal Helps</h2>
-
-      <p>The best way to recognize a red flag is to know what your typical migraine looks like. A clear record of your usual symptoms, duration, and triggers makes it easier to spot when something is off, for you and for any doctor treating you. Logging your attacks in MigraineCast builds that record over time, and the Download Report in Insights can be pulled up quickly if you need to show a doctor your history.</p>
-
-      <blockquote>
-        <p>Know your normal so you can spot what isn't. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
 
       <h2>Frequently Asked Questions</h2>
-
-      <h3>When should I go to the ER for a migraine?</h3>
-      <p>Go to the ER or call emergency services for a sudden severe headache, one-sided weakness or numbness, trouble speaking, vision loss, confusion, seizure, fever with stiff neck, or a headache after head injury.</p>
-
+      <h3>When should I call emergency services for a headache?</h3>
+      <p>Call now for abrupt extremely severe headache or possible stroke symptoms, including new one-sided weakness, speech difficulty or sudden vision loss. Do not wait, even if symptoms improve or you have migraine.</p>
       <h3>What is a thunderclap headache?</h3>
-      <p>A thunderclap headache is a sudden, severe headache that peaks within about a minute. It can signal bleeding in the brain or other emergencies and needs immediate care.</p>
+      <p>It is a headache that comes on extremely quickly and is very severe. It can signal a serious emergency and requires immediate medical assessment.</p>
+      <h3>Can you have a stroke if you have migraine?</h3>
+      <p>Yes. Having migraine does not exclude stroke or a TIA. Seek emergency help if there are new, different or possible stroke symptoms, even if they disappear.</p>
+      <h2>Prepare notes for routine appointments, not emergencies</h2>
+      <p>For a planned review with your healthcare team, keep a record of your usual migraine symptoms, when they begin, duration, and how they affect daily activities. Include any treatments you used and their effects. The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust's symptom diary guide</a> can help you organise those notes. No diary, app or weather forecast can diagnose a medical emergency or determine whether it is safe to stay home.</p>
 
-      <h3>Can a migraine turn into a stroke?</h3>
-      <p>Strokes during migraine are rare, but migraine with aura is associated with a slightly higher stroke risk. Any new or unusual neurological symptoms should be treated as an emergency.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p><em>This article provides general information, not medical diagnosis or individualized medical advice. It cannot determine whether your symptoms are safe. Follow emergency guidance and your healthcare professional's instructions.</em></p>
     `,
   },
   {
@@ -8620,78 +8485,36 @@ const posts: BlogPost[] = [
   },
   {
     slug: "driving-with-migraine-aura",
-    title: "Driving With Migraine Aura: When It's Unsafe to Push Through",
-    excerpt:
-      "Visual aura can create blind spots, flashing lights, and distorted vision, and that makes driving dangerous. Here's when to pull over, how to plan ahead, and what to do if aura hits on the road.",
+    title: "Driving With Migraine Aura: How to Stop Safely and Plan Ahead",
+    excerpt: "Do not drive with aura or impaired vision. Stop safely; call emergency services for new or unusual neurological symptoms. Follow local medical advice.",
     date: "October 9, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Keep notes for a future clinical discussion", "description": "Only when safely parked or after your journey, MigraineCast can record familiar symptoms. A diary or forecast cannot determine whether you are fit to drive.", "label": "Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>Migraine aura can strike without much warning. Shimmering zigzag lines, a blind spot in your vision, or flashing lights can take over part of your visual field within minutes. When that happens behind the wheel, it's not something to push through.</p>
-
-      <h2>Why Aura Makes Driving Unsafe</h2>
-      <ul>
-        <li><strong>Blind spots (scotomas)</strong> can hide cars, pedestrians, or signs</li>
-        <li><strong>Flashing or shimmering lights</strong> make it hard to focus</li>
-        <li><strong>Distorted vision</strong> affects judgment of speed and distance</li>
-        <li><strong>Numbness or weakness</strong> can affect control of the car</li>
-        <li><strong>Language and thinking problems</strong> can slow reactions. See <a href="/blog/migraine-aphasia">migraine aphasia</a></li>
-        <li><strong>Pain and nausea</strong> that follow can be distracting</li>
-      </ul>
-
-      <p>Our posts on <a href="/blog/scintillating-scotoma-explained">scintillating scotoma</a> and <a href="/blog/migraine-with-aura-symptoms">migraine with aura</a> explain what's happening.</p>
-
-      <h2>If Aura Starts While Driving</h2>
+      <p>Your vision changes while you are driving. Even if you have had migraine aura before, do not try to finish the journey through symptoms that could impair your ability to drive. Visual changes, reduced concentration, altered sensation, speech problems and other migraine symptoms can affect your ability to control a vehicle. No headache is required for aura to impair driving.</p>
+      <p><strong>If you experience aura or impaired vision behind the wheel, stop as soon as it is safe.</strong> First-time, new, sudden or unusual visual or neurological symptoms, such as new vision loss, facial weakness, weakness or numbness on one side, difficulty speaking, confusion, loss of balance or abrupt severe headache, can be emergencies. Once safely stopped, call local emergency services and request an ambulance; if a passenger is present, ask them to make the call. Do not drive yourself to medical care or wait for the symptoms to pass. See <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke signs and emergency action</a> and <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a>.</p>
+      <h2>How to stop safely if symptoms begin on the road</h2>
       <ol>
-        <li><strong>Pull over as soon as it's safe.</strong> Signal, move to a safe spot, and turn on hazard lights.</li>
-        <li><strong>Turn off the engine.</strong></li>
-        <li><strong>Take your medication</strong> if your plan allows and you have it with you.</li>
-        <li><strong>Wait for the aura to pass completely.</strong> Most aura lasts 5 to 60 minutes.</li>
-        <li><strong>Assess before continuing.</strong> If pain, nausea, drowsiness, or fog follow, or if your medication causes drowsiness, don't drive. Call someone or arrange a ride.</li>
+        <li><strong>Focus on getting out of moving traffic.</strong> Keep control, signal and slow safely, and move to an appropriate stopping place as soon as you can do so without creating a further danger. Do not use a phone, diary or app while driving.</li>
+        <li><strong>Once stopped, secure the vehicle.</strong> Follow local road safety rules for the type of road, including any warning signals and how to stay safe away from moving traffic. If you cannot reach a safe stopping place, follow local emergency procedures and seek assistance rather than trying to continue.</li>
+        <li><strong>Get appropriate help.</strong> For suspected emergencies, call an ambulance from safety or have a passenger call. For a familiar, previously assessed episode that is consistent with your clinician-agreed plan, follow that plan and arrange alternative transport if you are unable to drive safely.</li>
       </ol>
-
-      <h2>When Not to Drive at All</h2>
-      <ul>
-        <li>During any aura</li>
-        <li>During a severe migraine attack</li>
-        <li>After taking medication that makes you drowsy or dizzy</li>
-        <li>During the postdrome if you feel foggy or slow. See <a href="/blog/postdrome-migraine-hangover">postdrome</a></li>
-        <li>If you've had <a href="/blog/hemiplegic-migraine">weakness</a> or other motor symptoms</li>
-      </ul>
-
-      <p>If your aura is new, different, or comes with sudden weakness or speech trouble, call emergency services. See our <a href="/blog/migraine-red-flags-urgent-care">red flags guide</a>.</p>
-
-      <h2>Plan Ahead</h2>
-      <ul>
-        <li>Keep medication, water, and sunglasses in the car</li>
-        <li>Avoid long drives on high-risk days if you can</li>
-        <li>Plan rest stops on long trips</li>
-        <li>Have a backup plan: rideshare, transit, or a friend</li>
-        <li>Wear polarized sunglasses to reduce glare, a common trigger on the road</li>
-        <li>Check your local rules. Some places have specific driving regulations related to neurological conditions</li>
-      </ul>
-
-      <p>For travel tips, see our <a href="/blog/travel-migraine-triggers">travel migraine triggers</a> guide.</p>
-
-      <h2>Use the Forecast to Plan Trips</h2>
-
-      <p>Long drives on days when your risk is higher are the ones most worth reconsidering. MigraineCast forecasts pressure, temperature, and humidity changes up to 7 days ahead, so you can see whether your road trip day lines up with a front moving through. If it does, you might shift the trip, share driving, or plan more stops. Logging aura episodes also helps you see how often they happen and whether they follow certain weather conditions.</p>
-
-      <blockquote>
-        <p>Check your migraine forecast before a long drive. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Is it safe to drive with a migraine aura?</h3>
-      <p>No. Aura can cause blind spots, flashing lights, distorted vision, and numbness that make driving dangerous. Pull over safely and wait until it passes.</p>
-
-      <h3>How long should I wait to drive after a migraine aura?</h3>
-      <p>Wait until the aura has completely resolved and you feel clear-headed. If pain, drowsiness, or fog follows, or your medication causes drowsiness, don't drive.</p>
-
-      <h3>What should I do if a migraine starts while driving?</h3>
-      <p>Pull over somewhere safe, turn off the engine, take your medication if appropriate, and wait. Call someone for a ride if you don't feel safe to continue.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p>The <a href="https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287">Great Britain Highway Code guidance on places of relative safety</a> explains why a designated parking or service area is safer than stopping beside fast traffic when possible. The exact rules depend on the road and jurisdiction; follow your local authority's instructions rather than treating those UK rules as universal.</p>
+      <h2>When is it appropriate to drive again?</h2>
+      <p><strong>Do not drive during aura or when symptoms impair vision, concentration, sensation, balance, movement or safe vehicle control.</strong> Do not resume driving simply because a set number of minutes has passed, head pain is absent, or a forecast looks favorable. The attack and any impairing symptoms must be fully over, and you must be free of medication effects that could affect driving. The <a href="https://migrainetrust.org/live-with-migraine/migraine-and-driving/">Migraine Trust's driving guide</a> advises against driving until the attack has ended and medicine will not impair you.</p>
+      <p>Those conditions alone do not provide individual medical or legal clearance. If you had new or unexplained neurological symptoms, possible stroke or TIA, or were advised to stop driving, do not resume until you have appropriate clinical advice and meet local driving rules. Discuss recurring disabling or unpredictable attacks with your clinician before driving again. Read the medication's driving warnings or ask a clinician or pharmacist; do not change medication to try to make a journey.</p>
+      <h2>Prepare a backup plan before leaving</h2>
+      <p>Choose practical alternatives ahead of time: someone else who can drive, public transport, a taxi, or permission to postpone the trip. If you have familiar aura, agree with your clinician on what to do if it starts away from home. If you require a medical driving assessment, arrange that rather than guessing.</p>
+      <p>Example (fictional): before leaving for an appointment, a driver with assessed recurring aura tells their passenger that they will stop if symptoms start and that the passenger can take over only once the vehicle is safely stopped and the passenger is legally able to drive. If this trip begins with new speech difficulty, the plan changes to emergency help. The example is a travel plan, not a fitness-to-drive assessment.</p>
+      <h2>Local driving rules and medication</h2>
+      <p>Driving-related reporting obligations, restrictions and licence standards depend on where you live and your type of licence. Ask your clinician and your licensing authority which rules apply, including if your attacks are unpredictable, disabling or have changed. As one jurisdiction-specific reference, the <a href="https://www.gov.uk/driving-medical-conditions">UK DVLA medical conditions guidance</a> explains how to check requirements for Great Britain; it is not a rule for drivers in other countries.</p>
+      <p>If you have visual aura, read our <a href="/blog/scintillating-scotoma-explained">visual symptom guide</a>; if language symptoms are involved, see our <a href="/blog/migraine-aphasia">speech and language guide</a>. Recovery after head pain may include symptoms that still impair driving, as discussed in our <a href="/blog/postdrome-migraine-hangover">postdrome guide</a>. Keep any notes for later, never while driving. Neither a migraine app nor a weather forecast can tell you whether it is safe or legally permitted to drive.</p>
+      <p><em>General road-safety and health information, not legal advice or an individual fitness-to-drive decision.</em></p>
     `,
   },
   {
