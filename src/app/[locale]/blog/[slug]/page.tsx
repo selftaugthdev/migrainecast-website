@@ -56,13 +56,13 @@ export async function generateMetadata({ params }: Props) {
   const shareImage = seoImage(post.editorial?.socialImage ?? post.image ?? "/hero-bg.jpg");
   return {
     title,
-    description: post.excerpt,
+    description: post.editorial?.metaDescription ?? post.excerpt,
     alternates: buildAlternates(path, locale),
     ...(post.editorial ? {
       openGraph: {
         type: "article",
         title,
-        description: post.excerpt,
+        description: post.editorial?.metaDescription ?? post.excerpt,
         url: localizedUrl(path, locale),
         images: [{ url: shareImage }],
         publishedTime: new Date(post.date + " UTC").toISOString(),
@@ -70,7 +70,7 @@ export async function generateMetadata({ params }: Props) {
           ? { modifiedTime: new Date(post.editorial.dateModified).toISOString() }
           : {}),
       },
-      twitter: { card: "summary_large_image", title, description: post.excerpt, images: [shareImage] },
+      twitter: { card: "summary_large_image", title, description: post.editorial?.metaDescription ?? post.excerpt, images: [shareImage] },
     } : {}),
   };
 }
@@ -113,7 +113,7 @@ export default async function BlogPostPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": editorial ? "BlogPosting" : "Article",
     headline: post.title,
-    description: post.excerpt,
+    description: post.editorial?.metaDescription ?? post.excerpt,
     datePublished: new Date(post.date + " UTC").toISOString(),
     ...(editorial?.dateModified ? { dateModified: new Date(editorial.dateModified).toISOString() } : {}),
     ...(editorial ? {
@@ -216,6 +216,17 @@ export default async function BlogPostPage({ params }: Props) {
             <p className="text-xl text-text-muted leading-relaxed">
               {post.excerpt}
             </p>
+            {editorial?.safetyNotice?.length ? (
+              <aside aria-label="Important safety information" className="mt-6 rounded-2xl border-2 border-[#a34c3b] bg-[#fff4ee] p-5 text-[#47251f]">
+                <h2 className="mb-3 text-base font-semibold">Important safety information</h2>
+                {editorial.safetyNotice.map((paragraph, index) => (
+                  <p key={index} className={index === 0 ? "font-semibold leading-relaxed" : "mt-3 leading-relaxed"}>
+                    {paragraph}
+                  </p>
+                ))}
+              </aside>
+            ) : null}
+
           </header>
 
           {/* The postdrome illustration appears at its relevant step in the article. */}

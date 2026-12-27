@@ -9,6 +9,10 @@ export interface BlogEditorialMetadata {
   /** Public absolute URL or root-relative share image, defaults to the cover. */
   socialImage?: string;
   exactTitle?: boolean;
+  /** Optional article-specific search description, distinct from the visible excerpt. */
+  metaDescription?: string;
+  /** Immediate safety instructions displayed in the article header before the hero. */
+  safetyNotice?: string[];
   /** Keep text-bearing infographic artwork fully visible. */
   uncroppedImage?: boolean;
   cta?: { heading: string; description: string; label: string };
@@ -2320,82 +2324,64 @@ const posts: BlogPost[] = [
   },
   {
     slug: "ocular-migraine-causes",
-    title: "Ocular Migraine Causes: Why Your Vision Temporarily Goes Strange",
+    title: "Ocular Migraine Causes: Visual Aura, Retinal Migraine and When to Seek Help",
     excerpt:
-      "Ocular migraine is one of the most searched-for and most misunderstood migraine terms. Here's what it actually describes, what causes those sudden visual disturbances, and how to tell if what you're seeing is migraine-related.",
+      "Sudden vision loss, sudden blurred or double vision, or new neurological symptoms need emergency help. Call local emergency services now.",
     date: "May 19, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "“Ocular migraine” can mean different things. Understand visual aura and retinal migraine, and why new vision changes or sudden vision loss need medical assessment.",
+      safetyNotice: ["If you suddenly lose vision in one or both eyes, develop sudden blurred or double vision, or have new weakness, speech difficulty, confusion or an abrupt extremely severe headache, call your local emergency services now. Do not drive or wait for your vision to return. Even temporary symptoms can represent a serious condition."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "After receiving any needed medical assessment, keep notes about your familiar symptoms for a future clinical appointment. MigraineCast cannot tell whether visual symptoms are safe or replace urgent or emergency care.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>"Ocular migraine" is one of the most widely used lay terms for a specific kind of visual disturbance — and also one of the most variable, because different people, and sometimes different doctors, mean different things by it. Getting clear on what's actually happening in the eye and brain makes the experience less alarming and helps you communicate more precisely with your <a href="/blog/prepare-for-neurology-appointment">neurologist</a> or ophthalmologist.</p>
+      <p>Seeing an expanding shimmering patch, zigzag lines or a blind spot can be unsettling. The phrase “ocular migraine” is often used to describe visual disturbances, but it does not identify their cause. Visual migraine aura and retinal migraine are distinct, and new vision symptoms can also have causes unrelated to migraine.</p>
 
-      <h2>What "Ocular Migraine" Usually Refers To</h2>
+      <h2>What does “ocular migraine” mean?</h2>
 
-      <p>In popular use, "ocular migraine" almost always refers to visual aura — the shimmering, flickering visual disturbances that can occur in association with migraine. The most characteristic form is the scintillating scotoma: a small area of visual disturbance, often near the center of vision, that slowly expands into a crescent or arc of jagged, flickering light (sometimes described as looking like broken glass or a zigzag pattern), with a blind spot at its center. This typically takes 20 to 30 minutes to develop fully, then resolves.</p>
+      <p>People and clinicians sometimes use the term for migraine with visual aura and sometimes for retinal migraine. Migraine with aura includes temporary neurological symptoms, such as visual changes that may develop gradually. The <a href="https://ichd-3.org/1-migraine/1-2-migraine-with-aura/">International Classification of Headache Disorders (ICHD-3)</a> describes aura as a clinical diagnosis based on a specific pattern and exclusion of other explanations.</p>
 
-      <p>These symptoms are generated entirely in the brain — specifically in the visual cortex at the back of the head — not in the eye itself. The cause is cortical spreading depression: a slow wave of electrical changes sweeping across the visual cortex that temporarily disrupts how it processes visual information. As the wave moves, the visual disturbance "moves" correspondingly.</p>
+      <p>Visual aura can include shimmering or zigzag patterns, flashes or missing areas of vision. It often affects part of the visual field in both eyes, even when it feels as though only one eye is involved. Visual aura can occur with or without a headache. These are features seen in diagnosed migraine, not a way to diagnose a new episode yourself.</p>
 
-      <p>Because this happens in the visual cortex (which processes input from both eyes), the disturbance affects the same area of vision in both eyes — not just one. If you close one eye at a time during the episode, you'll typically see the disturbance in the same location in the visual field regardless of which eye you use. This distinguishes visual aura from something actually happening in one specific eye.</p>
+      <h2>How is retinal migraine different?</h2>
 
-      <h2>Retinal Migraine: A Different (and Rarer) Condition</h2>
+      <p>Retinal migraine is a very uncommon cause of visual disturbance affecting one eye. According to the <a href="https://ichd-3.org/1-migraine/1-2-migraine-with-aura/1-2-4-retinal-migraine/">ICHD-3 retinal migraine criteria</a>, a diagnosis requires appropriate evaluation and exclusion of other reasons for temporary vision loss. Some disturbances that seem to affect one eye actually involve part of the visual field in both eyes.</p>
 
-      <p>There's a separate condition called retinal migraine, which does involve the eye rather than the brain. Retinal migraine causes repeated episodes of fully reversible visual loss or disturbance in just one eye (not one side of the visual field — one eye), accompanied by or followed by a headache. It's thought to involve temporary changes in blood flow in the retinal artery.</p>
+      <p>You cannot safely distinguish visual aura, retinal migraine, retinal problems or a stroke simply by covering each eye. Do not use this as a diagnostic test or delay medical assessment while checking. The <a href="https://www.nhs.uk/conditions/retinal-ocular-migraine/">NHS retinal migraine guidance</a> explains that first-time visual symptoms warrant urgent medical assessment, and sudden vision loss or sudden neurological symptoms require emergency services.</p>
 
-      <p>Retinal migraine is uncommon, and episodes of true monocular visual loss (covering one eye and the disturbance disappears; covering the other and it's still there) should be evaluated promptly, as the differential diagnosis includes retinal artery spasm or other vascular causes that warrant specific assessment.</p>
+      <h2>When vision changes need urgent or emergency care</h2>
 
-      <p>Most people who self-describe "ocular migraine" are experiencing visual aura (cortical), not retinal migraine. But if you're unsure which you're having, it's worth discussing with a doctor.</p>
+      <p>Call emergency services immediately for any sudden vision loss, sudden blurred or double vision, or suspected stroke symptoms, including new weakness, difficulty speaking or sudden loss of balance. Do not drive yourself. Call even if the symptoms have resolved. A transient ischemic attack (TIA) can cause brief symptoms and still requires emergency care. See the <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke guidance</a> and <a href="https://www.stroke.org/en/about-stroke/stroke-symptoms">American Stroke Association warning signs</a>.</p>
 
-      <h2>What Causes Ocular Migraine?</h2>
+      <p>Go to an emergency eye service or emergency department immediately if you see a sudden increase in floaters, flashes of light, a dark shadow or a curtain over your vision. These can be warning signs of retinal detachment, for which prompt treatment matters. See the <a href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment">National Eye Institute retinal detachment guidance</a>. If there is sudden vision loss or possible stroke, call emergency services.</p>
 
-      <p>Visual aura is caused by the same underlying processes that drive migraine more broadly. The precipitating event — cortical spreading depression — appears to be triggered by the same range of factors that trigger any migraine attack. The most researched and reliably documented causes and triggers include:</p>
+      <p>For first-time visual disturbances such as new zigzag patterns or blind spots without the emergency signs above, obtain urgent medical assessment rather than assume it is migraine. If you have an established clinician-diagnosed aura pattern, discuss its management with your clinician in advance. New, changed or unexplained symptoms, or uncertainty about stroke, require urgent or emergency assessment as appropriate; never wait for the usual aura duration to elapse before seeking emergency help.</p>
 
-      <h3>Barometric Pressure Changes</h3>
+      <h2>What can contribute to migraine attacks with visual aura?</h2>
 
-      <p>Drops in atmospheric pressure — typically associated with incoming storm fronts — are among the most consistently documented migraine triggers. The rapid pressure change affects the trigeminal vascular system and appears to lower the threshold for the chain of events that leads to aura and headache. Many people find that their visual disturbances are more likely during or before significant weather shifts.</p>
+      <p>For some people with migraine, changes in sleep, stress, hormones, meals or weather may coincide with attacks. The <a href="https://migrainetrust.org/live-with-migraine/self-management/common-triggers/">Migraine Trust's trigger guide</a> explains that triggers vary by person, and multiple factors may contribute. Visual sensitivity may also be an early migraine symptom.</p>
 
-      <h3>Sleep Disruption</h3>
+      <p>Research on barometric pressure and migraine has mixed findings. A <a href="https://pubmed.ncbi.nlm.nih.gov/41245912/">2025 systematic review</a> did not establish a universal pressure cutoff or reliable individualized prediction. Weather observations do not establish the cause of your visual symptoms, and a weather forecast should never determine whether you seek urgent care.</p>
 
-      <p>Irregular or insufficient sleep is one of the most potent migraine triggers, and this extends to visual aura. The migraine brain is unusually sensitive to changes in homeostasis, and disrupted sleep is a reliable way to lower the threshold across the board.</p>
+      <h2>Preparing for a routine appointment</h2>
 
-      <h3>Stress and Let-Down</h3>
+      <p>After any necessary medical assessment, make a simple record for your doctor or eye specialist: when symptoms started, what you noticed, which areas seemed affected, whether there was a headache and how long each symptom lasted. If you are unsure about a detail, write that it is unknown. A clinician may use the record alongside an examination or other tests. The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/"><a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust diary guide</a></a> offers guidance for recording symptoms. Do not delay emergency assessment to record symptoms.</p>
 
-      <p>Acute emotional stress, and also the let-down after a period of sustained stress (the classic "weekend migraine"), can trigger attacks including visual aura. The cortisol fluctuations and nervous system changes associated with stress are thought to interact with the mechanisms that trigger cortical spreading depression.</p>
-
-      <h3>Hormonal Fluctuations</h3>
-
-      <p>Estrogen changes — particularly the pre-menstrual drop in estrogen — are a well-established migraine trigger. Some women find that aura episodes increase in frequency around menstruation, perimenopause, or with hormonal contraceptives.</p>
-
-      <h3>Dehydration and Skipped Meals</h3>
-
-      <p>Blood sugar instability and dehydration are among the most controllable triggers. Keeping consistent meal timing and fluid intake reduces episode frequency for many people.</p>
-
-      <h3>Sensory Stimuli</h3>
-
-      <p>Bright or flickering lights, strong smells, and loud environments can trigger attacks in susceptible individuals.</p>
-
-      <h2>When to See a Doctor About Visual Disturbances</h2>
-
-      <p>If you're experiencing recurring episodes of the shimmering, expanding arc of visual disturbance that resolves in under an hour — especially if it matches the classic scintillating scotoma pattern — the most likely explanation is visual aura. But first-time episodes of sudden visual disturbance should be evaluated by a doctor to rule out more serious causes, particularly if the episode involved vision loss in one eye only, lasted more than an hour, or was accompanied by other neurological symptoms like weakness or speech difficulty.</p>
-
-      <p>Once you have an established pattern and a confirmed diagnosis, subsequent episodes are far easier to contextualize. Knowing what's coming — including the environmental conditions most likely to trigger it — lets you prepare rather than panic.</p>
-
-      <blockquote>
-        <p>Use our free <a href="/tools/weather-trigger-checker">Weather Trigger Checker</a> to see whether pressure changes have preceded your visual episodes. Enter your dates and location — we'll pull the actual barometric data so you can check for yourself.</p>
-      </blockquote>
-
-      <blockquote>
-        <p>Track your visual disturbance episodes alongside weather data with <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">MigraineCast on iOS</a> — see whether pressure changes are part of your pattern.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
+      <h2>Frequently asked questions</h2>
 
       <h3>What causes ocular migraines?</h3>
-      <p>What's commonly called an "ocular migraine" is almost always visual aura caused by cortical spreading depression — a slow wave of electrical changes sweeping across the brain's visual cortex. The same triggers that initiate any migraine attack can trigger it: barometric pressure drops, sleep disruption, hormonal changes, stress, dehydration, and sensory overstimulation. The visual cortex is simply the region of the brain most affected in these cases.</p>
+      <p>The term can describe different visual symptoms and conditions. Visual aura involves temporary changes in how the nervous system processes vision, while retinal migraine is a separate rare clinical diagnosis. New symptoms need assessment rather than a presumed cause.</p>
 
-      <h3>What is the difference between ocular migraine and retinal migraine?</h3>
-      <p>Visual aura ("ocular migraine" in popular use) originates in the brain's visual cortex and affects both eyes' visual field simultaneously — it's a brain event, not an eye event. Retinal migraine is a separate, rarer condition where visual disturbance or loss occurs in just one eye (not one side of the visual field — literally one eye) due to reduced blood flow to the retina. Covering one eye individually is the test: if the disturbance stays in both eyes, it's visual aura; if it disappears in one eye but not the other, that's a one-eye event warranting medical evaluation.</p>
+      <h3>Can you tell the difference by covering one eye?</h3>
+      <p>No. A home eye-cover test cannot establish the diagnosis or exclude a serious eye or vascular cause.</p>
 
-      <h3>Do ocular migraines always lead to a headache?</h3>
-      <p>No. Visual aura without a subsequent headache — called silent or acephalgic migraine — is common, particularly in older adults. The aura develops and resolves in the usual way (typically 20–60 minutes) but no pain phase follows. This can be alarming if unexpected but is a recognized, benign migraine variant.</p>
+      <h3>Can aura occur without headache?</h3>
+      <p>Yes, clinician-diagnosed typical aura can occur without a headache. But a new visual episode without headache is not necessarily benign. Sudden vision loss or possible stroke symptoms warrant immediate emergency care.</p>
+
+      <p><em>This article is educational and cannot provide an individual diagnosis or determine whether symptoms are safe. Follow emergency guidance and your healthcare professional's instructions.</em></p>
     `,
   },
   {
@@ -3815,156 +3801,171 @@ const posts: BlogPost[] = [
   },
   {
     slug: "migraine-during-pregnancy",
-    title: "Migraine During Pregnancy: What Usually Improves, What Doesn't, and What to Watch For",
+    title: "Migraine During Pregnancy: What Changes and When to Seek Help",
     excerpt:
-      "For many women, pregnancy is the best migraine stretch of their lives — but the first trimester can be rough, and some headaches in pregnancy need urgent medical attention. Here's the honest map.",
+      "Sudden extremely severe headache or new neurological symptoms in pregnancy? Call emergency services now. Severe or worsening headache needs immediate assessment.",
     date: "July 13, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Migraine patterns may change in pregnancy. Know when a headache needs emergency or urgent maternity assessment and prepare for a routine care discussion.",
+      safetyNotice: ["Call your local emergency number now for sudden, extremely severe headache, new weakness or numbness on one side, difficulty speaking, sudden vision loss, confusion or a seizure. Do not drive yourself or wait to see whether symptoms pass.", "If you have a migraine attack while pregnant, seek urgent maternity or medical advice; seek immediate assessment for severe, persistent or worsening headache, new visual symptoms, pain below the ribs, vomiting or sudden swelling of the face, hands or feet. These can be warning signs of pregnancy complications. Do not wait for a diary or app."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "For a familiar migraine pattern already assessed by your clinician, a record of dates, symptoms and daily function can help at a planned appointment. MigraineCast is an optional diary, not a medical assessment, pregnancy safety guide or emergency service. Never use it to delay care.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>Pregnancy does something remarkable to many women's migraines: it takes them away. Studies following migraine sufferers through pregnancy consistently find that a majority — often reported around 50–75% — improve significantly, especially in the second and third trimesters. Some have their first attack-free months in years.</p>
+      <p>Your familiar pattern can change when you become pregnant. Perhaps the headaches you used to have every month become less frequent, or you find that they now appear at unfamiliar times. A changed pattern is not automatically a sign that anything is wrong, but it is not something to explain away as hormones either. Pregnancy changes what your care team needs to consider when you have headache symptoms.</p>
 
-      <p>But that's the average story, not everyone's story, and pregnancy also changes the safety conversation around treatment completely. Here's an honest map of the territory — with the important caveat up front that <strong>every treatment decision in pregnancy belongs with your doctor or midwife</strong>, not an article.</p>
+      <p>Migraine can sometimes improve over the course of pregnancy, but experiences vary. Changing hormones, disrupted sleep, nausea and irregular meals may influence how you feel. None of those observations can establish the cause of an individual headache. Some people continue to have migraine symptoms or experience a different pattern; tell your maternity clinician if symptoms are new or changing.</p>
 
-      <h2>Why Pregnancy Often Helps</h2>
+      <h2>Why the safety question matters</h2>
 
-      <p>The likely hero is estrogen stability. After the first trimester, estrogen climbs to high levels and — crucially — <em>stays</em> there. No monthly plunge, no withdrawal trigger. As we covered in our <a href="/blog/menstrual-migraine-guide">menstrual migraine guide</a>, it's the rapid drops in estrogen that trigger attacks, so nine months without a drop is nine months without your biggest hormonal trigger.</p>
+      <p>A headache during pregnancy can have causes other than migraine. Pre-eclampsia is a pregnancy-related disorder involving raised blood pressure and can be serious. It is most often seen from around 20 weeks onwards, but warning symptoms require assessment whenever they occur. You cannot reliably exclude dangerous causes from the feel of a headache, a previous migraine diagnosis or a reassuring app result. Attend your antenatal appointments and tell the team about symptoms, changes and any previous history of migraine or aura.</p>
 
-      <p>Women whose attacks were strongly menstrual tend to see the biggest improvement — their dominant trigger has been switched off.</p>
+      <h2>Make a plan before the next routine episode</h2>
 
-      <h2>The First Trimester Is the Hard Part</h2>
+      <p>Ask your obstetric or maternity clinician how to contact them when symptoms begin, which warning signs mean emergency help, and how to handle a familiar diagnosed migraine in your circumstances. Review your current medicines, supplements and prescribed preventive plan with them. A medicine suitable before pregnancy may not be suitable during it; do not start, stop, change doses or substitute medication based on this article.</p>
 
-      <p>The early weeks are a different story: hormones are shifting rapidly, and morning sickness piles on dehydration, skipped meals, and disrupted sleep — three classic triggers — right when many women are also cutting caffeine abruptly (caffeine withdrawal is itself a notorious headache trigger; a gradual taper is worth discussing with your doctor rather than quitting cold turkey).</p>
+      <p>For an already-assessed, familiar pattern and only within your care team's plan, ordinary routines such as regular meals where possible, rest and normal hydration may make daily life more manageable. They are not a substitute for evaluation of a new or worsening headache.</p>
 
-      <p>If the first trimester is rough, that's typical, and it usually settles as hormone levels stabilize.</p>
+      <h2>A useful routine appointment summary</h2>
 
-      <h2>Aura Can Behave Differently</h2>
+      <p>Bring your pregnancy week, the date and duration of familiar episodes, any associated symptoms, effects on work or daily function, your current medication list, and any questions about prevention or relief. Clearly mark symptoms as new if they differ from your usual pattern. This gives your clinician a record to review rather than asking you to remember several months at once. For the weeks after birth, <a href="/blog/breastfeeding-and-migraines">separate advice on postpartum headache</a> matters too.</p>
 
-      <p>Not everyone improves. A minority stay the same or worsen, and migraine with aura follows the pattern less reliably — some women experience aura for the first time during pregnancy. A first-ever aura (visual disturbances, tingling, speech difficulty) during pregnancy warrants prompt medical evaluation, both to confirm it's migraine and to rule out other causes.</p>
+      <h2>Frequently asked questions</h2>
 
-      <h2>The Headaches That Need Urgent Attention</h2>
+      <h3>Can migraine improve during pregnancy?</h3>
+      <p>It can, but it is not guaranteed. A change does not establish a hormonal cause.</p>
 
-      <p>This is the most important section of this article. In the second half of pregnancy, a new or severe headache can be a symptom of preeclampsia — a serious blood-pressure condition. Seek medical care promptly for: a headache that is sudden and severe, different from your usual migraines, unresponsive to your usual measures, or accompanied by visual changes, swelling of hands and face, upper abdominal pain, or nausea in late pregnancy. Don't self-diagnose a "bad migraine" in the third trimester — let a professional make that call.</p>
+      <h3>Can a first aura in pregnancy be assumed to be migraine?</h3>
+      <p>No. A new or changed visual or neurological symptom requires medical assessment; urgent and emergency signs are described above.</p>
 
-      <h2>Managing Attacks the Non-Drug Way</h2>
+      <h3>What can I take for migraine during pregnancy?</h3>
+      <p>Your maternity clinician and pharmacist can review your specific medicines and circumstances. This article cannot select or change treatment for you.</p>
 
-      <p>Many acute migraine medications are not recommended in pregnancy, and the ones that may be acceptable — and when — are strictly a conversation for your doctor. That makes the non-drug toolkit the front line:</p>
-
-      <p><strong>Defend the basics ruthlessly.</strong> Regular meals (small and frequent if nausea allows), deliberate hydration, consistent sleep, and gentle regular movement address the triggers pregnancy amplifies.</p>
-
-      <p><strong>Use physical tools.</strong> Cold packs, dark quiet rooms, and rest remain fully available. Some women find relief with relaxation techniques or pregnancy-safe massage.</p>
-
-      <p><strong>Track your remaining triggers.</strong> With hormones stabilized, the triggers that still reach you — weather swings, sleep, stress — become easier to see. Logging attacks (MigraineCast tracks the weather side automatically) helps you protect the risk windows you still have.</p>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Do migraines get better during pregnancy?</h3>
-      <p>For most women, yes — studies find the majority improve, especially in the second and third trimesters when estrogen is high and stable. Women with strongly menstrual migraines tend to improve most. A minority stay the same or worsen, and aura can behave unpredictably.</p>
-
-      <h3>When should I worry about a headache during pregnancy?</h3>
-      <p>Seek prompt medical care for a headache that's sudden, severe, unlike your usual pattern, or accompanied by visual changes, swelling, or upper abdominal pain — particularly in the second half of pregnancy, when new headaches can signal preeclampsia. When in doubt, call your provider.</p>
-
-      <h3>What can I take for a migraine while pregnant?</h3>
-      <p>That question belongs entirely to your doctor or midwife, who can weigh options for your specific situation and trimester. Many standard migraine medications are not recommended in pregnancy, which makes prevention — meals, hydration, sleep, and trigger management — the most valuable tool you fully control.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. Always consult your doctor, midwife, or a headache specialist about headaches and any treatment during pregnancy.</em></p>
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.nhs.uk/pregnancy/common-symptoms/headaches/">NHS: Headaches in pregnancy</a></li>
+        <li><a href="https://www.nhs.uk/conditions/pre-eclampsia/">NHS: Pre-eclampsia</a></li>
+        <li><a href="https://www.nhs.uk/conditions/migraine/">NHS: Migraine</a></li>
+        <li><a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC: Stroke signs</a></li>
+        <li><a href="https://www.cdc.gov/hearher/maternal-warning-signs/">CDC: Urgent maternal warning signs</a></li>
+      </ul>
+      <p><em>This article provides general education, not individual medical advice or a way to determine whether symptoms are safe. Follow emergency guidance and your healthcare professional's instructions.</em></p>
     `,
   },
   {
     slug: "breastfeeding-and-migraines",
-    title: "Breastfeeding and Migraines: The Postpartum Crash, the Protective Effect, and Treatment Questions",
+    title: "Breastfeeding and Migraines: Postpartum Headache and Treatment Questions",
     excerpt:
-      "The weeks after birth are prime migraine territory — an estrogen cliff plus newborn sleep deprivation. But breastfeeding may extend some of pregnancy's protection. Here's what the postpartum months typically look like.",
+      "After birth, call emergency services now for sudden extremely severe headache or new neurological symptoms. Severe or worsening headache needs immediate assessment.",
     date: "July 12, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Headaches can change after giving birth. Learn postpartum warning signs and prepare questions about breastfeeding, migraine and your medicines.",
+      safetyNotice: ["Call emergency services now for a headache that becomes suddenly and extremely severe, new one-sided weakness or numbness, speech difficulty, sudden loss of vision, confusion or a seizure, even if symptoms improve. Do not drive yourself.", "If you recently gave birth, seek urgent medical advice for a migraine attack and immediate maternity or medical assessment for persistent, severe or worsening headache, new visual disturbances, pain below the ribs, vomiting or sudden swelling of the face, hands or feet. Pre-eclampsia can arise after delivery. Tell the team when you gave birth; do not wait for a feeding break or try to track the symptoms first."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "For familiar, assessed migraine symptoms and a planned follow-up, MigraineCast can optionally help you keep a diary. It cannot evaluate postpartum symptoms or determine medicine or breastfeeding safety. It is not a substitute for urgent care.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>If pregnancy gave you a break from migraines, the postpartum period is where biology sends the bill. The weeks after delivery combine two of the most powerful attack triggers known: a hormonal cliff and profound sleep deprivation. But there's a genuinely interesting wrinkle — breastfeeding appears to soften the landing for some women.</p>
+      <p>The first weeks with a baby can upend every familiar routine. You may be sleeping in short stretches, eating at different times and recovering from delivery. If migraine returns at the same time, you may wonder whether breastfeeding or a hormonal change is responsible. There is no single explanation for every postpartum headache. Your health deserves the same attention as your baby's care.</p>
 
-      <h2>The Postpartum Estrogen Cliff</h2>
+      <h2>A headache after birth is not automatically migraine</h2>
 
-      <p>During pregnancy, estrogen sits at very high, stable levels — which is likely why so many women improve (see <a href="/blog/migraine-during-pregnancy">Migraine During Pregnancy</a>). Within days of delivery, estrogen plummets to a fraction of those levels. As covered in our <a href="/blog/menstrual-migraine-guide">menstrual migraine guide</a>, rapid estrogen drops are the classic hormonal trigger — and the postpartum drop is the largest one in reproductive life. Studies find migraine commonly returns within the first month postpartum, often in the first week.</p>
+      <p>A known diagnosis can help your care team understand your history; it does not rule out new causes of headache after pregnancy. Pre-eclampsia sometimes develops in the days or weeks following delivery. <a href="https://www.cdc.gov/hearher/maternal-warning-signs/">The CDC's maternal warning guidance</a> also asks people to stay alert to potentially serious symptoms over the year after birth. If you seek care during this period, tell the team you were recently pregnant. Do not assume a headache must be lack of sleep or a feeding-related hormonal change.</p>
 
-      <p>Layer on top: newborn-grade sleep fragmentation, skipped meals, dehydration (especially while nursing), and the general physiological recovery from birth. It's a stacked-trigger environment by design.</p>
+      <h2>Can feeding choices change migraine?</h2>
 
-      <h2>Where Breastfeeding Fits In</h2>
+      <p>Hormonal changes after birth, feeding routines, recovery and sleep may coincide with changes in headache patterns. A diary cannot show that breastfeeding itself prevented or caused a migraine attack. Breastfeeding, formula feeding and combination feeding are personal care decisions, not migraine treatment recommendations. If you are concerned about feeding and headache symptoms, ask your maternity team and, if relevant, a qualified lactation professional.</p>
 
-      <p>Here's the hopeful part. Breastfeeding — particularly exclusive breastfeeding — suppresses ovulation and delays the return of the menstrual cycle, keeping hormones in a low but <em>stable</em> state. Stable is the key word: no cycling means no monthly estrogen withdrawals. Some studies have found lower rates of migraine recurrence in exclusively breastfeeding mothers compared to bottle-feeding mothers in the early postpartum months, though the research isn't unanimous.</p>
+      <h2>The medication question is individual</h2>
 
-      <p>The practical takeaway isn't "breastfeed to prevent migraines" — feeding decisions involve much more than headaches. It's simply this: if you're nursing and your cycle hasn't returned, you may be in a hormonally quieter window, and when your cycle does return, your hormonal attacks may return with it. Knowing that helps you see the change coming rather than being ambushed by it.</p>
+      <p>Bring the names of all prescribed and non-prescribed medicines and supplements to your clinician or pharmacist, including anything you used before pregnancy. Drug exposure during breastfeeding and possible effects on the infant differ by medicine and individual circumstances. <a href="https://www.ncbi.nlm.nih.gov/nlmcatalog/101274265">The National Library of Medicine's LactMed database</a> summarizes evidence on medication exposure and lactation; your care team can interpret it for you. Do not start, stop, switch, change dose or time doses around feeds, or change feeding based on a general article.</p>
 
-      <h2>The Medication Question</h2>
+      <h2>A short list for a planned postpartum appointment</h2>
 
-      <p>What can you take for a migraine while nursing? The honest answer: that's a decision for your doctor and pharmacist, made drug by drug. Medications transfer into breast milk to very different degrees, and guidance differs across drugs, doses, and your baby's age. What we can usefully say:</p>
+      <p>For a familiar, already-assessed migraine pattern, ask who to contact if the pattern changes, which treatments are appropriate to discuss while feeding, what to do if a familiar attack recurs, and whether sleep, meals or daily support needs attention. Record only what is manageable: symptom dates, functional impact, recent delivery date, feeding context if relevant, and current medicines. A partner or trusted person can help keep notes for a routine visit. Missing diary days are normal and not a failure.</p>
 
-      <p><strong>Don't assume "pregnancy rules" still apply.</strong> The compatibility picture during lactation is different from pregnancy — some options closed during pregnancy may reopen, and vice versa. Ask rather than carry over assumptions.</p>
+      <h2>Frequently asked questions</h2>
 
-      <p><strong>Good information exists.</strong> Resources like the NIH's LactMed database catalog what's known about specific drugs and lactation — your doctor or pharmacist can walk you through them for your specific medications.</p>
+      <h3>Does breastfeeding prevent migraine?</h3>
+      <p>Do not count on it. Migraine patterns vary and feeding decisions should be made for your circumstances.</p>
 
-      <p><strong>Timing strategies exist too.</strong> For some medications, clinicians suggest timing doses relative to feeds — again, specifics belong with your care team.</p>
+      <h3>Can I use the same treatment I took before pregnancy?</h3>
+      <p>Ask a clinician or pharmacist before changing your medication plan. Breastfeeding changes the questions that need assessment.</p>
 
-      <h2>Protecting Yourself in the Newborn Months</h2>
+      <h3>Can pre-eclampsia occur after birth?</h3>
+      <p>Yes, sometimes it develops after delivery. New or severe headache or other warning signs require the urgent assessment described above.</p>
 
-      <p>The controllable levers are unglamorous but real: hydrate aggressively (nursing raises fluid needs substantially — keep water within reach of wherever you feed), eat regularly even when chaos argues otherwise, sleep when you can and split nights with a partner where possible, and lower every trigger you control because sleep — the big one — is temporarily out of your hands. If a storm front is coming on top of a three-feed night, that's a day to keep deliberately gentle; MigraineCast can at least make the weather side visible while your routine is in flux.</p>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Why did my migraines come back right after giving birth?</h3>
-      <p>Estrogen falls off a cliff within days of delivery — the largest hormonal drop in reproductive life — landing on top of newborn sleep deprivation and recovery. Migraine commonly returns in the first postpartum month, often the first week, especially in women whose attacks are hormonally sensitive.</p>
-
-      <h3>Does breastfeeding prevent migraines?</h3>
-      <p>It may help some women. Exclusive breastfeeding delays the return of cycling, keeping hormones low but stable — and some studies find less early migraine recurrence in exclusively nursing mothers. Evidence is mixed, and feeding choices involve far more than headache management.</p>
-
-      <h3>What migraine medication is safe while breastfeeding?</h3>
-      <p>That's a drug-by-drug decision for your doctor and pharmacist — transfer into breast milk varies widely between medications. Databases like LactMed document current knowledge, and your care team can apply it to your specific situation and your baby's age.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. Always consult your doctor and pharmacist about any medication while breastfeeding.</em></p>
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.cdc.gov/hearher/maternal-warning-signs/">CDC: Urgent maternal warning signs</a></li>
+        <li><a href="https://www.nhs.uk/conditions/pre-eclampsia/">NHS: Pre-eclampsia</a></li>
+        <li><a href="https://www.nhs.uk/conditions/migraine/">NHS: Migraine</a></li>
+        <li><a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC: Stroke signs</a></li>
+        <li><a href="https://www.ncbi.nlm.nih.gov/nlmcatalog/101274265">National Library of Medicine: LactMed catalog</a></li>
+      </ul>
+      <p><em>This article provides general education, not individual medical advice or a way to determine whether symptoms are safe. Follow emergency guidance and your healthcare professional's instructions.</em></p>
     `,
   },
   {
     slug: "birth-control-and-migraines",
-    title: "Birth Control and Migraines: How Hormonal Contraception Can Help, Hurt, and When Aura Changes Everything",
+    title: "Birth Control and Migraines: Why Aura Matters for Safety",
     excerpt:
-      "Hormonal contraception can smooth out migraine patterns for some women and worsen them for others — and if you have migraine with aura, there's a safety conversation you need to have. Here's the landscape.",
+      "New neurological symptoms or sudden extremely severe headache? Call emergency services now. Do not assume it is migraine aura.",
     date: "July 10, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Migraine with aura changes the safety discussion about hormonal contraception. Learn why and what information to bring to your prescriber.",
+      safetyNotice: ["Call your local emergency number immediately for sudden, extremely severe headache, new one-sided weakness or numbness, trouble speaking, sudden vision loss, confusion or a seizure, even if the symptoms clear. Do not drive yourself.", "Never assume a new neurological symptom is aura. If you develop a new headache or a marked change in your headache pattern after starting contraception, seek prompt medical assessment; bring details about your method. Do not use a diary, article or app to decide whether you are eligible for a particular method."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "If your clinician has assessed your familiar migraine pattern, MigraineCast can help record headache dates and symptoms for a planned review. It cannot diagnose aura, estimate stroke risk, evaluate contraceptive eligibility or replace medical care.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>Few topics generate more confusion in migraine care than hormonal contraception. Some women start the pill and their migraines calm down. Others start the same pill and get their first migraine of their lives. Both outcomes are real, both have mechanisms — and for one specific group, women with migraine <em>with aura</em>, there's a safety issue that deserves to be more widely known.</p>
+      <p>You begin a new contraceptive method and notice a change in your migraine pattern. Some days are better; others feel less predictable. The question is not only whether your headache changed. If you have migraine with aura, the distinction matters for the safety conversation with your prescriber.</p>
 
-      <p>To be clear up front: contraception decisions are individual medical decisions made with your doctor. What this article can do is map the landscape so you walk into that conversation informed.</p>
+      <h2>Why the type of migraine matters</h2>
 
-      <h2>Why the Same Pill Cuts Both Ways</h2>
+      <p>Aura refers to particular neurological symptoms that can occur with migraine; not every change in vision, sensation or speech is aura. The <a href="https://ichd-3.org/1-migraine/1-2-migraine-with-aura/">International Headache Society</a> describes aura within a clinical diagnostic framework. A healthcare professional needs to assess the history, including whether you have ever had aura. New symptoms may have other causes, so a symptom checklist is not a diagnosis.</p>
 
-      <p>Combined hormonal contraceptives (pill, patch, ring) deliver synthetic estrogen and progestin, typically in a cycle: three weeks on, one week off (or placebo). During the hormone-free week, synthetic estrogen levels drop — and as our <a href="/blog/menstrual-migraine-guide">menstrual migraine guide</a> explains, rapid estrogen drops are the classic hormonal migraine trigger.</p>
+      <h2>What guidelines say about estrogen-containing contraception</h2>
 
-      <p>This explains the split experience. For women whose natural cycles are hormonally chaotic, the pill's steady three weeks can be <em>more</em> stable than what they had — improvement. For others, the monthly manufactured estrogen drop in the placebo week becomes a new, reliable trigger — those tell-tale "pill week" headaches. If your attacks cluster in your placebo week, that pattern is worth showing your doctor: options like shortened hormone-free intervals or continuous/extended regimens exist precisely for this, and whether they suit you is a clinical conversation.</p>
+      <p>Combined hormonal contraception contains an estrogen and a progestin, and includes certain pills, patches and vaginal rings. Evidence summarized in the <a href="https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html">CDC's 2024 U.S. Medical Eligibility Criteria</a> links both migraine with aura and combined hormonal contraceptive use to increased risk of ischemic stroke. The U.S. guideline assigns combined hormonal contraception a category 4 for migraine with aura, meaning the health risk is considered unacceptable in that clinical classification. This is general U.S. medical guidance, not a personal prescription decision or a prediction of anybody's absolute risk.</p>
 
-      <p>Progestin-only methods (mini-pill, hormonal IUD, implant, injection) avoid the estrogen cycling entirely, which changes the migraine calculus — sometimes favorably, though responses vary.</p>
+      <p>Other headache histories, methods, health conditions and medicines have different considerations. A clinician assesses the whole picture, which can include blood pressure, smoking, stroke history, age, pregnancy or postpartum status, and medicines. Different countries use their own clinical guidance and local care pathways. Ask your prescriber to review your specific circumstances; do not choose, stop or switch methods because of an article or algorithm.</p>
 
-      <h2>The Aura Question: Why It Matters</h2>
+      <h2>If migraines change around contraceptive days</h2>
 
-      <p>Here's the part every woman with migraine should know. Migraine with aura — visual disturbances, tingling, speech changes before or during attacks — is independently associated with a small increase in ischemic stroke risk. Estrogen-containing contraception also carries a small clot and stroke risk. Because the risks compound, major guidelines (including WHO and CDC contraceptive eligibility criteria) generally advise <em>against</em> combined hormonal contraception for women who have migraine with aura, and clinicians weigh additional factors like smoking and age.</p>
+      <p>Some people notice headache timing near bleeding or hormone-free days. A change in the diary can help you and your clinician identify a question to examine. It does not show that the contraceptive caused the headache. For a familiar, assessed pattern, note the date of the method start or clinician-directed change, headache dates, documented symptoms, and the dates of any scheduled hormone-free interval if applicable. Never postpone medical assessment of new or markedly different symptoms to collect a few cycles of records.</p>
 
-      <p>The absolute risk for any individual remains small, and this is emphatically not a reason to panic — it's a reason to make sure your prescriber <em>knows</em> you have aura. Aura is underreported: if you've never mentioned your visual weirdness before an attack because it seemed minor, mention it. It changes which options are recommended for you. (Progestin-only and non-hormonal methods are generally not subject to the same restriction — again, your doctor's call.) Not sure if what you experience is aura? Our guide to <a href="/blog/migraine-with-aura-symptoms">migraine with aura symptoms</a> describes what it looks like.</p>
+      <h2>Questions to ask your prescriber</h2>
 
-      <h2>Starting, Switching, Stopping: Watch the Transitions</h2>
+      <p>How should I describe any previous possible aura symptoms? Does my headache history need further evaluation? Which local contraception guidance applies to me? How will we review changes in headache frequency or symptoms? Who should I contact if symptoms change? Take your current medicine list and method details, if known. Your clinician can advise how to maintain appropriate contraception while reviewing your plan.</p>
 
-      <p>Any change in hormonal contraception is a hormonal transition, and transitions are when migraine patterns shift. New or worsening headaches after starting a method, a change in your aura, or your first-ever aura on hormonal contraception are all worth reporting promptly rather than waiting out. Equally, when stopping contraception, expect your underlying pattern — whatever it was — to gradually reassert itself as natural cycling returns.</p>
+      <h2>Frequently asked questions</h2>
 
-      <h2>Track Through the Change</h2>
+      <h3>Does everyone with migraine have the same contraceptive considerations?</h3>
+      <p>No. A history of aura is one important distinction; other individual health factors and the specific method also matter.</p>
 
-      <p>If you're starting or switching methods, that's the single most valuable time to run a <a href="/blog/hormonal-migraine-calendar">hormonal migraine calendar</a>: log attacks against pill days for two to three cycles. The data shows you and your doctor exactly what the method is doing to your pattern — placebo-week clustering, overall improvement, or worsening — instead of relying on impressions.</p>
+      <h3>Does a headache during a hormone-free interval prove that contraception caused it?</h3>
+      <p>No. It is a useful observation to bring to a prescriber, not a diagnosis.</p>
 
-      <h2>Frequently Asked Questions</h2>
+      <h3>What if I develop new visual or speech symptoms?</h3>
+      <p>New neurological symptoms may indicate a medical emergency; follow the safety instructions above. Do not decide for yourself that they are aura.</p>
 
-      <h3>Can birth control cause migraines?</h3>
-      <p>It can influence them in both directions. The estrogen drop during the hormone-free week of combined methods is a common trigger — producing predictable "pill week" attacks — while the steady hormone weeks can actually stabilize some women's patterns. Progestin-only methods avoid estrogen cycling entirely and affect migraine differently.</p>
-
-      <h3>Why can't I take the pill if I have migraine with aura?</h3>
-      <p>Migraine with aura carries a small independent increase in stroke risk, and estrogen-containing contraception adds its own small clot and stroke risk. Because these compound, major guidelines generally recommend against combined hormonal methods for women with aura. Progestin-only and non-hormonal options are typically viewed differently — discuss specifics with your doctor.</p>
-
-      <h3>What should I do about headaches in my placebo week?</h3>
-      <p>First, confirm the pattern by logging attacks against your pill schedule for a few cycles. If attacks reliably cluster in the hormone-free days, bring that record to your prescriber — regimen adjustments designed to smooth or shorten the estrogen drop exist, and your doctor can advise whether one fits your situation.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. Contraception and migraine treatment decisions should always be made with your doctor.</em></p>
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html">CDC: Combined hormonal contraceptives, U.S. MEC</a></li>
+        <li><a href="https://ichd-3.org/1-migraine/1-2-migraine-with-aura/">ICHD-3: Migraine with aura</a></li>
+        <li><a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC: Stroke signs</a></li>
+        <li><a href="https://www.nhs.uk/conditions/migraine/">NHS: Migraine</a></li>
+      </ul>
+      <p><em>This article provides general education, not individual medical advice or a way to determine whether symptoms are safe. Follow emergency guidance and your healthcare professional's instructions.</em></p>
     `,
   },
   {
@@ -7451,81 +7452,68 @@ const posts: BlogPost[] = [
   },
   {
     slug: "triptans-explained",
-    title: "Triptans Explained: What They Do, When They Work Best, and Common Questions",
+    title: "Triptans Explained: How They Work, Safety Warnings and Questions for Your Doctor",
     excerpt:
-      "Triptans have been a mainstay of migraine treatment for decades. Here's a plain-English guide to how they work, how to take them for best results, and what to ask your doctor.",
+      "Chest pressure, pain in the chest or jaw, or trouble breathing after a triptan can be serious. Call local emergency services now.",
     date: "September 21, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      metaDescription: "Triptans are medicines for treating migraine attacks. Learn how to discuss their benefits, risks, possible serious side effects and treatment response with your healthcare professional.",
+      safetyNotice: ["If you develop chest discomfort or pressure, severe tightness or pain in the chest, throat, neck or jaw, trouble breathing, faintness, or other possible heart attack symptoms after taking a triptan, seek emergency medical help immediately. Call your local emergency services, do not drive yourself, and do not take another dose while seeking help. Do not assume chest or jaw symptoms are harmless."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: { heading: "For routine follow-up only", description: "For an already-assessed migraine pattern, record symptoms, treatment days and response for a planned review with your healthcare professional. MigraineCast does not set safe medicine limits or evaluate serious reactions.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>If you've seen a doctor about migraine, there's a good chance triptans came up. They were the first medications designed specifically for migraine attacks, and they're still among the most commonly prescribed. Here's what you should know.</p>
+      <p>Triptans are a class of medicines used for treating particular migraine attacks. They can help some people, but are not appropriate for everyone. Understanding their purpose, potential side effects and the questions to discuss with a prescriber can help you make sense of an individualized treatment plan.</p>
 
-      <h2>What Triptans Are</h2>
+      <h2>What are triptans and how do they work?</h2>
 
-      <p>Triptans are a class of medications that act on serotonin receptors, specifically the 5-HT1B and 5-HT1D subtypes. Common examples include sumatriptan, rizatriptan, zolmitriptan, eletriptan, naratriptan, almotriptan, and frovatriptan.</p>
+      <p>Triptans act on specific serotonin receptors and can reduce transmission of pain signals associated with migraine. They are used for acute treatment rather than routine prevention. Effects and suitable formulations differ; they do not reliably stop every attack. The <a href="https://migrainetrust.org/live-with-migraine/healthcare/treatments/triptans/">Migraine Trust's triptan guide</a> provides an overview.</p>
 
-      <h2>How They Work</h2>
-      <ul>
-        <li>They narrow dilated blood vessels in the meninges</li>
-        <li>They reduce the release of inflammatory substances like CGRP from trigeminal nerve endings</li>
-        <li>They dampen pain signal transmission in the brainstem</li>
-      </ul>
+      <h2>Safety first: chest, throat, neck and jaw symptoms</h2>
 
-      <p>That combination helps stop the migraine process rather than just masking pain. Our <a href="/blog/trigeminal-nerve-and-migraine">trigeminal nerve guide</a> explains the pain pathway they target.</p>
+      <p>Some people report unusual sensations after taking a triptan. However, the medicine class can also cause serious cardiovascular effects. It is not possible to determine at home whether pressure, pain or tightness is a benign side effect or a heart problem. The <a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=consumer&amp;setid=7a5f3bb3-147c-49b4-bd62-fdb4af775f8a">official prescribing information and patient leaflet for one triptan</a> and <a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07e66554-bc85-4853-9f40-1249617630a9">official leaflet for another product</a> both warn about serious heart problems.</p>
 
-      <h2>When They Work Best</h2>
+      <p>Warning signs include chest discomfort, pressure, pain spreading to the jaw, neck, arms or back, shortness of breath, cold sweats or feeling faint. The <a href="https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack">American Heart Association heart attack guidance</a> emphasizes that symptoms may begin mildly and can come and go. If these occur, call emergency services rather than wait for them to pass or assume they are caused by migraine or its treatment. Do not take additional triptan while seeking medical help.</p>
 
-      <p>Triptans tend to work best when taken early in the headache phase, while pain is still mild. Once the nervous system becomes sensitized, which often shows up as <a href="/blog/allodynia-migraine-scalp-pain">scalp or skin sensitivity</a>, they may be less effective. Our post on <a href="/blog/migraine-medication-timing">medication timing</a> explains why.</p>
+      <p>Possible stroke symptoms, such as new one-sided weakness, speech difficulty or sudden vision loss, also require emergency services, even if they resolve. Difficulty breathing or swelling of the tongue or throat may indicate a serious allergic reaction and needs emergency help. See the <a href="https://www.cdc.gov/stroke/signs-symptoms/index.html">CDC stroke signs</a>, the <a href="https://www.nhs.uk/medicines/sumatriptan/">NHS patient information about serious reactions</a> and the specific medicine leaflet.</p>
 
-      <h2>Different Forms and Speeds</h2>
+      <p>Other side effects can include dizziness, sleepiness, tingling, nausea or flushing. Discuss persistent or concerning effects with your pharmacist or prescriber; their advice depends on the specific product and your health history. Do not drive if dizzy or drowsy.</p>
 
-      <p>Triptans come as tablets, dissolving tablets, nasal sprays, and injections. Injections and nasal sprays work faster and are useful if you have nausea or vomiting. Some triptans act quickly but wear off sooner, while others, like naratriptan and frovatriptan, work more slowly but last longer, which can help with long attacks like menstrual migraine. If one triptan doesn't work for you, another might.</p>
+      <h2>Who needs an individualized safety assessment?</h2>
 
-      <h2>Common Side Effects</h2>
-      <ul>
-        <li>Tingling, warmth, or flushing</li>
-        <li>Tightness or pressure in the chest, throat, or jaw, usually brief and not dangerous in healthy people, but should be reported to your doctor</li>
-        <li>Drowsiness or dizziness</li>
-        <li>Nausea</li>
-      </ul>
+      <p>The official product labels linked above list contraindications that include certain cardiovascular and vascular conditions, a prior stroke or TIA, uncontrolled high blood pressure, and particular migraine subtypes including hemiplegic migraine or migraine with brainstem aura (called basilar migraine in some labels). Other health conditions, including liver or kidney disease, and medication interactions can also affect suitability. Restrictions can vary by specific product and jurisdiction. Do not treat this list as medical clearance or override a contraindication based on an online article.</p>
 
-      <h2>Who Shouldn't Take Them</h2>
+      <p>Tell your prescriber or pharmacist about your full medical history and all medicines, including nonprescription medicines and supplements. Some combinations, including other acute migraine treatments and certain antidepressants, can be contraindicated or require precautions. Ask about pregnancy and breastfeeding if relevant. A healthcare professional should assess the specific local product information and your individual circumstances.</p>
 
-      <p>Because they narrow blood vessels, triptans are generally not recommended for people with heart disease, prior stroke, uncontrolled high blood pressure, or certain other vascular conditions. They've traditionally been avoided in <a href="/blog/hemiplegic-migraine">hemiplegic migraine</a> and migraine with brainstem aura. Your doctor will review your history before prescribing.</p>
+      <h2>Formulations, timing and repeated doses</h2>
 
-      <p>Tell your doctor about all medications, including antidepressants, as combining serotonin-acting drugs requires consideration.</p>
+      <p>Triptans come in different formulations such as tablets, nasal preparations and injections, depending on the specific medicine and where you live. The speed and duration of relief vary. Instructions about when to take a medicine, whether to take another dose, and how to combine it with other treatments are product-specific and depend on age, other medicines and your health.</p>
 
-      <h2>Limits to Know</h2>
+      <p>If you are unsure what to do when symptoms return or the treatment has little effect, ask your pharmacist or prescriber to clarify your exact instructions. Do not infer the instructions from another triptan or take extra doses because this article mentions a different formulation. This article does not provide dosing directions or recommend a specific medicine.</p>
 
-      <p>Using triptans on 10 or more days per month can lead to <a href="/blog/medication-overuse-headache">medication-overuse headache</a>. Follow the dosing limits on your prescription, typically including a maximum per day.</p>
+      <h2>Frequently needing acute treatment</h2>
 
-      <h2>Common Questions</h2>
+      <p>Frequent use of acute headache medicines, including triptans, can contribute to worsening headaches known as medication-overuse headache. The Migraine Trust triptan guide explains the importance of discussing frequent use with a healthcare professional. A count of treatment days is useful information, but does not establish a safe allowance for an individual. If you often need acute medicine, have frequent attacks or are getting inadequate relief, discuss your treatment plan with your healthcare team.</p>
 
-      <p><strong>Can I take a second dose?</strong> Many triptans allow a second dose after a set interval if the headache returns, but check your specific prescription.</p>
+      <h2>What to bring to a planned treatment review</h2>
 
-      <p><strong>Can I combine with an anti-inflammatory?</strong> Some people use a triptan with an NSAID, and there's a combination product available. Ask your doctor.</p>
+      <p>For routine follow-up, it can help to note when an attack began, when you used your prescribed treatment, how symptoms changed, whether relief lasted and whether any side effects occurred. Record treatment days, including other acute medicines, so your clinician can review the pattern. See the <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/"><a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust diary guide</a></a>. Do not use a symptom diary or an app to decide whether a suspected serious reaction can wait.</p>
 
-      <p><strong>What if triptans don't work?</strong> Newer options like <a href="/blog/gepants-for-migraine">gepants</a> and other acute treatments are available.</p>
-
-      <h2>Track What Works</h2>
-
-      <p>Knowing whether a triptan works for you takes more than one try. Logging each attack and treatment in MigraineCast helps you see how often a dose worked, how quickly, and whether timing made a difference. It also keeps a running count of your treatment days so you stay within safe limits, and the Download Report in Insights makes it easy to share with your doctor.</p>
-
-      <blockquote>
-        <p>Know which treatments are actually working. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>How quickly do triptans work?</h3>
-      <p>Injections and nasal sprays can work within 10 to 15 minutes, while tablets typically take 30 minutes to 2 hours. Speed varies by triptan and person.</p>
+      <h2>Frequently asked questions</h2>
 
       <h3>Are triptans safe?</h3>
-      <p>For most people without cardiovascular disease, triptans are considered safe when used as directed. Your doctor will check whether they're appropriate for you.</p>
+      <p>They can be appropriate for some people after a clinician's assessment, but some conditions and interactions prohibit their use. Seek medical advice about individual suitability and immediate emergency help for potential serious reactions.</p>
 
-      <h3>How often can I take triptans?</h3>
-      <p>Generally, triptans should be used on fewer than 10 days per month to avoid medication-overuse headache. Follow the daily limits on your prescription.</p>
+      <h3>Can I take another dose if symptoms return?</h3>
+      <p>The instructions vary by product and individual prescription. Ask your pharmacist or prescriber to confirm the exact directions. A suspected serious reaction is a reason to seek urgent help, not another dose.</p>
 
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <h3>What if my treatment is not working?</h3>
+      <p>Arrange a review with your healthcare team rather than changing the treatment or combining medicines yourself. A symptom record may help you discuss the response.</p>
+
+      <p><em>This article is educational and is not individualized medical advice, a medication prescribing guide or an emergency triage tool.</em></p>
     `,
   },
   {
