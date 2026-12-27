@@ -87,91 +87,45 @@ const posts: BlogPost[] = [
   },
   {
     slug: "48-hour-warning-window",
-    title: "The 48-Hour Warning Window: How to Read the Weather Forecast Like a Neurologist",
+    title: "The 48-Hour Weather Outlook: How to Read It When You Live With Migraine",
     excerpt:
-      "Weather doesn't trigger migraines the moment it arrives — the trigger usually fires 24 to 48 hours before a front reaches you. Here's how to read a forecast with that delay in mind.",
+      "A two-day weather outlook can help you note pressure and temperature changes, but cannot predict a migraine attack or guarantee a treatment window.",
     date: "February 28, 2026",
     category: "Science",
     content: `
-      <p>Most people check the weather to decide what to wear. If you live with migraines, you check it to decide whether you should cancel your plans for Thursday before you even get to Tuesday.</p>
+      <p>You open tomorrow's weather forecast and see pressure, temperature and wind are all expected to change. If you've noticed headaches around weather changes, it makes sense to wonder whether there is anything useful you can do. A 48-hour forecast can provide context for planning. It cannot tell you that an attack will begin within the next two days.</p>
 
-      <p>That's not being dramatic. That's just knowing how your nervous system works.</p>
+      <h2>Is there really a 24–48-hour migraine warning window?</h2>
+      <p>There is no established universal warning interval. Some people report symptoms around changes in weather, while others do not. In a <a href="https://pubmed.ncbi.nlm.nih.gov/25642431/">2015 diary-based study</a> of 100 people living with migraine, some individuals showed associations with weather, but an individual attack could not be predicted from meteorological data. A <a href="https://pubmed.ncbi.nlm.nih.gov/21112983/">prospective 2011 study</a> following 238 patients for 90 days found that apparent weather associations were not statistically significant after correcting for multiple testing.</p>
+      <p>The timing of fronts and thunderstorms also varies. There is no fixed sequence of pressure drops, wind changes and rain for every location. Looking two days ahead is simply a practical weather-planning interval, not a proven clinical warning period.</p>
 
-      <p>Neurologists and headache specialists have known for decades that weather doesn't trigger migraines the moment it arrives. The trigger usually fires 24 to 48 hours before a front ever reaches you. By the time the rain starts falling, the headache is often already well underway. So learning to read a forecast with that delay in mind changes everything about how you can manage and prepare.</p>
+      <h2>What to look at in an upcoming weather forecast</h2>
+      <ul>
+        <li><strong>Location and timing:</strong> Check the forecast for the place you expect to be. If you travel or change time zone, keep your location and time labels clear.</li>
+        <li><strong>Pressure movement:</strong> Compare readings of the same kind at two times. For example, 1018 hPa today and 1010 hPa tomorrow is a forecast fall of 8 hPa. That example is arithmetic, not a medical threshold. See our <a href="/blog/barometric-pressure-gradient-explained">pressure change guide</a> or use the free <a href="/tools/barometric-pressure-calculator">pressure calculator</a>.</li>
+        <li><strong>Other conditions:</strong> Note temperature, humidity, wind or precipitation if relevant. They may change together; their separate contributions to a person's migraine cannot be determined just by looking at the forecast.</li>
+        <li><strong>Forecast uncertainty:</strong> Re-check the outlook if you need to make ordinary weather-related plans, and record actual historical observations rather than assuming every prediction was correct.</li>
+      </ul>
+      <p>Our <a href="/research/air-pressure-2025">2025 selected-station study</a> measured historical pressure differences across 16 city areas, not upcoming weather or migraine outcomes. It is an example of how pressure distributions differ by place, not a forecast of personal susceptibility.</p>
 
-      <p>Here's what to actually look for.</p>
+      <h2>Use a forecast and a diary together</h2>
+      <p>Suppose tomorrow's forecast calls for a pressure drop. Take a short note of the forecast time and the predicted value. After the day passes, save the actual recorded values from the same measurement source. Separately note symptoms, including the first time you noticed them, sleep, meals and other relevant changes. On days without symptoms, record that too; a blank day is not automatically symptom-free.</p>
+      <p>You can look up past pressure readings by date with the free <a href="/tools/weather-trigger-checker">Weather Trigger Checker</a> and compare a consistent 12-hour interval using the <a href="/tools/pressure-journal">Pressure and Migraine Journal</a>. Don't use weather measurements to fill in missing symptoms or retrospectively infer an attack caused by a front.</p>
 
-      <h2>Barometric Pressure Is the Number That Matters Most</h2>
+      <h2>Prepare without letting the weather dictate your life</h2>
+      <p>The <a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">Migraine Trust</a> recommends that weather awareness can be useful, while cautioning against letting the forecast dictate your daily activities. Continue your usual clinician-agreed migraine plan, take regular breaks and keep ordinary routines manageable. Follow local severe-weather guidance for physical safety. Do not start, change or take medication solely because a weather forecast suggests a pressure shift.</p>
+      <p>If your symptoms repeatedly appear around similar conditions, ask your healthcare professional how to interpret the pattern and whether your existing plan is appropriate. You do not need to cancel plans on the assumption that an attack is inevitable.</p>
 
-      <p>Temperature and rain get all the attention in a <a href="/blog/weather-apps-vs-migraine-forecasts">standard weather app</a>. Barometric pressure sits quietly in the background, but it's the metric that headache researchers have studied the most in relation to migraine attacks.</p>
-
-      <p>Atmospheric pressure is essentially the weight of the air column above you pressing down on everything, including your body. When a storm system approaches, that pressure starts dropping before the clouds even show up. Your sinuses, your inner ear, and the tissues surrounding your brain are all sensitive to that shift.</p>
-
-      <p>A typical "watch" reading for migraine-prone people is a drop of around 5 to 10 millibars (mbar) or more over a 24-hour period. A slow, gradual decline of 2 to 3 mbar is rarely a problem. A rapid drop of 8 to 12 mbar in under a day is where a lot of people start to feel it.</p>
-
-      <p>Most weather apps don't show you the rate of change, just the current number. That rate is what you actually need. MigraineCast is specifically built to surface this information, but if you're reading a raw forecast, you want to compare the pressure reading from this morning to where it's projected to be tomorrow morning and do that math yourself.</p>
-
-      <p>Curious whether pressure drops have already been triggering your attacks? Use our free <a href="/tools/weather-trigger-checker">Weather Trigger Checker</a> — enter your location and up to 5 migraine dates, and we'll pull the actual barometric pressure data for each one.</p>
-
-      <h2>How to Spot a Frontal System 48 Hours Out</h2>
-
-      <p>A weather front is the boundary between two air masses with different temperatures and humidity levels. Cold fronts and warm fronts both produce pressure changes, but cold fronts tend to be faster and steeper, which is why they're more commonly associated with migraine reports.</p>
-
-      <p>Here's the sequence to watch for:</p>
-
-      <p><strong>Two days out:</strong> The forecast might show pleasant or partly cloudy conditions. Pressure is still stable or just beginning a slow decline. This is the window most people miss completely, because there's nothing dramatic in the sky yet.</p>
-
-      <p><strong>36 hours out:</strong> Pressure starts dropping more noticeably. Wind direction often shifts ahead of a cold front, typically swinging from southerly to more westerly or northwesterly. If you see wind direction changes paired with falling pressure, a front is almost certainly on its way.</p>
-
-      <p><strong>24 hours out:</strong> This is when the pressure drop accelerates. Clouds start thickening. The forecast starts using words like "chance of showers" or "approaching system." For many migraine sufferers, the nervous system is already in a heightened state by this point, even if they feel fine.</p>
-
-      <p><strong>The front arrives:</strong> Rain, storms, temperature drop. And in many cases, the headache has already peaked or is in full swing.</p>
-
-      <p>Understanding this timeline is the core reason early warning matters. If you wait until you see storm clouds or feel the first head pressure, you've missed your intervention window.</p>
-
-      <h2>What Neurologists Are Actually Tracking</h2>
-
-      <p>Headache specialists who study weather triggers focus on a few specific variables beyond just pressure. If you want to read a forecast the way they do, here's the short version of what they pay attention to:</p>
-
-      <p><strong>Pressure drop rate, not just pressure level.</strong> A reading of 1005 mbar isn't inherently bad. Falling from 1018 to 1005 over 18 hours is a different story.</p>
-
-      <p><strong>Humidity spikes.</strong> High humidity, particularly rapid changes in relative humidity, appears to compound pressure sensitivity for some people. A dry front behaves differently than a muggy one.</p>
-
-      <p><strong>Temperature swings.</strong> A 15 to 20 degree temperature shift in under a day, which is common with fast-moving cold fronts, is another variable that shows up in migraine research.</p>
-
-      <p><strong>Combination effects.</strong> The real risk seems to go up when multiple variables shift at once. Dropping pressure plus rising humidity plus temperature change plus disrupted sleep (because the barometric changes wake some people up at night) is a different kind of storm than any one of those factors alone.</p>
-
-      <h2>Building Your Own 48-Hour Habit</h2>
-
-      <p>Once you understand what to look for, the practical approach is pretty simple. Check pressure trends every morning, not just the temperature and precipitation outlook. Give yourself a rough personal baseline over a few weeks so you know what your "safe" range looks like versus what readings have historically preceded your attacks.</p>
-
-      <p>Keep a short log. Even just noting "pressure dropped fast today, felt off by evening" three or four times builds a clearer personal picture than any general research average.</p>
-
-      <p>And front-load your preventive measures within that 48-hour window. For most people that means staying well hydrated, protecting sleep, avoiding known dietary triggers, and taking any acute medications at the very first hint of prodrome rather than waiting to see if the headache fully develops.</p>
-
-      <p>The goal isn't to fear every storm system on the map. It's to stop being blindsided by them.</p>
-
-      <h2>What MigraineCast Does With This Data</h2>
-
-      <p>Reading raw weather data is possible but genuinely tedious if you're doing it manually every day. MigraineCast is built around exactly this problem. It tracks barometric pressure trends specific to your location, calculates the rate of change rather than just the current reading, and gives you a risk forecast up to 48 hours ahead so you have that window to work with.</p>
-
-      <p>It's not about predicting whether you'll get a migraine. No app can do that, because triggers are personal and cumulative. What it can do is flag when the atmospheric conditions are stacking up in the direction that tends to precede attacks, so you can make informed decisions rather than reactive ones.</p>
-
-      <p>Because the best time to treat a migraine is always before it starts. And that window opens about two days before the storm does.</p>
+      <blockquote><p>Open your local weather outlook and migraine diary in one place, and review your notes when the day is over. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p></blockquote>
 
       <h2>Frequently Asked Questions</h2>
-
       <h3>How early before a storm does a migraine start?</h3>
-      <p>Most weather-related migraines begin 24 to 48 hours before a storm front arrives — during the pressure drop that precedes the weather change, not when it actually rains. By the time you see storm clouds, the headache is often already underway.</p>
-
-      <h3>What barometric pressure change triggers a migraine?</h3>
-      <p>Research suggests a drop of around 5 to 10 millibars (mbar) over 24 hours is the common threshold for weather-sensitive migraine sufferers. The rate of change matters more than the absolute pressure level — a rapid drop of 8 to 12 mbar in under a day is where many people start feeling it.</p>
-
-      <h3>How do I read a weather forecast like a neurologist?</h3>
-      <p>Focus on the pressure trend, not just temperature or precipitation. Look for a falling pressure reading over the next 24–48 hours, watch for wind direction shifts (often a sign of an approaching cold front), and note when the rate of pressure change accelerates. A drop beginning today often means a headache window opens tomorrow or the day after.</p>
-
-      <h3>Can I prevent a weather migraine once I see the forecast?</h3>
-      <p>Yes — the 24–48 hour warning window is your intervention window. Hydrate proactively, protect your sleep, have medication accessible, and avoid stacking other known triggers (alcohol, poor diet, screen overload) in the lead-up to the forecasted drop.</p>
+      <p>There is no reliable universal timing. Some people notice symptoms before, during or after changes in weather; other attacks may occur without a weather change.</p>
+      <h3>What pressure change should put me on alert?</h3>
+      <p>Neither a 5–10 hPa drop nor another single value is an established migraine-risk threshold. Weather numbers describe conditions, not certainty about symptoms.</p>
+      <h3>Can following a two-day forecast prevent a migraine?</h3>
+      <p>No forecast can guarantee prevention or establish when treatment is needed. It can provide useful context alongside a symptom diary and your clinician-agreed care plan.</p>
+      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult your doctor or headache specialist.</em></p>
     `,
   },
   {
@@ -1532,58 +1486,40 @@ const posts: BlogPost[] = [
   },
   {
     slug: "migraines-after-period",
-    title: "Why Do You Get Migraines After Your Period? The Estrogen Drop Explained",
-    excerpt:
-      "Menstrual migraines usually get blamed on the days right before or during a period — but for a lot of people, the worst attack actually lands after it ends. Here's why, and what to do about it.",
+    title: "Migraines After Your Period: Why Timing Matters and What to Do",
+    excerpt: "Migraine after your period ends? Hormones may play a role, but timing isn't proof. Count cycle days, track three cycles and know when to seek advice.",
     date: "June 2, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Compare attacks across your cycle", "description": "Log migraine attacks and cycle context in MigraineCast, then discuss recurrent patterns with your clinician. No tracker can establish the cause of an individual attack.", "label": "Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>If you've noticed that your worst migraine of the month sometimes shows up <em>after</em> your period has mostly wrapped up — not during the days you were braced for — you're not imagining it, and you're not alone. Most discussions of "menstrual migraine" focus on the day or two before or during bleeding, but the hormonal shifts that drive these attacks don't follow a strict calendar, and for some people, the post-period window is just as significant.</p>
-
-      <h2>The Estrogen Drop Is the Trigger, Not the Bleeding Itself</h2>
-
-      <p>The leading explanation for menstrual migraine is the rapid drop in estrogen that happens in the days surrounding menstruation. Estrogen has a stabilizing effect on the brain's pain-processing systems, partly through its influence on serotonin. When estrogen levels fall sharply — as they do right before a period starts — that stabilizing effect drops away quickly, and for hormone-sensitive brains, that's enough to trigger an attack.</p>
-
-      <p>Here's the part that explains the "after my period" pattern: estrogen doesn't move in one single drop. It falls before menstruation, stays relatively low during the first part of the cycle, and then begins rising again as the next cycle's follicular phase gets underway. For some people, the most disruptive part of this isn't the initial drop — it's the period of low, fluctuating estrogen that continues into the days right after bleeding ends, before levels start climbing again in a more stable way.</p>
-
-      <h2>Why Timing Varies So Much Between People</h2>
-
-      <p>Hormonal migraine isn't a single fixed pattern. Some people are most affected in the two days before their period starts. Others find the first day or two of bleeding is worst. And others — often people who don't fit the "classic" menstrual migraine description and so go undiagnosed for longer — find their attack lands three to five days after their period ends, during that low-and-fluctuating estrogen window.</p>
-
-      <p>This variability is one reason hormonal migraine can be hard to pin down without deliberate tracking. If you're only watching for migraines <em>during</em> your period, an attack that consistently shows up five days later might not get connected to your cycle at all — it just looks like "a migraine that happened this week," with no obvious cause.</p>
-
-      <h2>It's Rarely Hormones Alone</h2>
-
-      <p>Hormonal fluctuation lowers your threshold — it doesn't necessarily cause an attack by itself. This is the same trigger-stacking concept that applies to weather, sleep, and diet: a hormonal dip that might do nothing on its own can combine with a poor night's sleep, a skipped meal, or a barometric pressure drop to tip things over. For evidence-based approaches to managing hormonal attacks, see our guide on <a href="/blog/hormonal-migraine-relief">hormonal migraine relief</a>. This is part of why the days around your period can feel unpredictable — the hormonal piece is relatively consistent, but what it's stacking with each month changes.</p>
-
-      <p>It's worth noting that this also means the reverse is true: in a month where your sleep, diet, and stress are all well-managed, a post-period hormonal dip might pass without incident, while in a more chaotic month it tips you into a full attack. If you've ever felt like your "hormonal migraines" are inconsistent, this is likely why.</p>
-
-      <h2>How to Confirm the Pattern</h2>
-
-      <p>The most useful thing you can do is track your cycle alongside your migraines for two to three months, specifically noting the date your period starts and ends, not just when attacks happen. Look for clustering — not just "around my period" but specifically: how many days before it starts, during, or after it ends do your attacks tend to occur? Many people are surprised to find their pattern is more specific than they realized once they actually plot it out.</p>
-
-      <p>If weather is also a factor for you — and for a lot of people it's both hormones and weather, stacking together — our <a href="/tools/trigger-pattern-analyzer">Trigger Pattern Analyzer</a> can help you see whether your attacks cluster around both your cycle and certain weather conditions, which is exactly the kind of combined pattern that's easy to miss without structured tracking.</p>
-
-      <h2>What Can Actually Help</h2>
-
-      <p>Once you have a confirmed pattern, there are several approaches worth discussing with a doctor, depending on where in your cycle your attacks land. For predictable pre-menstrual or post-menstrual patterns, some people benefit from short-term preventive medication taken specifically around the predicted window, rather than daily. For others, hormonal birth control formulations designed to minimize estrogen fluctuation can reduce the frequency or intensity of these attacks — though this is a conversation that needs to weigh migraine history, particularly aura, against cardiovascular risk factors, which is why it should happen with a doctor rather than through self-experimentation.</p>
-
-      <p>In the meantime, the same trigger-stacking logic applies as always: if you know a vulnerable hormonal window is coming, that's the week to be especially diligent about sleep, hydration, and meal timing — and to pay closer attention to your weather forecast, since a stacked hormonal-plus-pressure-drop week is a different proposition than either factor alone.</p>
-
-      <blockquote>
-        <p>Logging your cycle and your migraines together — alongside the weather and pressure data MigraineCast tracks automatically — is one of the clearest ways to finally see whether your "random" migraines actually follow a pattern. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast for free on iOS</a> and start building that picture.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Why do I get migraines right after my period ends?</h3>
-      <p>Estrogen doesn't follow a single clean drop before your period — it falls before menstruation, stays relatively low through the first part of the cycle, and then begins rising again as the follicular phase gets underway. For some people, the most disruptive window is this low, fluctuating estrogen period in the days right after bleeding ends, before levels stabilize. This explains why attacks sometimes land 3–5 days post-period rather than at the classic pre-menstrual moment.</p>
-
-      <h3>What is a menstrual migraine?</h3>
-      <p>Menstrual migraine (formally "menstrually-related migraine") refers to attacks that occur predictably in the window from 2 days before to 3 days after the start of menstruation, in at least 2 of 3 consecutive cycles. They're driven by the rapid drop in estrogen before menstruation and tend to be longer, more severe, and less responsive to triptans than migraines at other times of the month.</p>
-
-      <h3>How do I know if my migraines are hormonal?</h3>
-      <p>Track your migraine dates alongside your cycle for 2–3 months, noting specifically when your period starts and ends (not just when attacks happen). Hormonal migraines will cluster within a predictable window relative to your cycle. If attacks appear 1–3 days before menstruation and/or in the first few days of your period (or just after it ends) in multiple consecutive months, the pattern is almost certainly hormonal.</p>
+      <p>Your period ends, but the headache arrives a day or two later. Can it still be related to your cycle? It is possible, but timing after bleeding stops does not prove a hormone caused the attack. Some people report migraine toward the end of menstruation or as it finishes; what counts as a classic menstrual migraine depends on the date bleeding started, not the date it ended. See <a href="https://migrainetrust.org/news/migraine-and-your-period/">The Migraine Trust's explanation of migraine and periods</a>.</p>
+      <h2>Is an estrogen drop the whole explanation?</h2>
+      <p>Estrogen naturally changes around menstruation, and its fall before a period is one possible contributor to migraine. The mechanism is not completely understood; other hormonal or biochemical changes may be relevant. A headache several days after bleeding has finished cannot tell you that your estrogen is low, fluctuating or dropping. The <a href="https://migrainetrust.org/live-with-migraine/migraine-and-hormones/">Migraine Trust's hormone guide</a> and the <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf">ICHD-3 appendix</a> discuss these uncertainties.</p>
+      <h2>Count from the first day of bleeding, not the last</h2>
+      <p>For menstrual migraine without aura, the ICHD-3 appendix distinguishes attacks confined to a recurring window from attacks in that window plus attacks at other times. The reference window is the two days before menstruation begins through its third day, in at least two of three cycles, alongside other diagnostic requirements. The first bleeding day is day 1; the preceding day is day −1, with no day 0. A clinician uses these criteria along with your history, not just a diary date.</p>
+      <p>Two examples illustrate why “after my period” can mean different things:</p>
+      <ul>
+        <li><strong>Shorter bleed (fictional):</strong> bleeding starts Monday and ends Tuesday; an attack on Wednesday is cycle day 3, still within that reference window.</li>
+        <li><strong>Longer bleed (fictional):</strong> bleeding begins Monday and ends Friday; an attack on Sunday is cycle day 7, outside that reference window. It can still be worth discussing recurrent timing, but the diary cannot establish a hormonal explanation.</li>
+      </ul>
+      <p>If your cycles are irregular or you use hormonal medication, record the dates and any relevant changes rather than assuming an app's predicted cycle phase is accurate. The exact timing can vary. See <a href="/blog/menstrual-migraine-guide">our menstrual migraine overview</a> and <a href="/blog/hormonal-migraine-calendar">cycle-calendar guide</a>.</p>
+      <h2>Track three cycles, including ordinary days</h2>
+      <p>The <a href="https://migrainetrust.org/live-with-migraine/migraine-and-hormones/">Migraine Trust</a> recommends a symptom diary for at least three months to explore a cycle association. Here is a compact private record to copy into paper or a phone note:</p>
+      <ul>
+        <li>First day of bleeding, last day of bleeding and any uncertain dates.</li>
+        <li>Attack onset and duration, symptoms (including any aura), functional impact, and usual medication taken and response.</li>
+        <li>Ordinary days as well as attack days; sleep and meals if useful, and changes to hormonal medication only if you choose to record them privately.</li>
+      </ul>
+      <p>Compare the attack dates with the first bleeding day over at least three cycles. Also keep days without attacks in the window and attacks outside it. A repeated cluster can be useful evidence for a discussion, not proof of cause. If you have no clear dates or missed entries, leave those uncertain. You can use <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">The Migraine Trust's diary guidance</a> or our <a href="/blog/migraine-diary-app">diary guide</a> to plan what to record.</p>
+      <h2>What can you do about repeated attacks?</h2>
+      <p>Discuss recurring or disabling attacks with your clinician. Treatment for migraine linked to menstruation depends on predictability, medical history, current treatment and whether you need contraception. The <a href="https://migrainetrust.org/understand-migraine/types-of-migraine/menstrual-migraine/">Migraine Trust treatment overview</a> describes options clinicians may consider, including treatments for attacks and preventive approaches. Do not begin, stop or alter hormones, contraception or medication based on a tracker. If you have aura, tell your prescriber; estrogen-containing combined contraception can carry increased stroke risk in people with migraine with aura.</p>
+      <p>Keep to your usual care plan and ordinary sleep, meal and fluid routines where possible. Seek clinical review for a new or worsening headache pattern. If pregnant or recently postpartum, a migraine attack needs urgent clinical advice; get emergency care for sudden severe headache, new weakness, speech or vision changes or confusion. See <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a>.</p>
+      <p><em>General educational information, not a diagnosis or individual medical or contraceptive advice.</em></p>
     `,
   },
   {
@@ -4796,62 +4732,51 @@ const posts: BlogPost[] = [
   },
   {
     slug: "barometric-pressure-gradient-explained",
-    title: "What Barometric Pressure Gradient Actually Means for Your Brain",
+    title: "Barometric Pressure Gradient vs. Pressure Change: What to Track for Migraine",
     excerpt:
-      "It's not the pressure number that matters most — it's how fast it's changing. Here's what a pressure gradient actually is, and why it's the number weather-sensitive migraine sufferers should really be watching.",
+      "Pressure gradient and pressure change are different measurements. Learn how to compare pressure readings over time without treating a number as a migraine threshold.",
     date: "July 21, 2026",
     category: "Science",
     content: `
-      <p>Most weather-sensitive migraine sufferers learn, sooner or later, that "barometric pressure" is the thing to watch. Fewer learn the more precise version: it's not the pressure reading itself that tends to matter most, it's the <strong>gradient</strong> — how fast and how far that pressure is changing. Understanding the gradient is the difference between vaguely knowing pressure is "a trigger" and actually being able to read a forecast usefully.</p>
+      <p>Your weather app shows that pressure has fallen by 8 hPa since yesterday. Is that a pressure gradient, and does it mean an attack is coming? The first answer is a measurement question. The second cannot be answered by that number alone.</p>
 
-      <h2>Pressure Level vs. Pressure Gradient</h2>
-
-      <p>Barometric pressure is a snapshot: the current weight of the atmosphere pressing down on you, usually measured in millibars (mbar) or hectopascals (hPa, numerically identical to mbar). A reading of 1013 mbar isn't inherently good or bad — it's just where the atmosphere happens to be right now.</p>
-
-      <p>The <strong>pressure gradient</strong>, by contrast, describes the rate of change: how many millibars pressure has moved over a given period, usually 24 hours. A slow drift from 1015 to 1012 mbar over two days is a gentle gradient. A fall from 1018 to 1005 mbar in twelve hours is a steep one — and it's the steep, fast gradients that show up again and again in migraine research, not the absolute number on any given day.</p>
-
-      <p>This is the concept behind our <a href="/blog/barometric-pressure-science">barometric pressure science guide</a> and the <a href="/blog/48-hour-warning-window">48-hour warning window</a>: the gradient, not the static reading, is what your body appears to be reacting to.</p>
-
-      <h2>Why Gradient Matters More Than Altitude-Style Pressure Differences</h2>
-
-      <p>People sometimes assume pressure sensitivity should track with elevation — that living at altitude, where baseline pressure is permanently lower, would constantly trigger attacks. In practice, that's not usually how it works, because the body adapts to a stable baseline pressure over time. It's the <em>rate of change relative to your recent baseline</em> that seems to matter, not the absolute pressure itself. A steady low-pressure region and a steady high-pressure region can both feel calm; it's the transition between them, especially a fast one, that tends to provoke a response.</p>
-
-      <h2>What's Believed to Be Happening Physiologically</h2>
-
-      <p>The leading explanation involves pressure-sensitive structures in the inner ear and the tissues surrounding the brain (the meninges). As external pressure drops relative to pressure inside these spaces, a small mechanical pressure differential is created across these structures. In people with migraine, this differential is thought to activate the same trigeminal nerve pathway responsible for migraine pain generally — the mechanism explored in our <a href="/blog/trigeminal-nerve-and-migraine">trigeminal nerve guide</a>. The faster and larger the differential, the stronger the proposed stimulus.</p>
-
-      <h2>Reading a Gradient in a Real Forecast</h2>
-
-      <p><a href="/blog/weather-apps-vs-migraine-forecasts">Most standard weather apps</a> show you a single current pressure number and maybe a same-day trend arrow — not nearly enough to see a meaningful gradient. To read one properly:</p>
-
+      <h2>Pressure level, pressure gradient and pressure change</h2>
+      <p>Barometric pressure describes the force that the atmosphere exerts on a surface. Hectopascals (hPa) and millibars (mbar) are numerically identical. A single reading tells you the pressure at one point in time; it does not tell you how it got there.</p>
       <ul>
-        <li><strong>Compare today's reading to 24 hours ago.</strong> A change of 2–3 mbar is usually gentle. A change of 5–10 mbar or more in that window is a steep gradient worth treating as a risk day.</li>
-        <li><strong>Watch the direction, not just the size.</strong> Falling pressure gets most of the attention in migraine research, though some people report sensitivity to sharp rises as well.</li>
-        <li><strong>Look two days ahead, not just today.</strong> Because the gradient — not the arrival of rain or storms — is the trigger, the risk window often opens well before the visible weather changes. This is the whole premise behind reading a <a href="/blog/7-day-forecast-migraine-warning">longer-range forecast</a> rather than just tomorrow's outlook.</li>
+        <li><strong>Spatial pressure gradient:</strong> The pressure difference across a distance, for example between two locations on a weather map. This is the meteorological meaning, as defined in the <a href="https://forecast.weather.gov/glossary.php?word=Pressure+Gradient">National Weather Service glossary</a>.</li>
+        <li><strong>Pressure change over time:</strong> The difference between earlier and later readings at the same location, using the same measurement type. A fall from 1018 to 1005 hPa over 12 hours is a signed change of −13 hPa, or an average change of about −1.08 hPa per hour. This is an arithmetic example, not a medical cutoff.</li>
+        <li><strong>Within-period range:</strong> The highest minus the lowest available reading across the interval. This can be much larger than the difference between the two endpoints if pressure falls and then recovers.</li>
       </ul>
+      <p>Mean sea-level pressure is adjusted for elevation; station pressure is the observed pressure at the monitoring location's altitude. Compare like with like and do not subtract a sea-level reading from station pressure.</p>
 
-      <p>Most weather apps aren't built to surface this. MigraineCast calculates the actual rate of change for your location and flags days where the gradient crosses into a range that has historically preceded attacks — turning "check the weather" into something genuinely predictive rather than just informative.</p>
+      <h2>What does this mean for migraine?</h2>
+      <p>Weather may be relevant for some people living with migraine, but the evidence does not establish a universal pressure cutoff or prove that pressure change is more important than every other variable. A <a href="https://pubmed.ncbi.nlm.nih.gov/41245912/">2025 systematic review</a> of 14 studies found inconsistent findings: some reported associations with attack frequency, while evidence on severity was less clear. The methods used to measure weather and migraine differed substantially.</p>
+      <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/25642431/">2015 study</a> of 100 people found weather associations in a subgroup, but could not reliably predict an individual attack from weather data. These studies cannot tell you that a fall of 5–10 hPa is a medical risk day, or that a smaller fall is safe. They also do not establish a specific physiological mechanism for an individual's symptoms.</p>
 
-      <h2>Finding Your Own Gradient Threshold</h2>
+      <h2>Putting a pressure change in weather context</h2>
+      <p>In our <a href="/research/air-pressure-2025">2025 air-pressure comparison</a>, we used quality-filtered mean sea-level pressure from one NOAA weather station per selected city. The 90th percentile of absolute 24-hour change was 14.6 hPa at Boston's station and 3.6 hPa at Miami's. The same 7,478 rolling windows were available across all 16 stations. Those values describe two local weather distributions, not the likelihood of an attack.</p>
+      <p>The study used no patient data, covers one year and is not a worldwide ranking. Overlapping windows are not separate weather events or days. The numbers are an illustration of why location and time interval matter when interpreting pressure readings.</p>
 
-      <p>Not everyone reacts at the same steepness. Some people notice symptoms with drops as small as 3–4 mbar; others seem unaffected until a swing of 10 mbar or more. Our free <a href="/tools/pressure-threshold-estimator">Pressure Threshold Estimator</a> uses your own logged attack dates against historical pressure data to estimate where your personal threshold actually sits, rather than relying on population averages that may not apply to you.</p>
+      <h2>Read a pressure timeline without guessing a trigger</h2>
+      <ol>
+        <li>Choose a consistent interval such as 12 or 24 hours and readings from the same source, location and pressure type.</li>
+        <li>Record whether pressure rose or fell, by how much and over which interval. Use the free <a href="/tools/barometric-pressure-calculator">barometric pressure calculator</a> to calculate changes from your own readings; it does not estimate migraine risk.</li>
+        <li>If you have an hourly graph, check whether pressure changed direction within the interval. The net change alone can hide a reversal.</li>
+        <li>In your diary, include symptom and symptom-free days, where available, and other relevant context such as sleep, meals and symptom onset. If a reading or an onset time is unknown, leave it unknown.</li>
+      </ol>
+      <p>The <a href="/tools/pressure-journal">free Pressure and Migraine Journal</a> helps you compare readings over a fixed 12-hour window. The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust's diary guide</a> also describes how to build a record to review with your healthcare team. An association in a diary is a question to discuss, not proof of a trigger.</p>
+      <p>Want to see weather context before it arrives? Read our <a href="/blog/48-hour-warning-window">guide to a 48-hour weather outlook</a>. A forecast is an estimate of future weather, not an attack timetable.</p>
 
-      <blockquote>
-        <p>MigraineCast tracks the actual rate of pressure change for your location — not just the current reading — so you can see your risk window building before the forecast even mentions a storm. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <blockquote><p>Keep weather readings, symptom timing and daily context together instead of piecing them together afterwards. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p></blockquote>
 
       <h2>Frequently Asked Questions</h2>
-
       <h3>What is a barometric pressure gradient?</h3>
-      <p>It's the rate at which atmospheric pressure is changing over a given period, usually measured in millibars over 24 hours, as opposed to the static current pressure reading. Migraine research consistently points to this rate of change, especially fast drops, as more relevant than any single pressure number.</p>
-
+      <p>In meteorology it is the pressure difference over a distance. If you mean how pressure changed in one location from yesterday to today, that is a temporal pressure change.</p>
       <h3>How big a pressure change triggers a migraine?</h3>
-      <p>There's no universal number — thresholds vary by person, with some reacting to drops of 3–5 mbar and others only to larger swings of 8–10 mbar or more within 24 hours. Testing your own past attack dates against historical pressure data is the most reliable way to find your personal threshold.</p>
-
-      <h3>Does living at high altitude cause constant migraine triggers from low pressure?</h3>
-      <p>Generally no. The body adapts to a stable baseline pressure over time, whatever that baseline is. It's the rate of change relative to your recent baseline that appears to matter for triggering attacks, not the absolute pressure level itself.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p>No reliable universal threshold has been established. A pressure change can be relevant context for some people, but it does not establish when you will have an attack or when you should take medication.</p>
+      <h3>What if I live at high altitude?</h3>
+      <p>Station pressure varies with elevation. Sea-level pressure and station pressure are different measurements, so don't mix them in your comparisons. Our weather data do not establish whether an individual will have migraine symptoms at any elevation.</p>
+      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult your doctor or headache specialist.</em></p>
     `,
   },
   {
@@ -5128,60 +5053,44 @@ const posts: BlogPost[] = [
   },
   {
     slug: "scintillating-scotoma-explained",
-    title: "What a Scintillating Scotoma Actually Looks Like",
-    excerpt:
-      "A shimmering crescent of jagged light, slowly growing at the edge of your vision, with a blank spot at its center. Here's a closer look at the most recognizable form of migraine aura, minute by minute.",
+    title: "Scintillating Scotoma: What It Looks Like & When to Seek Help",
+    excerpt: "What is a scintillating scotoma? Learn how shimmering or missing vision may occur with migraine aura, what to record, and when vision changes need urgent care.",
     date: "August 2, 2026",
     category: "Science",
+    image: "/images/blog/scotoma-visual-aura-sequence.png",
+    imageAlt: "Static diagram of one possible visual aura sequence: a small visual disturbance, a larger spreading arc, then resolution; new, sudden or one-eye vision loss requires urgent assessment.",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      uncroppedImage: true,
+      cta: {"heading": "Make your next appointment more useful", "description": "Keep a record of familiar aura symptoms and attack timing in MigraineCast. A diary cannot determine whether a new visual symptom is safe.", "label": "Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>Our broader guide to <a href="/blog/migraine-with-aura-symptoms">migraine with aura</a> covers the full range of aura symptoms — visual, sensory, and speech-related. But one visual phenomenon is distinctive and searched-for often enough on its own to deserve a closer, dedicated look: the scintillating scotoma, probably the single most recognizable and most frequently described symptom in all of migraine aura.</p>
-
-      <h2>What the Term Actually Means</h2>
-
-      <p>"Scintillating" refers to the flickering, shimmering, sparkling quality of the light. "Scotoma" is the medical term for a blind spot or area of lost vision. Put together, a scintillating scotoma is a visual disturbance combining both: a shimmering, jagged arc of light that surrounds — and often expands around — an area where vision is genuinely missing.</p>
-
-      <h2>What It Looks Like, Minute by Minute</h2>
-
-      <p>Most people describe a strikingly similar progression, which makes sense given the underlying mechanism (a slow wave of neural activity called cortical spreading depression, detailed in our <a href="/blog/migraine-with-aura-symptoms">aura guide</a>):</p>
-
+      <p>A flickering zigzag arc, a shimmering crescent or an area where part of the view seems to be missing can be a visual migraine aura. A <strong>scintillating scotoma</strong> combines an abnormal light-like pattern with an area of reduced or missing vision. The exact experience varies. Not every visual disturbance is migraine, and a first or changed episode deserves medical assessment.</p>
+      <p><strong>If you have sudden vision loss, new weakness or speech difficulty, confusion, or a sudden extremely severe headache, seek emergency help now.</strong> New loss of vision in one eye needs urgent emergency assessment even if it clears. Do not drive yourself or wait to see whether it follows a familiar pattern. See <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine red flags</a> and the <a href="https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/">NHS guide to urgent flashes and floaters</a>.</p>
+      <h2>What might a scintillating scotoma look like?</h2>
+      <p>The static diagram above illustrates one possible sequence, not a recreation of a patient's vision. The <a href="https://ichd-3.org/wp-content/uploads/2018/01/The-International-Classification-of-Headache-Disorders-3rd-Edition-2018.pdf">International Classification of Headache Disorders (ICHD-3)</a>, section 1.2, describes a characteristic visual aura as a jagged shape that can enlarge or move across the visual field, sometimes leaving an area where vision is reduced.</p>
+      <ol>
+        <li><strong>At first:</strong> a small patch, zigzag or shimmer may appear.</li>
+        <li><strong>As it develops:</strong> the disturbance may gradually spread or shift, and part of the view may seem missing. A scotoma can also occur without shimmering lights.</li>
+        <li><strong>As it resolves:</strong> the visual disturbance usually clears in typical aura. Individual non-motor aura symptoms often fall within a 5–60-minute range, but timing alone cannot determine the cause or exclude an emergency.</li>
+      </ol>
+      <p>The diagram is intentionally not animated and is not a vision test. You do not need to look at it during an episode. A migraine aura may appear before, during or without head pain, as described in <a href="/blog/migraine-with-aura-symptoms">our aura overview</a> and <a href="/blog/silent-migraine-symptoms">aura without headache</a>. First-time aura without headache can be difficult to distinguish from other neurological problems and requires medical assessment.</p>
+      <h2>One eye or one side of vision?</h2>
+      <p>Visual aura can affect the same side of the visual field in both eyes and may feel as though only one eye is involved. True retinal migraine, involving a single eye, is rare and is diagnosed only after other causes of temporary loss of vision are excluded (ICHD-3, section 1.2.4). The vague term “ocular migraine” does not reliably distinguish these conditions. A home eye-cover test is not a reliable way to decide whether you are safe and should never delay care.</p>
+      <p>Sudden new flashes, many new floaters, a moving dark curtain, eye pain or vision changes need urgent eye assessment; sudden vision loss needs emergency care. A different eye or neurological condition can occur in someone who has previously had migraine aura. The <a href="https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/">NHS flashes and floaters guide</a> explains why an eye examination may be time-sensitive.</p>
+      <h2>What to do during a familiar, previously assessed aura</h2>
+      <p>Follow the action plan agreed with your clinician. If vision is affected, stop driving and safety-critical activity, move somewhere safe and reduce visual stimulation if comfortable. Note the start time only if it is safe to do so. Do not use a symptom diary to delay medical help. An aura symptom continuing beyond an hour warrants urgent advice, according to the <a href="https://www.nhs.uk/conditions/migraine/">NHS</a>; do not wait an hour when symptoms are new, sudden or otherwise concerning.</p>
+      <h2>Describe your experience without guessing the cause</h2>
+      <p>When you are safe and can see comfortably again, write down the following:</p>
       <ul>
-        <li><strong>It starts small and central.</strong> A tiny shimmering spot or a small blind area appears near the center of vision, sometimes barely noticeable at first.</li>
-        <li><strong>It grows outward.</strong> Over roughly 5 to 20 minutes, the disturbance expands toward the edge of your visual field, typically taking a curved, crescent, or zigzag shape — often compared to castle battlements, which is why it's sometimes called a "fortification spectrum."</li>
-        <li><strong>The edge shimmers; the inside is blank.</strong> The leading edge of the expanding shape flickers and sparkles, often in black-and-white or faint color, while the area it has already passed through is left as a blind spot — vision there is genuinely and temporarily gone, not just blurry.</li>
-        <li><strong>It moves outward and off.</strong> The whole pattern continues expanding until it reaches the periphery of vision and dissipates, usually within 20 to 30 minutes total, sometimes up to 60.</li>
-        <li><strong>Vision returns to normal.</strong> Once the scotoma passes, vision typically returns completely — this is a defining feature of aura: it's fully reversible.</li>
+        <li>When you first noticed the change, how it began and whether its shape or location changed.</li>
+        <li>Whether it was light, a missing area, blur or another symptom; note which part of the view seemed affected, or write “not sure.”</li>
+        <li>When the visual change ended, whether head pain or other symptoms occurred, and how this differed from previous attacks.</li>
       </ul>
-
-      <p>It usually appears in both eyes at once, even though it can feel like it's only in one — a helpful test is closing one eye at a time during an episode. If the pattern is still visible with only one eye open (either one), it's coming from the brain's visual processing, not the eye itself, which is consistent with a scintillating scotoma rather than an eye problem.</p>
-
-      <h2>Does It Always Come With a Headache?</h2>
-
-      <p>Often, but not always. A scintillating scotoma is frequently followed by head pain within about 60 minutes, but some people experience it with no headache at all — sometimes called a <a href="/blog/silent-migraine-symptoms">silent migraine</a>. Others experience it as a recurring, isolated event with age, particularly later in life, even without a strong migraine history.</p>
-
-      <h2>Scintillating Scotoma vs. Ocular Migraine: An Important Distinction</h2>
-
-      <p>These two are commonly confused but are meaningfully different. A scintillating scotoma from migraine aura typically affects both eyes (again, testable by covering one eye at a time) and originates from brain activity. An <a href="/blog/ocular-migraine-causes">ocular or retinal migraine</a> instead involves vision loss in just one eye, caused by changes in blood flow to that eye specifically — a distinction worth knowing, since one-eyed vision loss deserves prompt medical evaluation to rule out other causes.</p>
-
-      <h2>When to Seek Immediate Care</h2>
-
-      <p>A first-time scintillating scotoma, especially in someone over 40 or with no prior migraine history, should be evaluated by a doctor to rule out other causes of visual disturbance. Sudden vision loss that doesn't spread gradually and shimmer the way aura does, vision loss confined to one eye, or aura accompanied by severe sudden headache, confusion, weakness, or slurred speech warrants <a href="/blog/migraine-red-flags-urgent-care">emergency evaluation</a> — these can resemble stroke and should never be assumed to be "just aura" without medical confirmation, particularly the first time.</p>
-
-      <blockquote>
-        <p>Recognizing your own aura pattern — including how it typically looks and how long it lasts — helps you distinguish a familiar episode from something that needs urgent attention. MigraineCast helps you track your full attack pattern over time. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>What does a scintillating scotoma look like?</h3>
-      <p>A shimmering, jagged crescent or zigzag arc of flickering light that starts small near the center of vision and gradually expands toward the periphery over 5 to 30 minutes, leaving a temporary blind spot in the area it has passed through. It typically affects both eyes and resolves completely once the episode ends.</p>
-
-      <h3>Is a scintillating scotoma dangerous?</h3>
-      <p>On its own and as a recurring, familiar pattern, it's generally considered a benign (though disruptive) part of migraine aura. However, a first-time occurrence — especially without a migraine history, or in someone over 40 — should be medically evaluated to rule out other causes, since some serious conditions can produce visual symptoms that need to be distinguished from aura.</p>
-
-      <h3>How is a scintillating scotoma different from an ocular migraine?</h3>
-      <p>A scintillating scotoma from migraine aura typically affects both eyes and originates in the brain's visual processing centers. An ocular migraine involves vision changes in just one eye due to blood flow changes in that eye specifically. Covering one eye at a time during an episode is a useful way to tell them apart, and one-eyed vision loss should be evaluated promptly.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. Any new or unusual visual symptom, especially a first occurrence, should be evaluated by a doctor.</em></p>
+      <p>For example (fictional), “10:10 shimmering curved line first noticed, spread toward the right side, cleared 10:35; headache later.” This is a description, not a diagnostic criterion or a reason to wait through an unfamiliar symptom. A clinician can decide whether further neurological or eye investigations are needed.</p>
+      <p><em>General education, not a diagnosis. New or unusual visual symptoms should be assessed promptly.</em></p>
     `,
   },
   {
@@ -5355,58 +5264,48 @@ const posts: BlogPost[] = [
   },
   {
     slug: "hour-before-thunderstorm-migraine-risk",
-    title: "Why the Hour Before a Thunderstorm Is the Most Dangerous for Migraines",
+    title: "Headache in the Hour Before a Thunderstorm? How to Compare the Timing",
     excerpt:
-      "The broader storm-headache pattern unfolds over a day or two. But for many people, one specific window — the hour or so right before the storm breaks — is where symptoms sharpen fastest. Here's why.",
+      "There is no proven highest-risk hour before a thunderstorm. Compare symptoms and actual local weather without treating the storm as an attack countdown.",
     date: "August 8, 2026",
     category: "Science",
     content: `
-      <p>Our <a href="/blog/storm-headaches-explained">storm headaches guide</a> covers the broader 12-to-48-hour pattern of pre-storm pressure decline. Within that longer window, though, many people report one specific stretch as noticeably worse than the rest: the final hour or so before a storm actually breaks — when the sky darkens, the air goes still and heavy, and symptoms that had been building suddenly sharpen.</p>
+      <p>The sky darkens, the wind picks up and you notice head pain before the rain. That timing may feel striking, particularly if it has happened before. But is the final hour before a thunderstorm the most dangerous time for migraine? No evidence cited here establishes that claim. Let's separate the observation from the explanation.</p>
 
-      <h2>What's Different About the Final Hour</h2>
+      <h2>What may change as a storm approaches</h2>
+      <p>Storms do not all follow the same timetable. A <a href="https://www.weather.gov/spotterguide/life">National Weather Service guide to thunderstorm development</a> describes how a storm cell evolves and how rain-cooled outflow can produce gusty winds. Some storms develop locally and quickly, while others are part of larger weather systems. Changes in local pressure, wind, humidity and rainfall can vary from one storm to the next.</p>
+      <p>Look at what actually happened near your location rather than assuming pressure always falls fastest in the final hour. Our <a href="/blog/barometric-pressure-gradient-explained">guide to pressure measurements</a> explains why a change between two time points does not reveal the whole pressure timeline.</p>
 
-      <p>By the time a storm is about to break, several atmospheric changes that had been unfolding gradually over the prior day compress into their steepest, fastest phase all at once:</p>
+      <h2>What the lightning and weather studies can (and cannot) tell us</h2>
+      <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/23349357/">2013 observational study by Martin and colleagues</a> used headache diaries from 90 people with migraine in Ohio and Missouri and found higher odds of headache on lightning days than on non-lightning days. The association persisted after statistical adjustment for certain other weather variables, but its mechanism was unknown and the authors recommended cautious interpretation pending replication.</p>
+      <p>That study compared days, not the hour immediately before a storm. It does not show that electrical changes directly cause migraine, that lightning is necessary, or that the final hour is a special intervention window.</p>
+      <p>More broadly, a <a href="https://pubmed.ncbi.nlm.nih.gov/25642431/">2015 study testing weather-based migraine predictability</a> found associations in only a subgroup and could not reliably predict individual attacks. The <a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">Migraine Trust</a> describes weather as one possible factor among others, with sensitivity differing between people.</p>
 
-      <p><strong>The pressure drop accelerates.</strong> Pressure decline ahead of a storm isn't linear — it's often gradual for the first day and then steepens sharply in the final hour or two before the storm hits, which lines up with our broader point in the <a href="/blog/barometric-pressure-gradient-explained">pressure gradient guide</a> that rate of change, not absolute level, is what tends to matter most.</p>
+      <h2>Compare several storms without selecting only the difficult days</h2>
+      <p>If you want to explore your own timing, keep it simple. Write down when you first noticed the symptom, then separately note when the local storm was observed at your location. Storm arrival could mean first local thunder or first rain; choose one consistent definition. Record what you actually know and leave uncertain times blank.</p>
+      <table><thead><tr><th>Observation</th><th>What to write down</th></tr></thead><tbody>
+      <tr><td>Weather</td><td>Local date and time; first thunder or rain, using one definition</td></tr>
+      <tr><td>Symptoms</td><td>First noticed time, changes since earlier in the day, or no symptoms if known</td></tr>
+      <tr><td>Context</td><td>Sleep, other environmental conditions, regular meals, anything else you noticed</td></tr>
+      <tr><td>Comparison</td><td>Storms without symptoms and symptom days without storms, where available</td></tr>
+      </tbody></table>
+      <p>Do not assume symptom onset was exactly when you first noticed it. Do not count only storms that were followed by symptoms. After several different days, you have a useful record to discuss; it is not proof of a trigger or a countdown to the next attack.</p>
+      <p>For a separate pressure comparison, try the <a href="/tools/pressure-journal">free Pressure and Migraine Journal</a>. Its default interval is 12 hours; this is a diary method rather than a medical timing rule.</p>
 
-      <p><strong>Humidity spikes rapidly.</strong> The muggy, oppressive air that often precedes a storm's arrival tends to peak right before the rain starts, adding a second fast-moving trigger on top of the pressure change.</p>
+      <h2>When a storm is approaching</h2>
+      <p>Keep to your clinician-agreed plan and use weather information to make ordinary preparations, not to decide when medication should be taken or whether an attack is inevitable. Follow official local severe-weather advice and <a href="https://www.weather.gov/safety/lightning">lightning safety guidance</a>; never remain outdoors to track an exposure.</p>
+      <p>A sudden, exceptionally severe headache, or a headache accompanied by unexpected neurological symptoms such as new weakness or confusion, needs emergency assessment. Do not explain it away as a storm-related symptom. See <a href="https://www.mayoclinic.org/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201">Mayo Clinic's migraine guidance and when to seek care</a>.</p>
 
-      <p><strong>Static electricity and ionization change.</strong> Thunderstorms generate significant atmospheric electrical activity even before the first lightning strike is visible, and some researchers have proposed that shifts in air ionization or electromagnetic activity may play a role in headache onset, though this mechanism is less firmly established than pressure and humidity.</p>
-
-      <p><strong>Light and color shift dramatically.</strong> The sudden darkening and often greenish or yellow-tinted light before a severe storm is a distinct visual change that can itself provoke symptoms in people with strong photophobia, separate from the atmospheric factors.</p>
-
-      <p><strong>Wind shifts and gusts arrive.</strong> Outflow winds ahead of a storm can arrive suddenly and with real force — see our <a href="/blog/wind-gusts-migraine-trigger">wind gusts guide</a> for that mechanism specifically.</p>
-
-      <h2>Why This Compressed Window Matters</h2>
-
-      <p>If you're managing a storm-related migraine using the general 24-to-48-hour framework, you might reasonably relax a little once you're inside that window without symptoms yet — but the data suggests the single steepest portion of the change is still ahead of you, concentrated in that final hour. Treating the pre-storm final stretch as its own distinct, higher-alert period, layered on top of the broader window, can be a more accurate way to time your response than spreading your guard evenly across the whole 48 hours.</p>
-
-      <h2>What to Do With the Final Hour</h2>
-
-      <p><strong>Have your acute plan already in hand, not just accessible.</strong> If you notice the sky darkening and the air going still, that's the signal to have medication within immediate reach, not "somewhere in the house."</p>
-
-      <p><strong>Get sensory-safe before the sky gets weird.</strong> Sunglasses or getting indoors before the light shifts dramatically can blunt one trigger in this stack before it fully arrives.</p>
-
-      <p><strong>Don't wait for thunder to act.</strong> By the time you hear thunder, the atmospheric changes that likely mattered most for triggering symptoms have already been building for the better part of an hour. The visible, audible storm is closer to the end of the trigger sequence than the beginning.</p>
-
-      <p><strong>Confirm this window matters for you specifically.</strong> Not everyone has a sharper reaction in the final pre-storm hour versus the broader lead-up — for some people the reaction is evenly spread, or even delayed (see our <a href="/blog/barometric-lag-migraine-delay">barometric lag guide</a>). Logging attack timing against storm arrival times over several events is the way to find out which pattern is yours.</p>
-
-      <blockquote>
-        <p>MigraineCast tracks the pace of pressure change, not just the trend, so you can see when a slow decline is about to turn into a sharp one — before the sky even darkens. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <blockquote><p>Keep local weather and symptom timing together so it is easier to review what you actually noticed. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p></blockquote>
 
       <h2>Frequently Asked Questions</h2>
-
-      <h3>Why do my migraine symptoms get suddenly worse right before a storm breaks?</h3>
-      <p>Several atmospheric changes that build gradually over the prior day — pressure decline, humidity, wind, light shifts — tend to steepen and compress into their fastest, most intense phase in the final hour or so before a storm actually hits, which can produce a sharper symptom spike than the slower build-up beforehand.</p>
-
-      <h3>Should I treat the hour before a storm differently than the earlier warning window?</h3>
-      <p>It can help to treat it as a higher-alert period layered on top of the broader 24-to-48-hour window — having medication immediately at hand and minimizing other sensory triggers (like bright or shifting light) specifically as the sky begins to change, rather than waiting for thunder or rain.</p>
-
-      <h3>Is atmospheric electricity actually a migraine trigger?</h3>
-      <p>It's a proposed mechanism with some supporting research (including studies linking lightning activity to increased migraine reports), but it's less firmly established than pressure and humidity changes. It may be a contributing factor for some people rather than a primary trigger on its own.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <h3>Why do my symptoms sometimes worsen shortly before a storm?</h3>
+      <p>Weather and other factors may change around the same time. Timing alone does not identify which change contributed to a specific attack.</p>
+      <h3>Is the last hour before a thunderstorm the highest-risk hour?</h3>
+      <p>There is no established universal highest-risk hour. Weather observations do not predict an individual's attack timing.</p>
+      <h3>Does research prove that lightning causes migraine?</h3>
+      <p>One observational study found an association on lightning days. It did not establish direct causation or isolate a biological mechanism.</p>
+      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult your doctor or headache specialist.</em></p>
     `,
   },
   {
@@ -5523,62 +5422,50 @@ const posts: BlogPost[] = [
   },
   {
     slug: "temperature-drop-migraine-trigger",
-    title: "Why a 10-Degree Temperature Drop Can Trigger a Migraine",
+    title: "Temperature Drops and Migraine: Is a 10°F Change a Trigger?",
     excerpt:
-      "It doesn't take a blizzard. For a lot of people, a fast swing of just 10 degrees is enough to set off an attack — and it can happen in any season, not just winter.",
+      "A temperature drop of 10°F is about 5.6°C. See what research on temperature and migraine does and does not establish, and compare your own weather notes.",
     date: "August 11, 2026",
     category: "Science",
     content: `
-      <p>It's a common assumption that temperature has to swing dramatically — a real cold snap, a genuine heat wave — to matter for migraine. In practice, a lot of weather-sensitive people react to something much smaller: a fast temperature drop of around 10 degrees Fahrenheit in a short window, regardless of the season or the temperatures on either side of that swing.</p>
+      <p>The hourly weather forecast shows a 10-degree temperature drop, and you wonder whether it explains your migraine symptoms. Before drawing that conclusion, check two details: the temperature unit and the time interval. Ten degrees Fahrenheit is not the same change as ten degrees Celsius, and neither is a proven universal migraine threshold.</p>
 
-      <h2>Why a Modest Swing Can Be Enough</h2>
+      <h2>What does a 10-degree drop tell you?</h2>
+      <p>For temperature differences, a change of 10°F is approximately 5.6°C; a change of 10°C is 18°F. Do not apply the offset used to convert a single Fahrenheit temperature when converting a difference.</p>
+      <p>Here are two illustrative weather readings. Both have a 10°F endpoint difference, but their elapsed times differ.</p>
+      <table><thead><tr><th>Example</th><th>Earlier</th><th>Later</th><th>Interval</th></tr></thead><tbody>
+      <tr><td>A</td><td>68°F (20°C)</td><td>58°F (14.4°C)</td><td>2 hours</td></tr>
+      <tr><td>B</td><td>68°F (20°C)</td><td>58°F (14.4°C)</td><td>12 hours</td></tr>
+      </tbody></table>
+      <p>These examples illustrate how to record the magnitude and pace of a change; they do not represent actual observations or tell us whether either situation would lead to symptoms.</p>
 
-      <p>The key variable isn't how cold or hot it gets — it's how fast the change happens relative to what your body was adjusted to. A 10-degree drop over several hours, especially one that arrives with an approaching front, represents a real thermoregulatory challenge: your body has to adjust blood vessel tone, sweat response, and internal temperature regulation on a timeline it wasn't expecting. That adjustment process appears to be part of what lowers the threshold for a migraine-prone nervous system.</p>
+      <h2>What research says about temperature and migraine</h2>
+      <p>A <a href="https://link.springer.com/article/10.1186/s10194-015-0533-5">2015 diary study in Taipei</a> analysed records from 66 people with migraine, including 34 who reported temperature sensitivity. It found temperature-related patterns particularly during winter in those participants, especially for mild headaches. It did not establish a 10°F hourly trigger threshold.</p>
+      <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/22895651/">German pilot study</a> examined around 4,700 migraine messages in relation to changes in temperature between days. Both rises and falls were associated with more messages in that sample. The study involved group-level reports and day-to-day changes, not a diagnosis of a personal hourly threshold.</p>
+      <p>Other studies have produced less certain findings. In a <a href="https://pubmed.ncbi.nlm.nih.gov/21112983/">prospective 2011 diary study</a> of 238 people, weather associations were not statistically significant after correction for multiple tests. Different methods, locations and groups can give different results. A specific size or speed of temperature change cannot be used to say an individual attack will occur.</p>
 
-      <p>This lines up with the broader theme running through our <a href="/blog/barometric-pressure-gradient-explained">pressure gradient guide</a> and <a href="/blog/48-hour-warning-window">48-hour warning window guide</a>: rate of change, not absolute level, tends to be what triggers symptoms. A 10-degree drop in an hour is a very different physiological event than the same 10 degrees spread gradually across a week.</p>
+      <h2>Separate temperature from the other changes on a day</h2>
+      <p>Outdoor and indoor temperatures can differ. Temperature, wind, humidity and pressure may also change together, especially around a weather system. If you're reviewing your symptoms, record a temperature observation at the location and time that best represents what you know about your exposure, with its source and unit.</p>
+      <p>Here is a manageable way to review the next few days:</p>
+      <ol>
+        <li>Record temperature at two times using the same location and source. Keep units and time interval consistent.</li>
+        <li>Note whether you were mainly indoors or outdoors and whether the reading is measured or forecast.</li>
+        <li>Record when symptoms first appeared, if known, along with other relevant context such as sleep and meal timing. Keep days without symptoms as comparisons wherever possible.</li>
+        <li>Bring repeated observations to your clinician. Leave missing temperatures or onset times unknown; don't make up a threshold from a few matching days.</li>
+      </ol>
+      <p>Our <a href="/blog/wind-gusts-migraine-trigger">wind and gust measurement guide</a> and <a href="/blog/barometric-pressure-gradient-explained">pressure measurement guide</a> can help you separate those weather observations from the temperature alone. The free <a href="/tools/pressure-journal">pressure journal</a> compares pressure, not temperature; keep temperature in your own diary rather than treating it as a pressure reading.</p>
+      <p>The <a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">Migraine Trust's weather guide</a> notes that weather can be relevant for some people and advises against letting a forecast dictate daily life. You can dress for comfort and follow your usual clinician-agreed care plan, but don't change treatment based solely on a particular temperature difference.</p>
 
-      <h2>It's Almost Never Just Temperature</h2>
-
-      <p>A fast 10-degree drop rarely travels alone — it's typically a marker that a weather front just passed through, which means it's usually accompanied by:</p>
-
-      <ul>
-        <li><strong>A barometric pressure change,</strong> since temperature drops of this speed are usually front-driven, and fronts bring pressure shifts with them</li>
-        <li><strong>A wind shift,</strong> often a noticeable change in wind direction and sometimes gustiness as the front passes — see our <a href="/blog/wind-gusts-migraine-trigger">wind gusts guide</a></li>
-        <li><strong>A humidity change,</strong> which can move in either direction depending on what air mass is moving in</li>
-      </ul>
-
-      <p>So a "10-degree drop" migraine is often really a small multi-factor weather event, with temperature simply being the most obviously measurable piece of it.</p>
-
-      <h2>Why This Threshold Specifically Shows Up So Often</h2>
-
-      <p>Ten degrees Fahrenheit in a matter of hours is roughly the point at which a temperature change stops being subtle background weather and starts requiring active thermoregulatory response — noticeably needing a jacket, or noticing the AC kick on harder. It's a large enough shift to represent a genuine physiological adjustment, but common enough (many fronts produce swings in this range) to happen with real regularity across a year, which is part of why it shows up so often in people's trigger logs once they start paying attention.</p>
-
-      <h2>What to Do About It</h2>
-
-      <p><strong>Watch hourly forecasts, not just daily highs and lows.</strong> A daily forecast showing a high of 68 and a low of 58 hides the information that matters — whether that 10-degree change happens gradually over 12 hours or sharply in 2. Hourly forecast views make the actual rate of change visible.</p>
-
-      <p><strong>Treat fast-swing days like front days.</strong> If you already have a routine for pre-storm or pre-front preparation — hydration, sleep protection, medication readiness — apply it to forecasted sharp temperature drops even on days without rain or dramatic weather, since the underlying transition is similar.</p>
-
-      <p><strong>Dress and adapt proactively.</strong> Layering ahead of a forecasted drop, rather than reacting once you're already cold, reduces at least the direct thermal-strain component of the swing, even if it can't address the pressure and wind changes riding alongside it.</p>
-
-      <p><strong>Find your actual threshold.</strong> Ten degrees is a commonly reported figure, but individual sensitivity varies — some people react to swings as small as 5 degrees, others need a much bigger shift. Our <a href="/tools/pressure-threshold-estimator">Pressure Threshold Estimator</a> and <a href="/tools/trigger-pattern-analyzer">Trigger Pattern Analyzer</a> can help narrow down your specific sensitivity using your own attack history.</p>
-
-      <blockquote>
-        <p>MigraineCast tracks the rate of temperature change alongside pressure for your location, so a fast swing shows up in your risk forecast even on an otherwise unremarkable-looking day. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <blockquote><p>Bring weather and your recorded symptoms together, rather than switching between a forecast and a separate diary. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p></blockquote>
 
       <h2>Frequently Asked Questions</h2>
-
-      <h3>How fast does a temperature drop need to happen to trigger a migraine?</h3>
-      <p>There's no universal number, but many weather-sensitive people report reacting to drops of around 10°F within a few hours. The speed of the change appears to matter more than the size — the same 10-degree shift spread gradually across a week is far less likely to be a trigger.</p>
-
-      <h3>Is it the cold itself or something else causing the migraine?</h3>
-      <p>A fast temperature drop is usually accompanied by a passing weather front, which also brings pressure changes, wind shifts, and sometimes humidity changes. The temperature drop is often just the most visible marker of a broader multi-factor weather event.</p>
-
-      <h3>Can a temperature drop trigger a migraine even in summer?</h3>
-      <p>Yes — this pattern isn't limited to winter. A fast-moving cool front breaking a heat wave, for example, can produce the same kind of rapid temperature swing and carries the same trigger risk, regardless of the season or the absolute temperatures involved.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <h3>Does a 10°F temperature drop trigger migraine?</h3>
+      <p>Temperature may matter for some people, but the research above does not establish a universal 10°F drop threshold or reliable personal prediction.</p>
+      <h3>Is a 10-degree drop the same in °C and °F?</h3>
+      <p>No. A change of 10°F is approximately 5.6°C, while a change of 10°C equals 18°F.</p>
+      <h3>Can temperatures matter outside winter?</h3>
+      <p>Yes, people may notice weather associations in any season, but an individual's response and exposure can differ. Evidence does not establish a universal risk for the same temperature swing across seasons.</p>
+      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult your doctor or headache specialist.</em></p>
     `,
   },
   {
@@ -5640,58 +5527,46 @@ const posts: BlogPost[] = [
   },
   {
     slug: "wind-gusts-migraine-trigger",
-    title: "Why Wind Gusts Over 20mph Correlate With More Migraine Attacks",
+    title: "Wind Gusts and Migraine: Does 20 mph Mean Anything for Your Diary?",
     excerpt:
-      "It's not steady wind that seems to matter most — it's gustiness. Here's why sudden, forceful bursts of wind above roughly 20mph show up so often in migraine trigger patterns.",
+      "Windy conditions may matter for some people with migraine. Learn what gust forecasts measure and why 20 mph is not an established attack threshold.",
     date: "August 13, 2026",
     category: "Science",
     content: `
-      <p>Our <a href="/blog/wind-and-migraine-attacks">wind and migraine attacks guide</a> covers the well-documented research on named regional winds like Chinooks and Santa Anas. But you don't need a named windstorm to notice a pattern — plenty of people report that it's specifically <em>gusty</em> conditions, sudden bursts well above the day's average wind speed, that correlate with their worst days, more than steady wind at any speed.</p>
+      <p>Your forecast shows sustained winds of 12 mph but gusts up to 25 mph. If windy days seem to coincide with migraine symptoms, is the gust number more informative than the average wind? They are different weather measurements. Neither establishes that an attack is about to happen.</p>
 
-      <h2>Gustiness Is a Different Variable Than Wind Speed</h2>
+      <h2>Wind speed and gusts measure different things</h2>
+      <p>Reported sustained wind speed summarizes wind over an interval. A gust describes a shorter-lived peak. A steady 15 mph wind and a forecast with brief gusts of 30 mph give different descriptions of the weather. Those are illustrative figures, not migraine thresholds.</p>
+      <p>20 mph is about 32 km/h. If you use two weather sources, check whether the figures refer to sustained winds or gusts, and whether both use the same units. The peak reported by a station is a proxy for your area, not necessarily the wind you experienced at home or outside.</p>
 
-      <p>A steady 15mph breeze and a day that gusts to 30mph from a 10mph baseline are very different experiences, even though the average wind speed might look similar on a basic forecast. Gustiness measures the <em>variability</em> of wind speed, not just its average — and, consistent with the broader theme across weather triggers, it's variability and rate of change that tend to matter most for migraine-prone systems, not a stable condition at any level.</p>
+      <h2>What does the research on wind actually show?</h2>
+      <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/10668687/">2000 Calgary study</a> used headache diaries from 75 patients to compare days with and without Chinooks, a specific regional weather pattern. The researchers observed higher odds of migraine onset in subgroups on pre-Chinook days and on certain Chinook days with wind velocity above 38 km/h (about 24 mph). Most participants were not sensitive to either condition. The result concerned a specific wind pattern and velocity, not general gust peaks over 20 mph.</p>
+      <p>In a separate <a href="https://pubmed.ncbi.nlm.nih.gov/21112983/">2011 prospective weather study</a> of 238 people, initially observed relationships with weather, including mean wind speed, were no longer statistically significant after correction for multiple testing.</p>
+      <p>These studies leave open whether wind, other conditions occurring alongside it, or a combination explains an individual pattern. They do not establish a universal wind or gust threshold. There is not sufficient evidence here that brief local pressure fluctuations from gusts directly cause migraines.</p>
 
-      <p>The rough 20mph gust threshold that shows up often in anecdotal trigger reports is roughly the point at which wind moves from a background sensation (something you notice) to something that actively affects your body and environment (something that pushes on you, kicks up debris, and requires bracing).</p>
+      <h2>What else was happening on that windy day?</h2>
+      <p>Wind, temperature and atmospheric pressure may change around the same period. Your outdoor exposure, surrounding noise and light can also differ from an otherwise similar day spent indoors. Instead of assuming that a gust or a pressure shift caused symptoms, record those details separately if they stand out.</p>
+      <p>The <a href="https://www.mayoclinic.org/diseases-conditions/migraine-headache/expert-answers/migraine-headache/faq-20058505">Mayo Clinic overview of weather and migraine</a> lists windy or stormy weather among potential factors for some people, rather than specifying any universal speed. See our <a href="/blog/barometric-pressure-gradient-explained">pressure change guide</a> for how to compare the pressure measurement independently.</p>
 
-      <h2>What Gusty Wind Actually Does</h2>
+      <h2>Use a simple side-by-side diary</h2>
+      <p>For example, here is a fictional pair of days, illustrating how to record wind without guessing what caused symptoms:</p>
+      <table><thead><tr><th>Example day</th><th>Sustained wind / gust</th><th>Outdoor time</th><th>Symptoms</th></tr></thead><tbody>
+      <tr><td>A</td><td>12 / 25 mph</td><td>15 minutes</td><td>Head pain noted at 17:00</td></tr>
+      <tr><td>B</td><td>13 / 26 mph</td><td>30 minutes</td><td>No symptoms reported</td></tr>
+      </tbody></table>
+      <p>Both fictional days had a similar gust forecast, but the symptoms differed. A pair of days cannot establish a relationship or clinical cutoff. Use local date and time, record whether the figures are forecast or measured, note pressure from the same source if available, and keep both symptom and symptom-free days. Follow official wind and weather safety warnings; do not deliberately expose yourself to strong winds to test a suspected trigger.</p>
+      <p>The <a href="/tools/pressure-journal">free Pressure and Migraine Journal</a> can help with the separate pressure comparison. The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust diary guidance</a> explains how to build an overall symptom and lifestyle record that is useful to your healthcare professional.</p>
 
-      <p><strong>Sudden pressure micro-fluctuations.</strong> Strong gusts create small, rapid local pressure changes as air masses collide and shift — a compressed, localized version of the broader pressure-gradient mechanism covered in our <a href="/blog/barometric-pressure-gradient-explained">pressure gradient guide</a>. These are much smaller than a storm system's pressure drop, but they arrive in seconds rather than hours, and some researchers believe the abruptness itself may be part of what provokes a response in sensitive people.</p>
-
-      <p><strong>A genuine sensory assault.</strong> Sustained gusting wind means unpredictable noise, buffeting against your body, squinting against blown dust and debris, and hair or clothing constantly moving — a steady, irregular sensory load that's fundamentally different from calm air, even at the same air temperature.</p>
-
-      <p><strong>A delivery mechanism for irritants.</strong> Gusty conditions kick up more dust, pollen, and <a href="/blog/air-pollution-pm25-headaches">particulate matter</a> than steady wind, which can trigger sinus and airway irritation — a documented on-ramp to migraine for many people, as covered in our wind and migraine guide.</p>
-
-      <p><strong>An indicator of an approaching front.</strong> Gusty conditions frequently show up ahead of an approaching weather front, meaning gusty wind is often a visible early signal of the same pressure transition responsible for the <a href="/blog/48-hour-warning-window">48-hour warning window</a> pattern — the gusts and the pressure drop tend to arrive together.</p>
-
-      <h2>Distinguishing Gust Sensitivity From Pressure Sensitivity</h2>
-
-      <p>Because gusty conditions and falling pressure so often travel together, it can be genuinely hard to know which one is actually driving your symptoms — or whether it's really both. One useful test: on days with strong, steady wind but stable pressure (which does happen, particularly in some coastal or mountain-adjacent regions), do symptoms still show up? If yes, gustiness itself, independent of pressure, may be a meaningful trigger for you specifically.</p>
-
-      <h2>What to Do About It</h2>
-
-      <p><strong>Check gust forecasts, not just average wind speed.</strong> Most weather apps show a single wind speed number that can hide significant gustiness. Looking specifically at the gust forecast, when available, gives a more accurate picture of your actual risk.</p>
-
-      <p><strong>Manage the sensory load directly.</strong> Wraparound sunglasses, staying indoors during the gustiest stretch of a windy day, and minimizing time in exposed, open areas can reduce the sensory and irritant components even when you can't avoid the wind entirely.</p>
-
-      <p><strong>Confirm your own pattern.</strong> Log wind conditions alongside your attacks, or use our <a href="/tools/weather-trigger-checker">Weather Trigger Checker</a> to compare your migraine dates against historical wind and pressure data together — it's often the combination, not either factor alone, that turns out to be the real trigger.</p>
-
-      <blockquote>
-        <p>MigraineCast factors wind conditions into your risk forecast alongside pressure and temperature, so gusty days don't slip through as "just windy." <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <blockquote><p>Keep local weather and your own symptom records in one place, so you can review a windy day without reconstructing the forecast from memory. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p></blockquote>
 
       <h2>Frequently Asked Questions</h2>
-
-      <h3>Why does gusty wind bother me more than steady wind at the same speed?</h3>
-      <p>Gustiness measures wind variability, not just average speed, and it's this variability — sudden bursts, unpredictable buffeting, rapid local pressure micro-fluctuations — that appears to matter more for triggering symptoms than a stable wind condition, even a fairly strong one.</p>
-
-      <h3>Is it the wind itself or the pressure changes that come with it?</h3>
-      <p>Often both, and they're genuinely hard to separate since gusty conditions frequently accompany an approaching pressure system. Comparing symptom days against steady-wind, stable-pressure days versus gusty, falling-pressure days can help clarify which factor matters more for you.</p>
-
-      <h3>What wind speed typically triggers migraine symptoms?</h3>
-      <p>There's no universal threshold, but gusts above roughly 20mph come up often in anecdotal trigger patterns as the point where wind shifts from background noise to an active physical and sensory stressor. Individual sensitivity varies, and checking your own data against gust forecasts is the most reliable way to find your threshold.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <h3>Is 20 mph a migraine-trigger threshold?</h3>
+      <p>No established universal threshold is supported by the evidence above. A gust reading is a description of weather, not a medical prediction.</p>
+      <h3>What if windy days bother me more than calm days?</h3>
+      <p>That experience is worth recording, but wind may change alongside other factors. A diary can provide a useful starting point for a discussion with your healthcare professional.</p>
+      <h3>Should I take preventive action every time gusts are forecast?</h3>
+      <p>Follow official weather safety advice and your existing clinician-agreed care plan. Do not change medication or assume an attack will happen based on gust speed.</p>
+      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult your doctor or headache specialist.</em></p>
     `,
   },
   {
@@ -6194,70 +6069,37 @@ const posts: BlogPost[] = [
   },
   {
     slug: "indoor-heating-winter-migraines",
-    title: "Why Indoor Heating Can Make Winter Migraines Worse",
-    excerpt:
-      "Winter migraines aren't only about storms and cold snaps. Dry heated air, stuffy rooms, and big indoor-outdoor temperature gaps can add to your trigger load all season long.",
+    title: "Can Indoor Heating Cause Headaches? Winter Migraine Tips",
+    excerpt: "Headaches when the heating is on? Check carbon monoxide first, then indoor humidity, ventilation and routine. Learn what to change and when to seek help.",
     date: "August 24, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Compare your winter headache patterns", "description": "Record your migraine attacks and local weather context in MigraineCast. Keep indoor measurements in your own notes; weather data cannot tell you whether an attack will happen.", "label": "Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>Winter brings plenty of outdoor migraine triggers: pressure swings from winter storms, sharp cold snaps, and shorter days. We covered those in our <a href="/blog/winter-migraines">winter migraines guide</a>. But for many people, the indoor environment is just as much of a problem. Once the heat comes on, a different set of factors starts working against you.</p>
-
-      <h2>Dry Air</h2>
-
-      <p>Cold outdoor air holds very little moisture. When you heat it indoors, relative humidity drops sharply, sometimes to 20% or lower. Dry air can:</p>
-      <ul>
-        <li>Dry out and irritate your nasal passages and sinuses</li>
-        <li>Increase water loss with every breath</li>
-        <li>Disrupt sleep through congestion, dry throat, or nosebleeds</li>
-      </ul>
-
-      <p>Dehydration builds slowly in winter because you don't feel thirsty the way you do in summer. Our post on <a href="/blog/dehydration-and-daily-migraines">dehydration and daily migraines</a> explains how even mild fluid loss can lower your threshold.</p>
-
-      <h2>Stuffy, Stale Air</h2>
-
-      <p>Closed windows and sealed rooms let carbon dioxide build up, especially in bedrooms and offices. Higher CO2 levels are associated with drowsiness, poor concentration, and headaches. Gas furnaces, fireplaces, and space heaters can also add fumes if they're not vented well.</p>
-
-      <p><strong>Important:</strong> carbon monoxide poisoning can cause headache, dizziness, nausea, and confusion, symptoms that can feel a lot like a migraine. Make sure you have working carbon monoxide detectors, especially if you use gas appliances. If multiple people in a home get headaches at the same time, or symptoms improve when you leave the house, get out and call for help.</p>
-
-      <h2>Hot-Cold Whiplash</h2>
-
-      <p>Walking from a 72°F room into 15°F air and back again many times a day can be hard on sensitive people. Some react to the sudden change itself, the same way they react to <a href="/blog/temperature-drop-migraine-trigger">rapid temperature drops</a>.</p>
-
-      <h2>Less Light, Less Movement</h2>
-
-      <p>Winter indoor life also means less daylight, less exercise, more screens, and more irregular sleep. None of these is a weather trigger exactly, but each one can lower your threshold so that the next storm hits harder.</p>
-
-      <h2>Simple Fixes</h2>
-
-      <ul>
-        <li><strong>Run a humidifier</strong> and aim for indoor humidity around 30–50%. Clean it regularly to avoid mold.</li>
-        <li><strong>Turn the thermostat down a little,</strong> especially at night. Cooler bedrooms tend to support better sleep.</li>
-        <li><strong>Open a window briefly</strong> each day or use ventilation to clear stale air.</li>
-        <li><strong>Drink warm fluids</strong> like herbal tea or broth if cold water doesn't appeal.</li>
-        <li><strong>Get daylight early,</strong> even a short walk, to help keep your sleep rhythm steady.</li>
-        <li><strong>Check your CO detectors</strong> and have gas appliances serviced.</li>
-      </ul>
-
-      <h2>Planning Around Winter Storms</h2>
-
-      <p>Indoor factors set your baseline. Winter storms are what push you over it. If you know a big system is coming, that's the time to be strict about hydration, sleep, and humidity. MigraineCast forecasts pressure and temperature changes up to 7 days ahead, so you can see a winter storm coming and start tightening up your indoor habits a couple of days before it arrives.</p>
-
-      <blockquote>
-        <p>Get a heads-up on winter pressure swings before they hit. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Can indoor heating cause headaches?</h3>
-      <p>Heating can contribute to headaches by drying the air, increasing dehydration, and letting stale air build up in closed rooms. Poorly vented gas appliances can also release carbon monoxide, which causes headaches and is dangerous.</p>
-
-      <h3>What humidity level is best for migraines in winter?</h3>
-      <p>Indoor humidity around 30–50% is generally recommended for comfort and to avoid drying out your airways.</p>
-
-      <h3>How do I know if my headache is carbon monoxide?</h3>
-      <p>Warning signs include headaches that improve when you leave home, several people or pets feeling ill at once, and symptoms like dizziness, nausea, and confusion. Leave the building and call emergency services if you suspect CO exposure.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p>The heating goes on, the room feels stuffy and your head starts hurting. Can your heater be contributing to headaches? It may be part of the picture: winter heating can make indoor air feel dry, and closed rooms can accumulate indoor pollutants. But a headache that appears in a heated room is not proof of migraine or of a particular environmental trigger. <strong>Rule out carbon monoxide exposure before experimenting with the room.</strong></p>
+      <h2>First: could this be carbon monoxide?</h2>
+      <p>Faulty or poorly vented fuel-burning appliances, including gas or oil boilers, fireplaces and portable combustion heaters, can release carbon monoxide (CO). It has no smell or color. Headache, dizziness, nausea, weakness and confusion can occur with poisoning. Symptoms in several people or pets, or symptoms easing after leaving a building, are important warning clues, but none is required for exposure to occur. Read the <a href="https://www.cdc.gov/carbon-monoxide/about/index.html">CDC carbon monoxide guide</a>.</p>
+      <p><strong>If you suspect CO exposure or an alarm sounds, get everyone outside into fresh air immediately.</strong> Contact emergency services or your local poison advice service promptly for guidance; call emergency services for confusion, weakness, chest pain, breathing difficulty or collapse. Do not stay inside to investigate, rely on an open window, drive yourself if unwell, or re-enter until professionals say it is safe. See the <a href="https://www.nhs.uk/conditions/carbon-monoxide-poisoning/">NHS safety instructions</a>. A diary or ordinary air-quality monitor cannot rule out poisoning.</p>
+      <p>Maintain working CO alarms and have fuel-burning appliances, chimneys and vents checked by qualified professionals following local safety rules. Carbon monoxide is not the same gas as carbon dioxide (CO2); a CO2 monitor does not substitute for a CO alarm.</p>
+      <h2>Could dry heat or stale air contribute to a headache?</h2>
+      <p>Heated winter air can feel dry enough to irritate the nose or throat. Seasonal changes, dry air, changes in sleep and dehydration may be relevant for some people with migraine, but they do not reliably trigger attacks for everyone. The <a href="https://americanmigrainefoundation.org/resource-library/seasonal-migraine/">American Migraine Foundation</a> describes these possible seasonal factors. A dry nose and a headache alone cannot establish that the heater caused the attack.</p>
+      <p>The US Environmental Protection Agency recommends fresh-air ventilation to reduce indoor pollutants and a general indoor humidity range of about 30–50%. That is indoor air-quality guidance, not a medical migraine target or a promise of fewer headaches. See <a href="https://www.epa.gov/indoor-air-quality-iaq/care-your-air-guide-indoor-air-quality">EPA indoor air guidance</a>. For more winter context, see our <a href="/blog/winter-migraines">winter migraine guide</a> and <a href="/blog/humidity-and-migraines">humidity and migraine guide</a>.</p>
+      <h2>A safer seven-day room checklist</h2>
+      <p>Only do the following after any suspected appliance or CO problem has been resolved. The aim is to observe your normal indoor routine, not deliberately expose yourself to headache-provoking conditions.</p>
+      <ol>
+        <li><strong>Measure, rather than guess.</strong> At the same two ordinary times each day, note the room, thermostat temperature and relative humidity from a hygrometer if you have one. Leave a value blank if you did not measure it.</li>
+        <li><strong>Change one low-risk comfort factor.</strong> If indoor air is dry, adjust humidity within a comfortable range; avoid condensation or damp surfaces. If using a humidifier, follow cleaning instructions, empty and refill portable tanks daily and do not humidify above 50%. The <a href="https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers">EPA humidifier guide</a> explains why maintenance matters.</li>
+        <li><strong>Ventilate safely when conditions allow.</strong> Follow building and appliance instructions, do not block ventilation and keep filters maintained. Avoid opening windows into smoke or severely polluted outdoor air.</li>
+        <li><strong>Keep the comparison fair.</strong> Note sleep, regular meals, normal fluids, head-pain timing and ordinary days when you feel fine. Keep your usual treatment plan; do not make multiple changes merely to test the heater.</li>
+      </ol>
+      <p>Example (fictional): on Monday the home office is 22°C and 29% humidity at 9am, with headache later; on Thursday the same room and similar humidity produce no headache. Another day humidity is 42% and a headache still occurs. All three are useful observations. One week is too short to establish a cause, and no pattern means no need to force one.</p>
+      <h2>When to discuss indoor headaches with a clinician</h2>
+      <p>If headaches keep returning in certain rooms, are becoming more frequent, or have changed from your usual pattern, arrange a clinical review. Seek emergency help for an abrupt extremely severe headache, new weakness or speech problems, confusion or sudden vision loss. Do not wait to finish a diary in an emergency. See <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine guidance</a>.</p>
+      <p><em>This article is educational, not a diagnosis or individual treatment plan. It does not replace professional appliance inspection or emergency advice.</em></p>
     `,
   },
   {
@@ -7126,65 +6968,37 @@ const posts: BlogPost[] = [
   },
   {
     slug: "migraine-chills-sweats",
-    title: "Chills, Sweats, and Feeling Feverish During a Migraine",
-    excerpt:
-      "Shivering under a blanket one minute, sweating the next. Temperature swings during a migraine are common, and they come from the same part of the brain that helps kick off an attack.",
+    title: "Migraine Chills and Sweats: What About Fever?",
+    excerpt: "Can migraine cause chills or sweats? Learn what feeling feverish and measured fever mean, which symptoms to record, and when to seek urgent help.",
     date: "September 10, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading": "Record the symptoms beyond head pain", "description": "Track familiar attack symptoms and timing in MigraineCast to help prepare for a conversation with your clinician.", "label": "Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>Many people notice their body temperature goes haywire during a migraine. Hands and feet go icy, you get chills, then you're suddenly sweating. Some feel flushed and feverish without actually having a fever. These symptoms are less talked about than pain or nausea, but they're common.</p>
-
-      <h2>Why Migraine Affects Body Temperature</h2>
-
-      <p><strong>The hypothalamus.</strong> Your hypothalamus is your internal thermostat, and it's thought to be active in the early stages of migraine. When it's disrupted, temperature regulation can become unstable.</p>
-
-      <p><strong>The autonomic nervous system.</strong> Migraine affects the autonomic nervous system, which controls automatic functions like sweating, blood vessel size, heart rate, and digestion. That can lead to:</p>
+      <p>You are under a blanket, then feel too hot and start sweating as your head hurts. Can this happen with migraine? Yes, some people report chills, shivering or sweating around an attack. But feeling feverish and having a measured fever are different observations, and they can happen for other reasons. Do not assume a new temperature symptom is part of your migraine.</p>
+      <h2>Why might chills or sweating happen with migraine?</h2>
+      <p>The nervous system helps control processes you do not consciously direct, including sweating. The <a href="https://americanmigrainefoundation.org/resource-library/9-surprising-migraine-symptoms/">American Migraine Foundation</a> describes shivering and sweating as possible symptoms around an attack. Its <a href="https://americanmigrainefoundation.org/resource-library/autonomic-symptoms-of-migraine/">overview of autonomic symptoms</a> also discusses facial sweating and flushing, which may occur in migraine as well as other headache disorders.</p>
+      <p>These observations do not establish why a specific person's temperature sensation changed, or how often all-over chills occur. Nausea can be part of migraine, too; our <a href="/blog/migraine-nausea">guide to nausea</a> discusses that symptom. A clinician needs the full symptom pattern to assess new or repeated episodes.</p>
+      <h2>Feeling feverish versus measured fever</h2>
+      <p>A sensation of being hot or cold does not tell you your actual temperature. For adults, a reading around 38°C (100.4°F) or greater is generally considered fever, although feeling shivery below that number can still accompany illness. Follow the directions for your thermometer and note whether you measured the temperature or only felt hot or cold. Read the <a href="https://www.nhs.uk/symptoms/fever-in-adults/">NHS fever guide</a>.</p>
+      <p>Because fever is not a typical defining symptom of migraine, seek prompt medical advice for a new measured fever with headache, especially if you feel very unwell, the symptoms are unusual or they are getting worse. A temperature below 38°C does not rule out illness.</p>
+      <h2>When headache and temperature symptoms need urgent help</h2>
+      <p><strong>Seek emergency help immediately</strong> if headache comes with severe or rapidly worsening illness, a stiff neck with fever, confusion, a seizure, a rash that does not fade, sudden extremely severe pain, weakness or difficulty speaking. If you think meningitis may be possible, do not wait for a rash or every other sign to appear. See <a href="https://www.nhs.uk/conditions/meningitis/">NHS meningitis guidance</a> and <a href="https://www.nhs.uk/conditions/migraine/">NHS migraine emergency guidance</a>. Do not drive yourself in an emergency.</p>
+      <h2>What can help when the symptom is familiar?</h2>
+      <p>If your symptoms have been assessed and match your usual pattern, use your existing care plan. These practical comfort measures do not treat an infection or guarantee migraine relief:</p>
       <ul>
-        <li>Cold hands and feet from blood vessels narrowing in the extremities</li>
-        <li>Facial flushing or pallor</li>
-        <li>Sweating</li>
-        <li>Goosebumps and chills</li>
+        <li>Keep a light layer nearby that can be removed or added as needed, and avoid extreme heat or cold.</li>
+        <li>Rest somewhere comfortable. Take ordinary fluids if tolerated. Seek advice if vomiting makes it difficult to keep fluids down.</li>
+        <li>If you have clinician-recommended migraine medication, use it according to your established instructions rather than changing the dose because you feel feverish.</li>
       </ul>
-
-      <p><strong>Nausea and vomiting.</strong> Nausea often brings cold sweats. See our post on <a href="/blog/migraine-nausea">why migraine causes nausea</a>.</p>
-
-      <p><strong>Pain response.</strong> Intense pain itself can trigger sweating and chills through the body's stress response.</p>
-
-      <h2>Do Migraines Cause Fever?</h2>
-
-      <p>Migraine can make you feel feverish, but it doesn't typically cause a true fever. If you have a measured temperature of 100.4°F (38°C) or higher with a headache, it's important to consider other causes such as infection.</p>
-
-      <p><strong>Seek urgent care</strong> for a headache with fever and a stiff neck, confusion, a rash, or sensitivity to light that's different from your usual migraine. These can be signs of meningitis or another serious condition. Our <a href="/blog/migraine-red-flags-urgent-care">migraine red flags guide</a> covers more.</p>
-
-      <h2>Managing Temperature Symptoms</h2>
-      <ul>
-        <li><strong>Layer up so you can adjust.</strong> A light blanket you can easily throw off helps with alternating chills and sweats.</li>
-        <li><strong>Cold on the head, warmth on the feet.</strong> Some people find an ice pack on the head or neck plus warm socks helpful. See <a href="/blog/cold-therapy-migraine">cold therapy for migraines</a>.</li>
-        <li><strong>Replace fluids</strong> if you're sweating or vomiting.</li>
-        <li><strong>Keep the room comfortable,</strong> neither hot nor cold.</li>
-        <li><strong>Treat the migraine early,</strong> which usually helps all associated symptoms.</li>
-      </ul>
-
-      <h2>The Weather Angle</h2>
-
-      <p>Hot, humid weather and sudden cold snaps can make temperature regulation harder for anyone, and they're also common migraine triggers. Our posts on <a href="/blog/heat-headaches">heat headaches</a> and <a href="/blog/cold-weather-headaches">cold weather headaches</a> explain more. MigraineCast tracks temperature, humidity, and pressure, and forecasts them up to 7 days ahead, so you can see whether attacks with strong chills or sweating tend to land during temperature extremes or sharp swings.</p>
-
-      <blockquote>
-        <p>Spot the temperature swings before they start working against you. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Why do I get chills during a migraine?</h3>
-      <p>Migraine can disrupt the hypothalamus and autonomic nervous system, which control body temperature, blood vessel size, and sweating. This can cause chills, cold hands and feet, and sweating.</p>
-
-      <h3>Can a migraine give you a fever?</h3>
-      <p>Migraine can make you feel feverish but usually doesn't cause a true fever. A measured fever with a headache should be evaluated, especially if you also have a stiff neck, rash, or confusion.</p>
-
-      <h3>Is sweating during a migraine normal?</h3>
-      <p>Sweating is a common autonomic symptom during migraine, often linked with nausea or intense pain.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <h2>A short temperature-symptom note</h2>
+      <p>Do not force yourself to document symptoms while unwell. When you are safe, distinguish the sensation from the measurement: “chills at 13:15; measured 36.9°C at 13:25; headache at 14:00; sweating eased at 15:10” (fictional). Also note the thermometer method, any other symptoms, whether it was your usual pattern and what helped. If you did not measure a temperature, write “not measured.”</p>
+      <p>This kind of record can clarify the sequence for a clinician, but cannot distinguish migraine from an infection. Contact your clinician if temperature-related symptoms recur, become more severe or change from your normal pattern.</p>
+      <p><em>This article is educational and is not a diagnosis or treatment advice.</em></p>
     `,
   },
   {
