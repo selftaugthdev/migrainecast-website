@@ -4966,67 +4966,50 @@ const posts: BlogPost[] = [
   },
   {
     slug: "postdrome-migraine-hangover",
-    title: "What a Postdrome 'Migraine Hangover' Actually Is",
-    excerpt:
-      "The headache is gone, but you still feel wrung out, foggy, and fragile. That's the postdrome — the fourth and most overlooked phase of a migraine attack.",
+    title: "Migraine Hangover: What to Do When the Pain Is Gone",
+    excerpt: "Migraine pain may ease before you feel like yourself again. Learn about postdrome, a simple recovery plan, when to seek help and what to log.",
     date: "July 27, 2026",
     category: "Science",
+    image: "/images/blog/migraine-postdrome-recovery-plan.png",
+    imageAlt: "Three planning steps after migraine pain eases: check symptoms, choose one gentle task or rest, then recheck; new or unusual symptoms need medical attention.",
+    editorial: {
+      dateModified: "2026-12-27",
+      exactTitle: true,
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      uncroppedImage: true,
+      cta: { heading: "Discover patterns in your migraine symptoms and recovery.", description: "Track migraine attacks and recovery in MigraineCast.", label: "Download MigraineCast free for iPhone" },
+    },
     content: `
-      <p>The pain has finally lifted. By most people's definition, the migraine is "over." But you still feel like you've been hit by a truck — foggy, drained, oddly fragile, maybe a little queasy, definitely not yourself. This isn't a new problem or a sign the migraine is coming back. It's the postdrome, sometimes informally called the "migraine hangover," and it's a real, recognized phase of the attack that simply doesn't involve head pain.</p>
-
-      <h2>The Fourth Phase</h2>
-
-      <p>Migraine attacks can involve up to four phases: prodrome, aura, headache, and postdrome — though not everyone experiences all of them, or experiences them the same way every time. We cover the first phase in detail in our <a href="/blog/prodrome-phase-why-you-ignore-it">prodrome guide</a>. Postdrome is the mirror image: instead of warning signs before the pain, it's residual symptoms after the pain has resolved.</p>
-
-      <p>Postdrome typically lasts anywhere from several hours to about two days, though duration varies significantly from person to person and even attack to attack. Some studies suggest it occurs in a majority of migraine attacks, even though it gets far less attention than the headache phase itself — largely because pain is what drives people to treatment, and postdrome, by definition, isn't painful.</p>
-
-      <h2>What Postdrome Actually Feels Like</h2>
-
-      <p>Commonly reported postdrome symptoms include:</p>
-
-      <ul>
-        <li><strong>Fatigue and exhaustion</strong> — a heavy, wrung-out tiredness disproportionate to activity level</li>
-        <li><strong>Cognitive fog</strong> — difficulty concentrating, slower thinking, trouble finding words</li>
-        <li><strong>Mood changes</strong> — low mood or, less commonly, a euphoric "relief" feeling</li>
-        <li><strong>Residual sensitivity</strong> — a lingering, milder version of light or sound sensitivity</li>
-        <li><strong>Neck stiffness or mild lingering head discomfort</strong> — different from the headache itself, more like soreness after strain</li>
-        <li><strong>Reduced appetite or mild nausea</strong></li>
-      </ul>
-
-      <p>The "hangover" comparison people reach for isn't just a figure of speech. Some imaging research has found altered brain activity patterns persisting into the postdrome phase, well after headache pain has resolved — evidence that the migraine process is still actively winding down even though the most obvious symptom is gone.</p>
-
-      <h2>Why Postdrome Gets Overlooked</h2>
-
-      <p>Because postdrome isn't painful, it's easy for both patients and, historically, researchers to treat it as an afterthought — "the migraine's over, I'm just tired." That framing can lead people to push through demanding tasks, drive, or make decisions during a period when cognitive processing is measurably still affected, and to underestimate how much recovery time an attack genuinely requires.</p>
-
-      <p>Recognizing postdrome as a real phase — not just tiredness, not weakness, not "being dramatic" — is often the first step toward actually planning around it, the same way people plan around the headache phase itself.</p>
-
-      <h2>How to Handle It</h2>
-
-      <p><strong>Build in recovery time.</strong> If your postdrome reliably runs a half-day to a full day, treat that window as part of the attack when planning, not as "back to normal already." Scheduling demanding meetings or decisions immediately after a migraine resolves often underestimates how much capacity is still recovering.</p>
-
-      <p><strong>Rehydrate and eat gently.</strong> Migraine attacks, and any vomiting or reduced intake during them, can leave you genuinely depleted. Water, electrolytes, and easy food support recovery more than pushing straight back into a normal routine.</p>
-
-      <p><strong>Ease back into light, not activity.</strong> Residual sensory sensitivity means a gradual return to normal brightness and noise levels tends to go better than an abrupt one.</p>
-
-      <p><strong>Track it alongside the headache.</strong> Logging how long your postdrome typically lasts — not just the headache — gives you a much more accurate picture of your total attack duration and recovery needs, which is useful information for your doctor as well as for your own planning.</p>
-
-      <blockquote>
-        <p>Understanding your full attack pattern — prodrome through postdrome — makes migraine feel less random and easier to plan around. MigraineCast helps you log and track the whole cycle, not just the pain. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>How long does migraine postdrome last?</h3>
-      <p>Postdrome typically lasts anywhere from a few hours to about two days after the headache pain itself has resolved, though this varies significantly between individuals and even between different attacks in the same person.</p>
-
-      <h3>Is postdrome the same as being tired after a migraine?</h3>
-      <p>It overlaps with tiredness but is a broader, distinct phase that can also include cognitive fog, mood changes, residual light or sound sensitivity, and mild nausea. Some research shows altered brain activity persisting through this phase, suggesting it's a genuine continuation of the migraine process rather than simple fatigue.</p>
-
-      <h3>Should I treat postdrome symptoms with medication?</h3>
-      <p>There's no specific medication targeted at postdrome the way there is for the headache phase — management is mostly supportive: rest, hydration, gentle food, and reduced sensory load. If postdrome is frequently severe or long-lasting for you, it's worth mentioning to your doctor as part of your overall migraine pattern.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p>Your head finally stops hurting, but you still feel foggy, exhausted, or unable to face a bright room. Can a migraine attack really continue after the headache has eased? Yes. This recovery phase is called postdrome, or a migraine hangover. It can affect your ability to function even when head pain is mild or absent.</p>
+      <p>Rather than treating the first pain-free hour as a deadline to catch up on everything, plan the next few hours around how you actually feel. Start small, leave room to rest, and check in again. There is no single recovery schedule that fits everyone.</p>
+      <h2>Why do I feel unwell after the pain stops?</h2>
+      <p>Migraine can involve several phases, and not everyone experiences all of them. As the main headache settles, fatigue, difficulty focusing, mild residual discomfort, nausea, and sensitivity to light or sound may remain. Some people feel a shift in mood or appetite, too. <a href="https://migrainetrust.org/news/postdrome-the-migraine-hangover/">The Migraine Trust describes postdrome</a> as part of the migraine attack rather than simply a reaction to the pain.</p>
+      <p>It is not possible to determine the cause of every lingering symptom from the timing alone. Sleep disruption, medication effects, another condition, or an ongoing headache may also matter. Familiar symptoms that gradually improve are different from a sudden new change. Do not assume unfamiliar symptoms are postdrome.</p>
+      <p>Read more about the phases of an attack in our guide to <a href="/blog/how-long-does-a-migraine-last">how long a migraine lasts</a>, and about the difficulty concentrating that can accompany migraine in our <a href="/blog/migraine-brain-fog">brain fog guide</a>.</p>
+      <h2>How long does a migraine hangover last?</h2>
+      <p>Recovery can take a few hours or extend into the next day or two. In a <a href="https://pubmed.ncbi.nlm.nih.gov/27335112/">2016 prospective electronic diary study</a> of people reporting non-headache symptoms during migraine, researchers observed recovery within 24 hours after the troublesome headache ended in 93% of the recorded attacks. The study also reported that the severity of the headache did not predict the duration of postdrome. This is a finding from a selected study population, not a deadline or prediction for an individual.</p>
+      <p>If you still feel unwell <a href="https://my.clevelandclinic.org/health/diseases/migraine-hangover-postdrome">more than 48 hours</a> after your usual headache settles, tell your healthcare provider. Seek advice sooner if symptoms are new, getting worse, or different from your normal pattern. An attack lasting longer than 72 hours also warrants urgent medical advice.</p>
+      <h2>A practical three-step plan for the next few hours</h2>
+      <p>You do not need to complete a long checklist while recovering. Try these three questions instead. This is a planning aid, not a clinical recovery scale or a test of whether your symptoms are safe.</p>
+      <h3>1. Check in before you start</h3>
+      <p>Ask yourself how much head pain remains, how well you can focus, whether light or sound still feels uncomfortable, and whether you feel steady enough for ordinary activities. If you feel drained, a quiet break, fluids, a regular meal if tolerated, and rest can be more realistic than trying to catch up. Talk to your clinician if you have questions about your existing migraine treatment plan.</p>
+      <h3>2. Pick one essential thing (or none)</h3>
+      <p>Decide what truly needs your attention today. For example, a short message to reschedule a meeting might be more helpful than attempting the meeting itself. If you feel comfortable, choose one optional, low-effort activity, such as a brief conversation or gentle stretching. Leave the other things on tomorrow’s list. Avoid driving or safety-critical tasks when dizziness, reduced concentration or visual symptoms make them unsafe.</p>
+      <h3>3. Recheck rather than push through</h3>
+      <p>After you rest or try a small activity, notice whether you feel better, similar, or worse. If symptoms are more noticeable, pause and adjust your plans. If you feel steadily better, you can gradually return to your usual routine as tolerated. There is no evidence that a specific number of minutes, a particular activity, or this worksheet guarantees recovery or prevents the next attack.</p>
+      <figure><img src="/images/blog/migraine-postdrome-recovery-plan.png" width="1200" height="675" alt="Three planning steps after migraine pain eases: check symptoms, choose one gentle task or rest, then recheck; new or unusual symptoms need medical attention." class="w-full h-auto object-contain rounded-xl" loading="lazy" decoding="async" /></figure>
+      <h2>What does this look like in a real day?</h2>
+      <p>These invented examples show how the same pain rating can lead to different choices.</p>
+      <p>Example A | 10:00: head pain has eased, but reading feels difficult and bright lights remain uncomfortable. Keep a short note of the symptoms, postpone the long video call, have a quiet break and reassess later.</p>
+      <p>Example B | 15:00: head pain is gone, focus and energy are improving, and ordinary light is comfortable. Try one small ordinary activity, with no obligation to finish the rest of the day’s plans.</p>
+      <p>Example C | The next morning: the usual headache has eased but you now notice a sudden unfamiliar problem with speech or weakness. That is not something to track and wait out. Seek emergency help.</p>
+      <h2>Record when the pain stops and when you feel like yourself again</h2>
+      <p>The end of the headache and the end of recovery may be two different times. Record both if you can. A simple note might say: “Pain eased 10:20, still tired and light-sensitive at 14:00, back to my usual energy the next morning.” If you are not sure when a phase ended, write unknown rather than inventing a time.</p>
+      <p>You can use a notebook, a phone note, or our <a href="/blog/how-to-record-partial-relief-when-pain-improves-but-light-sensitivity-or-nausea-sticks-around">guide to recording partial relief</a> if pain is improving but other symptoms remain. It is also worth noting ordinary days without these symptoms, and taking a short timeline to your clinician if recovery regularly interferes with life. These observations can reveal patterns, but they do not prove which factor caused an attack.</p>
+      <h2>When should I get medical help?</h2>
+      <p><a href="https://www.nhs.uk/conditions/migraine/">Seek emergency medical care</a> for a sudden extremely severe headache, new weakness or loss of sensation, new speech or vision problems, confusion, a seizure, or high fever with a stiff neck. Do not drive yourself. Follow your local emergency guidance. Contact your clinician for recurring, worsening, unusual, or prolonged recovery symptoms. Seek urgent advice if an attack lasts more than 72 hours or aura lasts over an hour.</p>
+      <p>A migraine diary cannot tell you whether a new symptom is dangerous. The recovery planner is for organizing familiar recovery experiences and for helping you describe them to a healthcare professional.</p>
+      <p>General information only, not medical advice. For diagnosis or treatment, consult a qualified healthcare professional.</p>
     `,
   },
   {

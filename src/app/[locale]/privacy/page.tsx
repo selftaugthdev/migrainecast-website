@@ -27,7 +27,7 @@ export default function PrivacyPolicyPage() {
             <h1 className="font-display text-[clamp(2rem,4vw,3rem)] font-normal leading-tight mb-4">
               MigraineCast – Privacy Policy
             </h1>
-            <p className="text-text-muted">Last updated: August 22, 2026</p>
+            <p className="text-text-muted">Last updated: December 27, 2026</p>
           </header>
 
           {/* Content */}
@@ -204,6 +204,28 @@ export default function PrivacyPolicyPage() {
               .
             </p>
 
+            <h3>Website PDF requests</h3>
+            <p>
+              When you request a free worksheet or planner through our website,
+              we collect your email address and the requested resource or form
+              to confirm your request and deliver the selected PDF. Our email
+              service may record when you requested or confirmed the email,
+              delivery or download status, and technical information such as
+              browser or IP information needed to deliver and protect the service.
+              The resource you request may indicate an interest in a health topic;
+              we use that choice to fulfil your request, not to infer a diagnosis
+              or create a marketing profile.
+            </p>
+            <p>
+              Requesting a PDF does not sign you up for a newsletter,
+              promotional emails, or user research. We use PDF-request
+              information to verify and provide the resource you choose,
+              troubleshoot delivery, and protect the service. We do not request
+              completed worksheets, medical records, diagnoses or symptom details
+              through these forms. Keep completed worksheets private on your
+              device or in print.
+            </p>
+
             <hr className="border-white/10 my-10" />
 
             <h2>2. How we use information</h2>
@@ -220,6 +242,7 @@ export default function PrivacyPolicyPage() {
               <li>Measure app performance and understand feature usage</li>
               <li>Diagnose crashes and technical problems</li>
               <li>Collect and respond to optional feedback</li>
+              <li>Confirm and fulfil website PDF requests</li>
               <li>
                 Recruit and contact people who voluntarily join user research
               </li>
@@ -253,11 +276,28 @@ export default function PrivacyPolicyPage() {
               <li>RevenueCat, for subscription and entitlement management</li>
               <li>AppFeedbackKit, for optional in-app feedback</li>
               <li>Open-Meteo, for weather information</li>
+              <li>
+                Kit Inc. (formerly ConvertKit), for website PDF request forms,
+                email confirmation, resource delivery, and related delivery
+                and security management. See the{" "}
+                <a href="https://kit.com/dpa">Kit Data Processing Addendum</a>
+                {" "}and{" "}
+                <a href="https://kit.com/privacy">Kit Privacy Policy</a>.
+              </li>
             </ul>
             <p>
               These providers may process information in countries other than
               your own. Their processing is governed by their privacy terms
               and applicable data-protection law.
+            </p>
+            <p>
+              Kit is based in the United States, and PDF-request information may
+              be processed there or in other countries by Kit and its service
+              providers. Kit&apos;s published Data Processing Addendum describes
+              safeguards for restricted transfers, including the European
+              Commission&apos;s Standard Contractual Clauses. You may contact us
+              for information about the transfer safeguards applicable to your
+              PDF-request information.
             </p>
 
             <hr className="border-white/10 my-10" />
@@ -268,6 +308,16 @@ export default function PrivacyPolicyPage() {
               provide the app, meet legal obligations, resolve disputes, and
               protect our rights. The exact period depends on the type of
               information and why it was collected.
+            </p>
+            <p>
+              For PDF requests, our retention policy is to remove unconfirmed
+              request records within 30 days of the request and fulfilled
+              request records within 90 days of fulfilment. We retain only the
+              minimum information needed for a specific legal, security, or
+              suppression purpose for longer, where necessary to meet legal
+              obligations, protect the service or respect a request not to be
+              contacted. These periods concern website PDF-request records,
+              not information separately provided for another purpose.
             </p>
             <p>
               We use reasonable technical and organizational measures intended
@@ -288,6 +338,16 @@ export default function PrivacyPolicyPage() {
               You can manage HealthKit, location, and other device permissions
               in iOS Settings. You can also use the app&apos;s available
               settings to manage or delete records.
+            </p>
+            <p>
+              You may contact us to exercise your applicable rights in relation
+              to a website PDF request. If you have concerns about how your
+              information is handled, you may also have the right to lodge a
+              complaint with your local data protection authority. In Belgium,
+              this is the{" "}
+              <a href="https://www.gegevensbeschermingsautoriteit.be/">
+                Gegevensbeschermingsautoriteit / Autorité de protection des données
+              </a>.
             </p>
 
             <hr className="border-white/10 my-10" />
@@ -317,6 +377,13 @@ export default function PrivacyPolicyPage() {
               separate service providers, identify which type of submission
               you want deleted and provide the email address or other
               information used when submitting it.
+            </p>
+            <p>
+              To request deletion of website PDF-request information, identify
+              the email address used to request the file. Do not send completed
+              worksheets or health details. Website PDF-request records are
+              separate from your app account. Deleting your app account or the
+              app itself does not automatically delete those separate records.
             </p>
             <p>
               Deleting the app alone removes local app data from that device

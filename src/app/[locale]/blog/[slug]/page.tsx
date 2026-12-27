@@ -1,3 +1,5 @@
+import { BlogEmailSignup } from "@/components/BlogEmailSignup";
+import { getPostdromeSignup } from "@/lib/leadMagnetForms";
 import { BlogConversionCTA } from "@/components/BlogConversionCTA";
 import { Background } from "@/components/Background";
 import { FoodWeatherTrackingCallout } from "@/components/FoodWeatherTrackingCallout";
@@ -91,6 +93,7 @@ export default async function BlogPostPage({ params }: Props) {
   const canonicalLocale = localesForPath(path).includes(locale) ? locale : localesForPath(path)[0];
   const canonical = localizedUrl(path, canonicalLocale);
   const editorial = post.editorial;
+  const postdromeSignup = getPostdromeSignup(slug, locale);
   const breadcrumbs = [
     { name: "Home", url: localizedUrl("/", canonicalLocale) },
     { name: "Blog", url: localizedUrl("/blog", canonicalLocale) },
@@ -215,8 +218,8 @@ export default async function BlogPostPage({ params }: Props) {
             </p>
           </header>
 
-          {/* Article image */}
-          <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#15132d] mb-12 shadow-[0_20px_70px_rgba(37,33,92,0.18)]">
+          {/* The postdrome illustration appears at its relevant step in the article. */}
+          {slug !== "postdrome-migraine-hangover" && <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#15132d] mb-12 shadow-[0_20px_70px_rgba(37,33,92,0.18)]">
             <Image
               src={post.image ?? "/hero-bg.jpg"}
               alt={post.imageAlt ?? `${post.title} — MigraineCast`}
@@ -228,7 +231,7 @@ export default async function BlogPostPage({ params }: Props) {
             {!editorial?.uncroppedImage && (
               <div className="absolute inset-0 bg-gradient-to-t from-[#15132d]/35 via-transparent to-transparent pointer-events-none" />
             )}
-          </div>
+          </div>}
 
           {/* Content */}
           {intro ? (
@@ -244,6 +247,8 @@ export default async function BlogPostPage({ params }: Props) {
           {editorial?.aiDisclosure && (
             <p className="mt-8 text-sm text-text-muted">{editorial.aiDisclosure}</p>
           )}
+
+          {postdromeSignup && <BlogEmailSignup form={postdromeSignup} />}
 
           {/* Article authors should not embed a separate App Store CTA in the body. */}
           {/* App CTA */}
