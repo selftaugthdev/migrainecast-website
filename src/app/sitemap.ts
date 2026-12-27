@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/weather-course", changeFrequency: "monthly", priority: 0.7 },
     { path: "/agents", changeFrequency: "monthly", priority: 0.6 },
     { path: "/tools", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/tools/barometric-pressure-calculator", changeFrequency: "monthly", priority: 0.8 },
     { path: "/tools/pressure-journal", changeFrequency: "monthly", priority: 0.8 },
     { path: "/research/air-pressure-2025", changeFrequency: "yearly", priority: 0.7 },
     { path: "/tools/weather-trigger-checker", changeFrequency: "monthly", priority: 0.8 },

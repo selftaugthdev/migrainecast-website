@@ -18,6 +18,14 @@ export async function generateMetadata({
 
 const tools = [
   {
+    href: "/tools/barometric-pressure-calculator",
+    title: "Barometric Pressure Calculator & Graph",
+    description: "Convert hPa, mbar and inHg, graph your own readings, and calculate pressure changes or rates using actual timestamps. No weather request or signup.",
+    badge: "Free calculator",
+    badgeColor: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20",
+    icon: <svg viewBox="0 0 24 24" className="h-6 w-6 fill-none stroke-current stroke-[1.5]" aria-hidden="true"><path d="M3 19V5M3 19h18M5 10l5 4 5-6 6 3"/><circle cx="15" cy="8" r="1.5"/></svg>,
+  },
+  {
     href: "/tools/pressure-journal",
     title: "Pressure & Migraine Journal",
     description: "Compare pressure readings on migraine and symptom-free days, using a worked example or your own private entries.",
