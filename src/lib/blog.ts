@@ -7589,73 +7589,88 @@ const posts: BlogPost[] = [
   },
   {
     slug: "cgrp-migraine-treatments",
-    title: "CGRP Migraine Treatments: What They Target and Who They May Help",
-    excerpt:
-      "CGRP-targeting medications were the first preventive treatments designed specifically for migraine. Here's what CGRP is, the different types of treatments, and who they're for.",
+    title: "CGRP Migraine Treatments: What to Know and Ask",
+    excerpt: "Trouble breathing, throat swelling or faintness following a medicine? Get emergency help immediately. Learn what to discuss before considering CGRP migraine treatment.",
     date: "September 24, 2026",
     category: "Science",
+    image: "/hero-bg.jpg",
+    imageAlt: "MigraineCast CGRP migraine treatment article",
+    editorial: {
+      dateModified: "2026-12-29",
+      exactTitle: true,
+      metaDescription: "Learn how CGRP migraine treatments work, who may benefit, key safety warnings, and what to discuss with your clinician before starting preventive treatment.",
+      safetyNotice: ["Get emergency medical help immediately if you develop difficulty breathing, swelling of the tongue or throat, or faintness following a medicine. Do not drive yourself or wait for symptoms to settle. If you have constipation accompanied by intense or persistent abdominal pain, vomiting or marked bloating, seek urgent medical care. Serious reactions can occur even after previous treatment has been tolerated. See current medicine-specific safety information below."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading":"For routine follow-up only","description":"Prepare for your next appointment. Log your migraine days, symptoms and treatment response in one place with MigraineCast.","label":"Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>For decades, migraine prevention relied on medications originally developed for other conditions: blood pressure drugs, antidepressants, and anti-seizure medications. Then came treatments targeting CGRP, the first preventive medications designed specifically for migraine.</p>
+      <p>If your migraine attacks are disrupting work, sleep or family life, you may have heard about treatments that target CGRP. They can reduce the number of migraine days for some people, but they are not a cure and they are not suitable for everyone. Understanding the different options, their risks and what you want to improve helps you have a more useful conversation with your clinician.</p>
 
-      <h2>What CGRP Is</h2>
+      <h2>What is CGRP, and why is it a treatment target?</h2>
 
-      <p>CGRP (calcitonin gene-related peptide) is a protein released by trigeminal nerve endings. During migraine, CGRP levels rise. It widens blood vessels, promotes inflammation, and transmits pain signals. Blocking CGRP reduces migraine activity in many people.</p>
+      <p>Calcitonin gene-related peptide (CGRP) is a signaling molecule involved in the nerve pathways implicated in migraine. Reducing the action of CGRP can lessen migraine frequency for many people. Migraine is a complex neurological condition, however. CGRP is one therapeutic target, not a blood test that tells you whether an attack is coming or a single explanation for every person’s migraine.</p>
 
-      <p>For the science of how trigeminal nerves drive migraine, see our <a href="/blog/trigeminal-nerve-and-migraine">trigeminal nerve guide</a> and <a href="/blog/vasodilation-and-migraines">vasodilation explainer</a>.</p>
+      <h2>CGRP antibodies and gepants: what is the difference?</h2>
 
-      <h2>Two Main Types</h2>
+      <p>Monoclonal antibodies are injectable preventive medicines. Erenumab targets the CGRP receptor; fremanezumab, galcanezumab and eptinezumab bind CGRP itself. Several are administered under the skin, while eptinezumab is delivered by an intravenous infusion in a healthcare setting. Your clinician will explain the schedule and training for the specific product.</p>
 
-      <p><strong>Monoclonal antibodies.</strong> These are lab-made antibodies that either bind CGRP itself or block its receptor. Examples include erenumab, fremanezumab, galcanezumab, and eptinezumab. Most are given as self-injections monthly or quarterly. Eptinezumab is given by IV infusion every three months.</p>
+      <p>Gepants are smaller molecules that act at the CGRP receptor. Certain gepants are approved for prevention, certain ones for acute attacks, and some for both. They are not interchangeable. Our separate <a href="/blog/gepants-for-migraine">guide to gepants for migraine</a> explains this class and its particular warnings. Your local product information determines indications, age eligibility and instructions.</p>
 
-      <p><strong>Gepants.</strong> Small-molecule pills or sprays that block the CGRP receptor. Some treat attacks, some prevent them. See our <a href="/blog/gepants-for-migraine">plain-English guide to gepants</a>.</p>
+      <h2>Who might benefit from a preventive CGRP treatment?</h2>
 
-      <h2>Who They May Help</h2>
+      <p>The <a href="https://pubmed.ncbi.nlm.nih.gov/38466028/">2024 American Headache Society statement</a> supports considering CGRP-targeted preventives alongside other initial preventive choices. The <a href="https://pubmed.ncbi.nlm.nih.gov/42673606/">AAN and AHS joint 2026 guideline</a> emphasizes making decisions together, taking into account attack frequency, effects on daily activities, evidence, adverse effects, preference, and access. Established preventive treatments remain useful options too.</p>
+
+      <p>Prescribing criteria and reimbursement vary by country, insurer and medicine. Some people may need to document previous treatment trials to obtain coverage. Ask a clinician whether prevention is appropriate, which options fit your medical history and what coverage rules apply. A recommendation from one professional society is not a universal rule or an entitlement to coverage.</p>
+
+      <h2>Which side effects and precautions should I discuss?</h2>
+
+      <p>Side effects differ among products. Injection-site reactions and constipation are possible. Some intravenous medicines can cause infusion or allergic reactions. Current U.S. product labels for <a href="https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b998ed05-94b0-47fd-b28f-cddd1e128fd8&amp;type=display">erenumab (Aimovig)</a> and <a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79065861-6aa5-4d1f-829f-3a6471286b36">eptinezumab (Vyepti)</a> include specific warnings about severe constipation, raised blood pressure and Raynaud’s phenomenon, when circulation symptoms affect the fingers or toes. These reports do not establish how often the events occur for every person or every medicine.</p>
+
+      <p>Tell your clinician about high blood pressure, heart or blood vessel disease, Raynaud’s, persistent constipation, previous allergic reactions, other medicines, and pregnancy, plans for pregnancy or breastfeeding. The evidence for use during pregnancy or while nursing is limited, and certain treatments have not been well studied in people with significant cardiovascular disease. Decisions require individual assessment; do not assume that a more targeted medicine is automatically safer for you.</p>
+
+      <p>Contact your prescriber promptly about new or worsening constipation, increases in blood pressure, or new episodes of painful or unusually cold or discolored fingers or toes. Your medicine’s instructions may advise a treatment change for particular side effects. Follow the specific instructions and ask the prescriber what to do before the next administration. Do not wait for a routine follow-up if you develop a worrying reaction. For serious allergic reactions or severe abdominal symptoms, seek immediate care as described above.</p>
+
+      <h2>How will I know whether it is helping?</h2>
+
+      <p>Your clinician may recommend an assessment after a period of treatment rather than judging one good or bad week. For example, the <a href="https://www.ema.europa.eu/en/documents/product-information/aimovig-epar-product-information_en.pdf">EU erenumab leaflet</a> advises discussing lack of benefit after three months with your doctor. Timelines vary by medicine and person. Contact the prescriber earlier if side effects are concerning and do not adjust the dose or schedule yourself.</p>
+
+      <p>In addition to monthly migraine days, discuss how severe attacks are, how often you need acute treatment and whether you can return to your usual activities. Compare similar recording periods, and flag days without an entry rather than counting them as symptom-free. A diary supports the discussion but cannot by itself prove a medication caused a change, and weather data cannot reliably subtract an effect from the comparison.</p>
+
+      <p>For a detailed example of a comparison with an uneven baseline, see <a href="/blog/how-to-review-a-new-preventive-treatment-when-your-migraine-pattern-already-varies-month-to-month">how to review a preventive treatment</a> and <a href="/blog/counting-migraine-days-vs-attacks-a-plain-english-walkthrough-with-a-sample-month">how to count migraine days rather than attacks</a>.</p>
+
+      <h2>A practical CGRP appointment checklist</h2>
+
+      <p>Bring your current medication list, previous treatments and any diary you already keep. If you want a simple way to prepare, write answers to these six questions in your phone or on paper:</p>
+
+      <ol>
+        <li>How many days with migraine symptoms did I record in the last month? How many days are unknown?</li>
+        <li>What would a worthwhile improvement mean for me (fewer painful days, fewer missed commitments, less need for rescue treatment)?</li>
+        <li>Which existing conditions, medicines and previous side effects should my clinician take into account?</li>
+        <li>For this particular CGRP medicine, what symptoms require a call to the prescriber, urgent care or emergency help?</li>
+        <li>When should we review the benefit, and what should I record between appointments?</li>
+        <li>What will treatment cost, what are the coverage requirements, and who should I contact about access or administration?</li>
+      </ol>
+
+      <p>Example (fictional): a person reports 12 migraine days before treatment and 8 during a later comparable month, with all days recorded. They also report two evenings disrupted by constipation. Both the possible benefit and the new symptom matter in the clinical review. This is not a treatment target, a response threshold, or evidence that the medication caused either change.</p>
+
+      <h2>Can I combine CGRP treatments with other migraine medicines?</h2>
+
+      <p>In some circumstances a specialist may consider combination prevention or prescribe a separate acute option. The suitability depends on the specific medicines, interactions, side effects, local guidance and your health history. Ask about your individual plan, including what to do during an attack, rather than taking an extra dose or combining treatments on your own.</p>
+
+      <p><em>This article provides general education, not individual medical advice. For migraine diagnosis or treatment decisions, consult a qualified healthcare professional.</em></p>
+
+      <h2>Sources</h2>
+
       <ul>
-        <li>People with episodic or chronic migraine who need prevention</li>
-        <li>People who didn't respond to or couldn't tolerate older preventive medications</li>
-        <li>People with frequent attacks affecting work, family, or quality of life</li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/38466028/">American Headache Society, 2024 position statement (PubMed)</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/42673606/">American Academy of Neurology and American Headache Society, 2026 guideline (PubMed)</a></li>
+        <li><a href="https://americanheadachesociety.org/news/updated-guideline-on-migraine-prevention-medications-for-adults">American Headache Society, September 2026 guideline summary</a></li>
+        <li><a href="https://americanmigrainefoundation.org/resource-library/which-targeted-treatment-should-you-try-for-migraine-prevention/">American Migraine Foundation, targeted preventive treatments (2025)</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/35690723/">European Headache Federation guideline, 2022 (PubMed)</a></li>
+        <li><a href="https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=b998ed05-94b0-47fd-b28f-cddd1e128fd8&amp;type=display">Aimovig, current U.S. prescribing information (DailyMed)</a></li>
+        <li><a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79065861-6aa5-4d1f-829f-3a6471286b36">Vyepti, current U.S. prescribing information (DailyMed, December 2026 revision)</a></li>
+        <li><a href="https://www.ema.europa.eu/en/documents/product-information/aimovig-epar-product-information_en.pdf">Aimovig, EU product information and patient leaflet (EMA)</a></li>
       </ul>
-
-      <p>Insurance requirements in some places mean you may need to try older preventives first.</p>
-
-      <h2>What to Expect</h2>
-
-      <p>In clinical trials, many people had a meaningful reduction in monthly migraine days, and some had a much larger response. Others didn't respond. It can take a few months to judge whether a treatment is working, so doctors usually recommend giving it time.</p>
-
-      <h2>Side Effects</h2>
-      <ul>
-        <li>Injection-site reactions</li>
-        <li>Constipation, particularly with some antibodies</li>
-        <li>Possible blood pressure increases with some, so blood pressure is often monitored</li>
-        <li>Generally well tolerated in trials</li>
-      </ul>
-
-      <p>Because CGRP is involved in blood vessel function, people with significant cardiovascular disease and those who are pregnant or planning pregnancy should discuss risks carefully with their doctor. Long-term data continues to accumulate.</p>
-
-      <h2>Combining With Other Treatments</h2>
-
-      <p>CGRP treatments are sometimes combined with other preventives, like <a href="/blog/botox-for-chronic-migraine">Botox for chronic migraine</a>, and are compatible with many acute treatments. Your doctor will build a plan that fits.</p>
-
-      <h2>Measuring Whether It's Working</h2>
-
-      <p>The only way to know if a preventive works is to compare your migraine days before and after. Without records, it's easy to misjudge, especially when one bad week colors your memory. Logging attacks in MigraineCast gives you a monthly baseline before you start and a clear comparison afterward. Because the app also tracks weather, you can account for a stormy month that might otherwise make a good treatment look less effective.</p>
-
-      <blockquote>
-        <p>Know your baseline before you start a new treatment. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>What does CGRP do in migraine?</h3>
-      <p>CGRP is released by trigeminal nerves during migraine and contributes to blood vessel widening, inflammation, and pain signaling.</p>
-
-      <h3>How long do CGRP treatments take to work?</h3>
-      <p>Some people notice improvement within the first month, but doctors typically recommend about three months to judge effectiveness.</p>
-
-      <h3>Are CGRP injections safe?</h3>
-      <p>They were generally well tolerated in clinical trials. Common side effects include injection-site reactions and constipation. Your doctor will review your history, including cardiovascular health and pregnancy plans.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
     `,
   },
   {
