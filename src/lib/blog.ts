@@ -7675,77 +7675,98 @@ const posts: BlogPost[] = [
   },
   {
     slug: "botox-for-chronic-migraine",
-    title: "Botox for Chronic Migraine: What the Treatment Process Is Really Like",
-    excerpt:
-      "Botox is an approved preventive treatment for chronic migraine. Here's who qualifies, what happens at an appointment, how long it takes to work, and what people commonly experience.",
+    title: "Botox for Chronic Migraine: What to Expect",
+    excerpt: "More headache days than headache-free days? If chronic migraine is disrupting your life, your clinician may discuss Botox (onabotulinumtoxinA), a prescription preventive treatment for some adults. It is not a treatment for an attack that is already happening, and it does not help everyone. Knowing what an appointment involves, which symptoms require attention and how to measure progress can make your treatment discussion less overwhelming.",
     date: "September 25, 2026",
     category: "Tips",
+    image: "/hero-bg.jpg",
+    imageAlt: "MigraineCast article about Botox for chronic migraine",
+    editorial: {
+      dateModified: "2026-12-30",
+      exactTitle: true,
+      metaDescription: "Learn who Botox may help, what a chronic migraine treatment visit involves, which side effects need urgent attention, and how to track your response.",
+      safetyNotice: ["IMPORTANT: After a botulinum toxin treatment, get emergency medical help immediately if you develop trouble breathing, swallowing or speaking, or signs of a severe allergic reaction, such as throat swelling or faintness. Rare but serious effects can develop well after the appointment, including days or weeks later. Do not drive yourself or wait to see whether these symptoms settle. New widespread weakness also needs prompt medical assessment."],
+      author: {"name":"MigraineCast","type":"Organization","url":"https://www.migrainecast.app"},
+      cta: {"heading":"For routine follow-up only","description":"Record headache days, symptoms and treatment response in MigraineCast for your next planned appointment. The app cannot determine whether treatment is appropriate or replace medical care.","label":"Download MigraineCast free for iPhone"},
+    },
     content: `
-      <p>Botox (onabotulinumtoxinA) is best known as a cosmetic treatment, but it's also an approved preventive treatment for chronic migraine. For many people, the idea of dozens of injections around the head sounds intimidating. Knowing what to expect can make it less so.</p>
+      <h2>Who is Botox for?</h2>
 
-      <h2>Who It's For</h2>
+      <p>The <a href="https://ichd-3.org/1-migraine/1-3-chronic-migraine/">International Classification of Headache Disorders</a> describes chronic migraine as headache on at least 15 days a month over more than three months, with migraine features on at least eight days per month. A clinician applies the full diagnostic criteria and considers other possible explanations. Counting individual attacks is not the same as counting headache days, especially when symptoms last across midnight.</p>
 
-      <p>Botox is approved for <strong>chronic migraine</strong>, meaning headaches on 15 or more days per month for more than three months, with at least eight of those days having migraine features. It hasn't been shown to be effective for episodic migraine (fewer than 15 headache days per month).</p>
+      <p>The <a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6f42753-d31e-4b23-8da0-4b990fee4b38">U.S. prescribing information</a> authorizes BOTOX for headache prevention in adults with chronic migraine; evidence has not established safety and efficacy for episodic migraine prevention. Other botulinum toxin products are not automatically interchangeable. This is different from a cosmetic injection.</p>
 
-      <p>If your headaches have become frequent due to <a href="/blog/medication-overuse-headache">medication overuse</a>, your doctor may address that alongside or before starting Botox.</p>
+      <p>Access and reimbursement depend on where you live and your coverage. For example, <a href="https://www.nice.org.uk/guidance/ta260/resources/botulinum-toxin-typea-for-the-prevention-of-headaches-in-adults-with-chronic-migraine-pdf-82600545273541#page=4">NICE TA260 in England</a> requires unsuccessful, unsuitable or poorly tolerated trials of at least three other preventive medicines, with medication overuse appropriately addressed. Other health systems and insurers use different rules. Ask your clinician and insurer about local eligibility, costs and documentation before booking.</p>
 
-      <h2>How It Works</h2>
+      <h2>What happens at the first appointment?</h2>
 
-      <p>Botox is thought to work in migraine by blocking the release of pain-signaling chemicals, including CGRP, from nerve endings in the head and neck. This may reduce sensitization of pain pathways over time. It's not primarily about relaxing muscles, though that may help some people too.</p>
+      <p>A trained healthcare professional first assesses whether the treatment is appropriate. They will review your headache history, other illnesses, medicines and previous preventive treatments. In a medical setting, the migraine protocol involves a series of small injections in muscles around the head and neck. Appointments are generally short, although the consultation and actual procedure time vary. Clinicians commonly repeat treatment about every 12 weeks; your own schedule is determined by the treating professional.</p>
 
-      <h2>What an Appointment Is Like</h2>
+      <p>The medicine changes nerve signaling at the injection sites. Researchers also believe it reduces pain-related signaling in pathways involved in migraine. That is a proposed explanation for its preventive effect, not proof that muscle tension or a single chemical causes your attacks.</p>
+
+      <p>Before the appointment, ask what the clinic wants you to do before and after the procedure, whether you need transportation, what you may feel during it, and whom to contact about side effects. Arrange a less demanding afternoon if that suits you. Never attempt to give the injections yourself.</p>
+
+      <h2>When might you notice a difference?</h2>
+
+      <p>Some people report changes within the first treatment cycle. For others, the pattern takes longer to become clear, and some do not benefit. The <a href="https://pubmed.ncbi.nlm.nih.gov/20487038/">pivotal pooled PREEMPT trials</a> randomized 1,384 adults. At 24 weeks, average headache-day reductions were 8.4 with onabotulinumtoxinA and 6.6 with placebo: an average additional difference of 1.8 days per 28 days. That includes meaningful individual variation; the averages cannot tell you what your own outcome will be.</p>
+
+      <p>A specialist often evaluates response over two or three cycles, considering effects on daily activities, intensity and adverse effects as well as frequency. The <a href="https://link.springer.com/article/10.1186/s10194-018-0921-8">European Headache Federation consensus</a> recommends a structured review over the first two or three cycles. A poor response or adverse effects may prompt an earlier review. Do not independently stop, extend or alter a prescribed treatment schedule.</p>
+
+      <h2>What side effects should you discuss?</h2>
+
+      <p>Clinical trials and product information report neck discomfort, stiffness, temporary muscle weakness, eyelid drooping, headache and soreness at the injection site. Not everyone experiences these effects. Tell the treating team about new or concerning symptoms; contact them promptly if the headache becomes substantially worse or symptoms interfere with normal activity. The emergency warning at the beginning of this guide applies whenever breathing, swallowing or speech becomes difficult.</p>
+
+      <p>The U.S. label carries a boxed warning about effects that may spread beyond the area treated. It also identifies allergy to a botulinum toxin preparation or its components and infection at a proposed injection site as reasons not to administer it. Discuss any existing swallowing or breathing difficulties, neuromuscular disease, previous toxin injections, allergies, pregnancy plans, pregnancy or breastfeeding. The safety evidence during pregnancy and breastfeeding is limited, so the clinician must weigh the circumstances. Some medicines can interact, including certain antibiotics or medicines affecting muscle activity. Provide a complete medication and supplement list.</p>
+
+      <p>If you also take other migraine treatments, do not assume combinations are always safe or suitable. Your clinician or pharmacist can check interactions and your existing acute-treatment plan. See <a href="/blog/medication-overuse-headache">our guide to medication-overuse headache</a> and the <a href="/blog/cgrp-migraine-treatments">overview of CGRP migraine treatments</a> for related questions to discuss.</p>
+
+      <h2>How to tell whether treatment is helping</h2>
+
+      <p>Instead of judging a preventive treatment by the next bad day, use comparable time windows and bring the results to your clinician. Start with a record of the 28 days before the first appointment if you already have one. During treatment, record headache days, migraine-feature days if identified, acute-medication-use days, missed activities, side effects and gaps in tracking. Mark days with no headache separately from days you forgot to record. A diary is useful even if the record is incomplete.</p>
+
+      <p>A fictional example: before treatment, a person recorded 20 headache days across a complete 28-day period. In a later complete 28-day period, they recorded 14 headache days, six fewer (30% fewer than baseline). Their usual activities were disrupted on eight days rather than 13, but they also noticed neck stiffness. In a different period with six unrecorded days, a seemingly lower total could not be compared confidently. None of these numbers is a prediction or a diagnosis.</p>
+
+      <p>Bring both benefits and problems to your treatment review. Weather, sleep, other medications and routines may change between months. Note relevant changes for context, but do not assume they explain the outcome or use them to calculate a corrected efficacy score. Read <a href="/blog/how-to-review-a-new-preventive-treatment-when-your-migraine-pattern-already-varies-month-to-month">our guide to reviewing preventive treatment when your migraine pattern already varies month to month</a>.</p>
+
+      <h2>Five questions to take to your appointment</h2>
+
+      <ol>
+
+        <li>Does my headache history meet the criteria for this treatment?</li>
+
+        <li>Which risks or interactions matter for my medical history?</li>
+
+        <li>What should I expect on treatment day, and who should I contact about concerning symptoms?</li>
+
+        <li>Which measures will we use to judge improvement, and when will we review them?</li>
+
+        <li>What are the local coverage requirements and alternative preventive options if this treatment is not suitable?</li>
+
+      </ol>
+
+      <p>A short record of headache days, treatment response and the impact on your life can make these conversations much more specific. A diary can support your discussion, but an app score cannot determine whether treatment is appropriate.</p>
+
+      <p><em>This article provides general education, not individual medical advice. For diagnosis, treatment and changes to your care plan, consult a qualified healthcare professional. A sudden extremely severe headache or new neurological symptoms such as weakness or speech difficulty require emergency assessment, whether or not you have had migraine before.</em></p>
+
+      <h2>Sources</h2>
+
       <ul>
-        <li><strong>Number of injections:</strong> The standard protocol involves 31 small injections in specific spots across the forehead, temples, back of the head, neck, and shoulders. Some doctors add more in areas of pain.</li>
-        <li><strong>Time:</strong> The injections themselves usually take about 15 minutes.</li>
-        <li><strong>Sensation:</strong> Most people describe quick pinches or stings. Very fine needles are used. Some areas, like the temples, can be more sensitive.</li>
-        <li><strong>After:</strong> Most people can return to normal activities right away.</li>
-        <li><strong>Frequency:</strong> Treatments are repeated every 12 weeks.</li>
+
+        <li><a href="https://ichd-3.org/1-migraine/1-3-chronic-migraine/">International Headache Society: chronic migraine diagnostic criteria (ICHD-3).</a></li>
+
+        <li><a href="https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6f42753-d31e-4b23-8da0-4b990fee4b38">DailyMed: U.S. BOTOX prescribing information, sections 1.3, 4–8, 14 and medication guide.</a></li>
+
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/20487038/">Dodick et al. (2010): pooled randomized PREEMPT trial, PMID 20487038.</a></li>
+
+        <li><a href="https://link.springer.com/article/10.1186/s10194-018-0921-8">European Headache Federation (2018): consensus guideline on use of onabotulinumtoxinA.</a></li>
+
+        <li><a href="https://www.nice.org.uk/guidance/ta260/resources/botulinum-toxin-typea-for-the-prevention-of-headaches-in-adults-with-chronic-migraine-pdf-82600545273541#page=4">NICE TA260: recommendations and technology appraisal, sections 1 and 4.</a></li>
+
+        <li><a href="https://americanmigrainefoundation.org/resource-library/faq-botox-for-migraine/">American Migraine Foundation (2021): frequently asked questions about Botox for migraine.</a></li>
+
+        <li><a href="https://www.nhs.uk/conditions/migraine/">NHS: migraine and emergency symptoms.</a></li>
+
       </ul>
-
-      <h2>When It Starts Working</h2>
-
-      <p>Some people notice improvement after the first round, but it often takes two to three treatment cycles, around six months, to judge effectiveness. Benefits may increase with continued treatment.</p>
-
-      <h2>Common Side Effects</h2>
-      <ul>
-        <li>Neck pain or stiffness</li>
-        <li>Temporary neck weakness</li>
-        <li>Injection-site pain</li>
-        <li>Drooping eyelid or eyebrow in some cases, usually temporary</li>
-        <li>Headache shortly after injections</li>
-      </ul>
-
-      <p>Serious side effects are rare. Tell your doctor about any trouble swallowing, breathing, or speaking.</p>
-
-      <h2>Tips for Your First Appointment</h2>
-      <ul>
-        <li>Eat beforehand and stay hydrated</li>
-        <li>Wear a top that leaves your neck and shoulders accessible</li>
-        <li>Plan a calm afternoon in case of a post-injection headache</li>
-        <li>Bring a cold pack for any tenderness. See <a href="/blog/cold-therapy-migraine">cold therapy for migraine</a></li>
-        <li>Check insurance coverage in advance, which often requires documentation of headache days and prior treatments</li>
-      </ul>
-
-      <h2>Documenting Headache Days</h2>
-
-      <p>Botox approval and coverage usually depend on proving you have chronic migraine. That means clear records of headache days. Later, judging whether Botox is working depends on the same records. MigraineCast makes that easier: log your attacks, and the Download Report in Insights gives you a summary to share with your doctor and insurer. Because weather tracking is built in, you can also see whether bad months had unusual weather that might explain a temporary spike.</p>
-
-      <blockquote>
-        <p>Build the headache diary your doctor and insurer want to see. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Does Botox work for migraines?</h3>
-      <p>Botox is an approved and effective preventive treatment for chronic migraine in many people. It hasn't been shown to help episodic migraine.</p>
-
-      <h3>How many Botox injections for migraine?</h3>
-      <p>The standard protocol uses 31 injections across the head, neck, and shoulders, repeated every 12 weeks.</p>
-
-      <h3>How long does it take for Botox to work for migraines?</h3>
-      <p>Some people notice benefit after the first session, but it often takes two to three treatment cycles, about six months, to fully judge results.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
     `,
   },
   {
