@@ -3301,60 +3301,75 @@ const posts: BlogPost[] = [
   },
   {
     slug: "why-do-headaches-happen-before-rain",
-    title: "Why Do Headaches Happen Before Rain? The Science Behind the Folk Wisdom",
-    excerpt:
-      "\"I can feel rain coming in my head\" sounds like folklore — but there's a real atmospheric mechanism behind it. Rain doesn't cause the headache. What happens before the rain does.",
+    title: "Why Do Headaches Happen Before Rain?",
+    excerpt: "Your head starts hurting and the sky still looks clear. Hours later, it rains. Could the approaching weather have something to do with your headache? Yes, changes in weather, including air pressure, may coincide with migraine attacks in some people. But rain itself, a falling barometer or a particular number on a forecast cannot establish why an individual attack started.",
     date: "July 11, 2026",
     category: "Science",
+    image: "/hero-bg.jpg",
+    imageAlt: "",
+    editorial: {
+      dateModified: "2026-12-31",
+      exactTitle: true,
+      metaDescription: "Headaches before rain may coincide with changing pressure and weather. Learn what research says, how to check your own pattern, and when to seek help.",
+      safetyNotice: ["Do not assume a new or unusual headache is caused by weather. Seek emergency help for an abrupt, extremely severe headache, new weakness or numbness, new difficulty speaking, sudden confusion, loss of vision, a seizure, or a high fever with a stiff neck. If your headaches are new, becoming more frequent or changing in character, arrange medical assessment."],
+      author: {"name":"MigraineCast","type":"Organization","url":"https://www.migrainecast.app"},
+    },
     content: `
-      <p>For centuries, people have claimed they could feel rain coming — in their joints, their sinuses, their heads. It sounds like folklore. But for migraine sufferers, there's a real, measurable mechanism behind it, and understanding it changes how you manage rainy weeks.</p>
+      <p>Source: <a href="https://www.nhs.uk/symptoms/headaches/">NHS headache guidance</a>.</p>
 
-      <p>The short version: rain doesn't cause the headache. The atmospheric change that <em>produces</em> the rain does — and it happens first.</p>
+      <h2>Why might the pain start before the rain?</h2>
 
-      <h2>Rain Is the End of the Story, Not the Beginning</h2>
+      <p>Weather systems can change the conditions around you before the first raindrops fall. As air masses meet, the pressure, wind, temperature and moisture can shift. Clouds and precipitation can develop in different parts of a front, sometimes ahead of the surface boundary. The <a href="https://www.weather.gov/lmk/basic-fronts">National Weather Service</a> explains why different fronts behave differently; there is no fixed number of hours between the start of a pressure change and rain at your location.</p>
 
-      <p>Rain generally arrives with low-pressure systems and weather fronts. Before any of that moisture reaches the ground, the barometric pressure in your area starts to fall — typically beginning 24 to 48 hours ahead of the rain itself.</p>
+      <p>If you live with migraine, that timing can feel familiar. You might notice head pain, nausea or sensitivity to light on a day when a low-pressure system approaches. Other times a rainy afternoon passes without any symptoms. A weather forecast can describe conditions outside, but it does not measure what is happening in your nervous system.</p>
 
-      <p>That falling pressure is the leading suspect in weather-triggered migraines. Research on weather-sensitive migraine patients — including well-known Japanese studies — has associated even modest pressure drops with attack onset. The inner ear appears to play a role in detecting these shifts, feeding into the trigeminal nerve system that sits at the heart of migraine pain. We break down the full mechanism in our <a href="/blog/barometric-pressure-science">barometric pressure deep dive</a>.</p>
+      <h2>What does the research actually show?</h2>
 
-      <p>So the sequence looks like this: pressure starts falling → sensitive nervous systems react → headache begins → <em>then</em> the rain arrives. From the inside, it feels like you predicted the rain. In reality, your head and the rain are both responding to the same underlying cause, and your head responded faster.</p>
+      <p>Evidence is mixed. A <a href="https://pubmed.ncbi.nlm.nih.gov/41245912/">2025 systematic review</a> included 14 studies and 2,696 participants. Several studies linked dropping or rapidly changing pressure with greater migraine frequency, but findings for severity were less consistent, and the review did not establish a relationship with attack duration. Differences in measurement, study design and populations limited the strength of the evidence.</p>
 
-      <h2>The Humidity Factor</h2>
+      <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/21112983/">90-day prospective diary study</a> of 238 people with migraine in Vienna found that initial weather associations did not remain statistically significant after correcting for multiple comparisons. That is an important reminder that checking many weather variables can turn chance findings into apparent triggers.</p>
 
-      <p>Falling pressure rarely travels alone. As a rain system approaches, humidity climbs, and that pre-rain mugginess is itself a commonly reported trigger. High humidity makes temperature regulation harder, can subtly accelerate dehydration, and often degrades sleep quality the night before a rainy day — stacking a second and third trigger on top of the pressure change.</p>
+      <p>A <a href="https://journals.sagepub.com/doi/10.1177/25158163261498893">larger 2026 analysis</a> of the Migrebot headache diary examined 1,144,878 recorded person-days from 5,277 users in 2024, with a second-year analysis in 2025 that included many of the same users. In the 2024 data, falling pressure was weakly associated with headache reports, but a day-level prediction model using weather data performed only slightly better than chance. In the descriptive comparison, days with a pressure fall of at least 10 hPa had headache reports on about 25.8% of recorded days versus 25.2% in the relatively stable category; the same contrast was not reproduced in 2025. These were app diary reports, not all clinically confirmed migraines. Weather estimates were city-level, not personal measurements. The self-selected cohort was predominantly in Russia and the corresponding author operates the diary platform. The study could not identify a consistently weather-sensitive subgroup using those data. It does not show that nobody is sensitive to weather.</p>
 
-      <p>This stacking is why some rainy spells flatten you and others pass unnoticed: it depends on how many factors move at once, how fast, and what else is already loading your system that week.</p>
+      <p>Together, these studies support taking your experiences seriously while avoiding a universal pressure cutoff or a promise to forecast the next attack. A small population-level association is not the same as a reliable personal prediction.</p>
 
-      <h2>Why Some Rainy Days Don't Hurt</h2>
+      <h2>Why do some rainy days feel fine?</h2>
 
-      <p>If rain itself were the trigger, every rainy day would be a migraine day. Most weather-sensitive people find that's not the case — and the pressure mechanism explains why:</p>
+      <p>Rain is only one part of a weather event. Sleep timing, skipped meals, hydration, stress and your usual migraine pattern may all differ from one day to the next. <a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">The Migraine Trust notes</a> that several factors can overlap and that checking weather too closely can make daily life unnecessarily restrictive. A headache on a rainy day gives you a clue to explore, not proof of cause. A dry day with a headache is equally worth recording.</p>
 
-      <p><strong>Slow-moving drizzle</strong> often comes with gentle, gradual pressure declines that stay under most people's threshold.</p>
+      <h2>A practical way to check a suspected rain pattern</h2>
 
-      <p><strong>Fast cold fronts and storm systems</strong> produce sharp, rapid drops — these are the rain events that tend to hurt.</p>
+      <p>For a few weeks, <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">keep a simple record</a> once a day, including symptom-free days. Use the same weather source and units each time. Write down when your symptoms begin, when rain actually starts if it does, and the observed pressure change over a consistent interval. If you have only a forecast rather than an observed value, mark it as a forecast. Keep your ordinary routine and do not deliberately expose yourself to anything you believe makes you unwell.</p>
 
-      <p><strong>Rain during stable pressure</strong> (like localized showers without a front) may produce no symptoms at all.</p>
+      <p>Fictional example (hPa, same 12-hour interval; numbers demonstrate the method, not medical thresholds):</p>
 
-      <p>Everyone's threshold is different. Our free <a href="/tools/pressure-threshold-estimator">Pressure Threshold Estimator</a> uses your own past migraine dates to estimate how big a drop it takes to affect you — some people react to 3–5 hPa shifts, others only to major storms.</p>
+      <p>Monday: pressure 1014 → 1008, rain at 16:00, head pain at 12:00. Slept poorly.</p>
 
-      <h2>Using This to Your Advantage</h2>
+      <p>Tuesday: pressure 1016 → 1010, rain at 17:00, no symptoms. Usual sleep and meals.</p>
 
-      <p>Once you know the headache precedes the rain, the rain forecast becomes a migraine early-warning system — you just have to read it differently. Don't ask "will it rain tomorrow?" Ask "is pressure falling today?" A forecast showing rain in two days means the pressure decline is likely starting now, which means your risk window is opening now — time to hydrate, guard your sleep, skip the wine, and keep your medication within reach.</p>
+      <p>Wednesday: pressure 1012 → 1013, no rain, head pain at 14:00. Missed lunch.</p>
 
-      <p>To confirm rain-adjacent pressure drops are genuinely your pattern, run a few past attack dates through the <a href="/tools/weather-trigger-checker">Weather Trigger Checker</a> — it pulls the real pressure data from the 48 hours before each attack.</p>
+      <p>Thursday: pressure 1009 → 1006, rain at 11:00, no symptoms. Usual routine.</p>
 
-      <h2>Frequently Asked Questions</h2>
+      <p>Monday looks like a pre-rain headache, but Tuesday has a similar pressure change without symptoms, and Wednesday has a headache without rain. From four days you cannot conclude that a 6 hPa drop causes migraine. Over a longer record, you and your clinician may be able to discuss whether a pattern is consistent enough to matter, or whether other factors are more useful to address.</p>
 
-      <h3>Why does my head hurt before it rains?</h3>
-      <p>Rain arrives with low-pressure systems, and barometric pressure starts falling 24–48 hours before the rain does. For pressure-sensitive people, that decline triggers the headache first — making it feel like you predicted the rain.</p>
+      <p>Use the free <a href="/tools/barometric-pressure-calculator">Barometric Pressure Calculator</a> to calculate a pressure difference, or the <a href="/tools/pressure-journal">Pressure Journal</a> to keep a record. If you compare front types, see our <a href="/blog/barometric-pressure-gradient-explained">guide to pressure gradients</a>. These tools describe weather and records, not a medical threshold or diagnosis.</p>
 
-      <h3>Can rain itself trigger a migraine?</h3>
-      <p>The rain is mostly a bystander. The pressure drop and humidity rise that accompany rain systems are the more likely triggers. That's why gentle drizzle during stable pressure often causes no symptoms while fast-moving storm fronts do.</p>
+      <h2>What can you do when rain is forecast?</h2>
 
-      <h3>How do I stop pre-rain headaches?</h3>
-      <p>Use the lead time: when the forecast shows rain in 1–2 days, treat today as the start of your risk window. Hydrate proactively, protect sleep, minimize other triggers, and have your acute treatment ready early rather than waiting for the pain to establish itself.</p>
+      <p>Keep preparation simple. A weather alert is a reason to consider practical arrangements, not a reason to cancel everything or take additional medicine. Try to keep meals and sleep reasonably consistent, carry water and make a flexible plan for breaks. If you have an agreed migraine treatment plan, have it accessible and follow its instructions when appropriate. Do not start, change or take extra medication simply because a weather forecast suggests a pressure drop. If attacks are difficult to manage, ask a healthcare professional to review your symptoms and treatment options.</p>
 
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of headaches or migraine, consult a doctor or headache specialist.</em></p>
+      <h2>Frequently asked questions</h2>
+
+      <p>Can you get a headache before rain? Some people report that pattern, and weather changes can occur ahead of precipitation. It is not possible to determine the cause of your headache from rain timing alone.</p>
+
+      <p>Is there a pressure number that causes migraine? There is no validated universal hPa threshold. A recorded change is a measurement, not a biological cutoff or a guarantee of an attack.</p>
+
+      <p>Can migraine predict the weather? No evidence supports treating an individual attack as a dependable weather forecast. The reverse is also true: weather on its own does not reliably predict an individual migraine.</p>
+
+      <p>If tracking helps you, make it manageable and compare ordinary days as well. If it increases anxiety or interferes with your life, simplify it or take a break. Bring your observations to a healthcare professional rather than treating a chart as a diagnosis.</p>
+
+      <p>This article is for general information and education only. It is not medical advice or a substitute for diagnosis or treatment from a qualified healthcare professional.</p>
     `,
   },
   {

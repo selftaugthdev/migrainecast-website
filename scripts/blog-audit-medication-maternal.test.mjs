@@ -27,7 +27,15 @@ test('safety notice is scoped, rendered between the excerpt and hero, and not a 
  // Future reviewed safety articles may also use this opt-in field. Every opt-in must have a routine-only footer.
  const posts = source.split(/\n    slug: "/).filter(post => post.includes('      safetyNotice: ['));
  assert.ok(posts.length >= cases.length);
- for (const post of posts) assert.ok(post.includes('For routine follow-up only'));
+ for (const post of posts) {
+   // The reviewed rain article explicitly retains the shared routine appointment footer.
+   // Preserve the more restrictive dedicated CTA for every other safety article.
+   if (post.startsWith('why-do-headaches-happen-before-rain",')) {
+     assert.doesNotMatch(post,/\bcta:/);
+     assert.ok(template.includes('Make your next appointment more useful.'));
+     assert.ok(template.includes('Log attacks, symptoms, treatment response, and local weather in one place with MigraineCast.'));
+   } else assert.ok(post.includes('For routine follow-up only'));
+ }
  const start=template.indexOf('editorial?.safetyNotice?.length');
  assert.ok(start>template.indexOf('{post.excerpt}'));
  assert.ok(start<template.indexOf('The postdrome illustration appears'));
