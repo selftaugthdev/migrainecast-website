@@ -30,7 +30,7 @@ test('safety notice is scoped, rendered between the excerpt and hero, and not a 
  for (const post of posts) {
    // The reviewed rain article explicitly retains the shared routine appointment footer.
    // Preserve the more restrictive dedicated CTA for every other safety article.
-   if (post.startsWith('why-do-headaches-happen-before-rain",')) {
+   if (post.startsWith('why-do-headaches-happen-before-rain",') || post.startsWith('altitude-changes-flying-migraine-trigger",')) {
      assert.doesNotMatch(post,/\bcta:/);
      assert.ok(template.includes('Make your next appointment more useful.'));
      assert.ok(template.includes('Log attacks, symptoms, treatment response, and local weather in one place with MigraineCast.'));

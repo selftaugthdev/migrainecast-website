@@ -5441,59 +5441,79 @@ const posts: BlogPost[] = [
   },
   {
     slug: "altitude-changes-flying-migraine-trigger",
-    title: "Why Altitude Changes on a Plane Are Worse Than Most Migraine Triggers",
-    excerpt:
-      "A flight compresses a bigger pressure change into a shorter window than almost any weather event on the ground. Here's why altitude shifts hit so hard, and what actually helps.",
+    title: "Headache When Flying: Cabin Pressure or Migraine?",
+    excerpt: "A headache during takeoff or landing can be frightening, especially if you already live with migraine. Cabin pressure changes may contribute to symptoms, but a headache on a plane is not automatically a migraine attack. A distinct condition called airplane headache can also occur, and ear or sinus problems may cause similar discomfort.",
     date: "August 12, 2026",
     category: "Science",
+    image: "/hero-bg.jpg",
+    imageAlt: "Headache when flying: cabin pressure or migraine?",
+    editorial: {
+      dateModified: "2027-01-01",
+      exactTitle: true,
+      metaDescription: "Headache during takeoff or landing? Learn how airplane headache differs from migraine, what cabin pressure may explain, and how to prepare for your next flight.",
+      safetyNotice: ["Seek emergency medical help for a sudden, extremely severe headache, new weakness or numbness, trouble speaking, confusion, loss of vision, a seizure, or a headache with a high fever or stiff neck. If you are flying, tell the cabin crew immediately. Do not wait until landing or assume it is a migraine."],
+      author: {"name":"MigraineCast","type":"Organization","url":"https://www.migrainecast.app"},
+    },
     content: `
-      <p>Our <a href="/blog/travel-migraine-triggers">travel migraine triggers guide</a> covers the full stack of what makes travel days risky — disrupted sleep, dehydration, irregular meals, time zones. Cabin pressure gets a brief mention there as one factor among several. It deserves its own closer look, because of all the pressure-related triggers migraine-prone people encounter, a flight may be the single fastest and largest one most people experience in ordinary life.</p>
+      <h2>What happens to pressure inside an aircraft?</h2>
 
-      <h2>How Big a Pressure Change Are We Actually Talking About?</h2>
+      <p>Commercial aircraft are pressurized, but the pressure people experience at cruising altitude is usually lower than at sea level. The CDC Yellow Book describes typical cabin conditions corresponding to roughly 6,000–8,000 feet above sea level; newer aircraft may maintain a lower equivalent altitude. Pressure generally falls during climb and rises on descent. Cabin humidity is also low, which can dry the eyes and respiratory passages.</p>
 
-      <p>Commercial aircraft cabins are pressurized, but not to sea-level pressure — they're typically maintained at an equivalent of roughly 6,000 to 8,000 feet of altitude. That means during ascent, passengers experience a pressure drop equivalent to a fairly significant elevation gain, compressed into around 20 to 30 minutes, and then the reverse during descent. For comparison, our <a href="/blog/barometric-pressure-gradient-explained">pressure gradient guide</a> notes that a ground-based weather system producing a drop of 8 to 12 mbar over 24 hours is already considered a sharp trigger for sensitive people. A flight's cabin pressure change can be considerably larger than that, occurring in a fraction of the time.</p>
+      <p>Those conditions explain why ears may pop and why a flight can feel physically different. They do not establish that cabin pressure is the main cause of your migraine, that faster pressure changes always cause attacks, or that a flight is worse for migraine than a change in the weather. Actual cabin conditions depend on the aircraft and flight. A forecast for the departure airport or destination cannot measure the pressure inside your cabin. For the evidence on ground-level weather, see our guide to <a href="/blog/why-do-headaches-happen-before-rain">headaches before rain</a>.</p>
 
-      <h2>Why the Speed Matters So Much Here</h2>
+      <h2>Is it migraine, airplane headache, or ear pressure?</h2>
 
-      <p>As covered throughout our weather-trigger content, it's the rate of pressure change that tends to matter most for triggering migraine symptoms, not the absolute pressure level. A flight represents close to a worst-case scenario on that specific axis — a large pressure differential compressed into a very short window, twice in one day if it's a round trip. This is likely why so many people report migraines specifically tied to takeoff and landing, rather than to the cruising portion of a flight once cabin pressure has stabilized.</p>
+      <p>The International Classification of Headache Disorders (ICHD-3) recognizes headache attributed specifically to air travel as a separate clinical diagnosis. A typical description is intense, sharp pain near one eye or forehead, especially on descent, with rapid improvement as the pressure transition ends. Recurring episodes and exclusion of other explanations are important parts of clinical assessment. Timing alone is not a diagnosis.</p>
 
-      <h2>It Rarely Travels Alone</h2>
+      <p>Migraine may involve a different pattern: pain or other familiar symptoms that continue after arrival, sensitivity to light or sound, nausea, and sometimes aura. Ear pressure problems may instead involve blocked hearing, aching ears or a feeling of fullness. Symptoms can overlap. Having migraine does not rule out an ear or sinus disorder, and more than one problem can occur.</p>
 
-      <p>Flying stacks several additional triggers directly on top of the pressure change itself:</p>
+      <p>A 2025 survey of professional flight personnel analyzed 2,237 questionnaires, with 279 respondents reporting airplane headache. The researchers had difficulty distinguishing airplane headache from other headache types using their risk-factor model. These were frequent flyers reporting their experiences, not a random sample of all travellers and not a test of cabin pressure as a migraine cause. A 2026 scoping review of 33 studies found that treatment evidence was largely based on uncontrolled observations. A pressure-related mechanism remains plausible but not proven in every case.</p>
 
-      <ul>
-        <li><strong>Severe air dryness,</strong> with cabin humidity often below 20% — well into the dry-air trigger range covered in our <a href="/blog/humidity-and-migraines">humidity guide</a></li>
-        <li><strong>Dehydration,</strong> compounded by limited movement, forgetting to drink water, and sometimes alcohol or caffeine in flight</li>
-        <li><strong>Sinus and <a href="/blog/ear-fullness-migraine">inner-ear pressure effects</a>,</strong> since the same rapid pressure change that affects the trigeminal-vascular system also affects the ears and sinuses directly, sometimes producing discomfort that's hard to separate from the migraine trigger itself</li>
-        <li><strong>Sleep and routine disruption,</strong> especially on longer or overnight flights</li>
-      </ul>
+      <h2>What can you do before and during your flight?</h2>
 
-      <h2>What Actually Helps</h2>
+      <p>Start with the parts of the journey that you can control. The Migraine Trust recommends preparing for disrupted routines and carrying your usual treatment. Pack a small snack, arrange regular meals and fluids, and keep your usual rescue treatment accessible in your cabin bag. Try to preserve your normal sleep routine where possible. If you are on a fluid restriction, follow your clinician's plan rather than increasing water intake automatically.</p>
 
-      <p><strong>Hydrate more aggressively than feels necessary.</strong> Cabin air's extreme dryness accelerates dehydration well beyond what thirst signals will tell you. Bring an empty bottle to fill after security and drink on a schedule, not on thirst.</p>
+      <p>For familiar ear pressure, swallowing or yawning as the aircraft changes altitude may help the ears equalize. This is ear-comfort advice, not a proven way to prevent migraine. If you have significant congestion, an ear infection, persistent ear pain or hearing changes, ask a healthcare professional for advice rather than attempting to force your ears to pop. If you repeatedly experience severe pain while flying, arrange a review before the next flight. Discuss a safe travel plan and any medication questions with your doctor or pharmacist; do not start extra medication or change its timing just because landing is approaching.</p>
 
-      <p><strong>Treat takeoff and landing as your highest-risk windows.</strong> If you take acute medication preventively before known triggers, timing a dose ahead of descent — historically one of the more commonly reported trigger points — may be worth discussing with your doctor.</p>
+      <p>During an attack, let your travel companion or the crew know if you are unwell, follow the treatment plan already agreed with your clinician, and reduce light or noise if this helps. A familiar pattern can still change; new or worrying symptoms deserve medical assessment. Read our guide to <a href="/blog/migraine-red-flags-urgent-care">urgent headache warning signs</a>.</p>
 
-      <p><strong>Manage ears and sinuses actively.</strong> Swallowing, yawning, or using the Valsalva maneuver during ascent and descent helps equalize pressure in the ears and sinuses, which may reduce some of the discomfort that compounds with the broader pressure trigger.</p>
+      <h2>A practical flight diary: compare the phase, not just the day</h2>
 
-      <p><strong>Protect sleep and routine around the flight, not just during it.</strong> Since altitude change is just one piece of a travel-day trigger stack, our <a href="/blog/travel-migraine-triggers">travel triggers guide</a> covers the rest of the picture — time zones, meals, and general travel-day preparation.</p>
+      <p>Instead of recording only 'migraine after flight', note when symptoms began, how long they lasted and what else changed that day. Include a flight without symptoms if you have one. Here is a fictional example, not a diagnostic tool or real patient record:</p>
 
-      <blockquote>
-        <p>Frequent flyer or occasional traveler, knowing your other environmental risk factors going into a trip helps you plan around the one you can't control mid-flight. MigraineCast tracks your baseline risk before you ever board. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <p>Flight A: familiar nausea and headache began at the airport after an unusually early start and a missed meal; continued for hours after arrival.</p>
 
-      <h2>Frequently Asked Questions</h2>
+      <p>Flight B: no headache before boarding; intense unfamiliar pain around one eye began during descent, and settled shortly after landing. A clinician should assess this pattern.</p>
 
-      <h3>Why do I get migraines specifically during takeoff or landing?</h3>
-      <p>Cabin pressure changes most rapidly during ascent and descent, producing a pressure differential that can be larger than many ground-based weather triggers, compressed into just 20 to 30 minutes. This rapid rate of change, rather than flying itself, appears to be the main driver.</p>
+      <p>Flight C: similar journey, regular food and sleep, no symptoms before, during or after the flight.</p>
 
-      <h3>Is flying worse for migraines than weather-related pressure changes on the ground?</h3>
-      <p>In terms of speed and magnitude, often yes — a flight can compress a pressure change larger than a significant ground-based storm system into a much shorter window. It's one of the fastest, largest pressure swings most people encounter in ordinary life.</p>
+      <p>These examples illustrate why three journeys may provide more useful information than a single painful landing. They do not show which factor caused an attack. Write down any ear or nose symptoms, start and stop times, familiar versus unfamiliar pain, meals and sleep, and the response to any treatment you used as prescribed. Bring the record to your clinician. If recording every detail makes you anxious, a short note is enough.</p>
 
-      <h3>What can I do to reduce migraine risk when flying?</h3>
-      <p>Hydrate on a schedule rather than by thirst (cabin air is extremely dry), actively equalize ear and sinus pressure during ascent and descent, and address the broader travel-day trigger stack — sleep, meals, time zones — alongside the altitude change itself.</p>
+      <h2>When should you ask for help?</h2>
 
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p>Arrange a medical appointment if headaches repeatedly occur on flights, the pattern has changed, symptoms persist after landing, or usual treatment is no longer helping. Seek urgent assessment for a new headache with concerning eye symptoms or repeated vomiting; follow the emergency instructions above if severe warning signs are present. Do not delay care to fill in a diary.</p>
+
+      <p>For routine follow-up, a short record of symptom timing and travel context can make your next appointment more useful. A migraine diary can help you compare your own patterns, without assuming that cabin pressure is the cause.</p>
+
+      <p>This article provides general education, not individual medical advice or a diagnosis. Consult a qualified healthcare professional about recurrent or new headaches.</p>
+
+      <h2>Sources</h2>
+
+      <p><a href="https://ichd-3.org/10-headache-attributed-to-disorder-of-homoeostasis/10-1-headache-attributed-to-hypoxia-andor-hypercapnia/10-1-2-headache-attributed-to-aeroplane-travel/">International Headache Society: ICHD-3, headache attributed to aeroplane travel</a></p>
+
+      <p><a href="https://www.cdc.gov/yellow-book/hcp/travel-air-sea/air-travel.html">CDC Yellow Book 2026: Air Travel</a></p>
+
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/40255017/">Prottengeier et al., Cephalalgia (2025): survey of flight personnel</a></p>
+
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/42779178/">Airplane headache: scoping review (2026), PubMed 42779178</a></p>
+
+      <p><a href="https://migrainetrust.org/news/migraine-and-travel/">The Migraine Trust: Migraine and travel</a></p>
+
+      <p><a href="https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701">Mayo Clinic: Airplane ear</a></p>
+
+      <p><a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">The Migraine Trust: Keeping a migraine diary</a></p>
+
+      <p><a href="https://www.nhs.uk/symptoms/headaches/">NHS: Headaches</a></p>
     `,
   },
   {
