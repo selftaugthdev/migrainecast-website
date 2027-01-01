@@ -150,6 +150,74 @@ const missingDaysRevision: Partial<BlogPost> = {
 // category, and image. Only these explicitly selected articles are replaced.
 type DiaryRevision = Pick<BlogPost, "title" | "excerpt" | "editorial" | "content">;
 const diaryRevisions: Partial<Record<string, DiaryRevision>> = {
+  "what-counts-as-an-ordinary-day-in-a-migraine-diary-examples-for-people-with-frequent-symptoms": {
+    title: "Migraine Diary: What to Log on Ordinary Days",
+    excerpt: "An ordinary day does not have to be a perfect day. Use a simple daily check-in to distinguish familiar baseline symptoms, new attacks and missing entries.",
+    editorial: {
+      dateModified: "2027-01-01",
+      exactTitle: true,
+      metaDescription: "Not every ordinary day is symptom-free. Learn what to log on no-attack days, mild-headache days and missing days, with clear examples for your migraine diary.",
+      safetyNotice: ["A diary cannot rule out a medical emergency. Seek emergency care for a sudden, extremely severe headache, new weakness, speech difficulty, loss of vision, confusion or a seizure. Do not drive yourself."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading":"Compare your migraine days with your ordinary days.","description":"Keep attack and daily check-in observations together in MigraineCast.","label":"Download MigraineCast free for iPhone"},
+    },
+    content: `
+    <p>You made it through the day without a major migraine attack, but you still had a little head pain and needed a break after lunch. Does that count as an ordinary day in your migraine diary? Yes, it can. An ordinary day is a comparison day that reflects your usual experience, not a medical label or a requirement to be completely symptom-free.</p>
+    <p>Keep a separate record of whether you actually had headache, other symptoms or a suspected attack. A day that feels ordinary to you can still be a headache day. If you're unsure whether a symptom belongs to an attack, describe what you experienced rather than deciding what it must have been.</p>
+    <h2>Why ordinary days are worth recording</h2>
+    <p>If you only make notes during your worst attacks, you miss a useful comparison: what was happening on days when symptoms were manageable or absent? <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">The Migraine Trust</a> recommends recording potential triggers even on days without migraine symptoms. Its symptom diary also captures headache intensity, associated symptoms and medication use.</p>
+    <p>You don't need to track everything. Choose one or two observations that matter to your question, such as a late meal or a change in sleep. Keeping the rest of the diary simple is fine. If tracking feels exhausting, <a href="https://americanmigrainefoundation.org/resource-library/headache-journals/">ask your clinician which details are most useful</a>.</p>
+    <h2>Four diary entries to compare</h2>
+    <p>These fictional examples distinguish a symptom-free day, a familiar baseline, an uncertain day and a missed check-in. The numbers are illustrative observations, not clinical thresholds.</p>
+    <p>Monday — Head pain 0/10; no other symptoms noticed; normal activities completed; no acute medication; went to bed later than usual. Record: symptom-free day.</p>
+    <p>Tuesday — Familiar mild head pain 2/10 by lunchtime; no nausea; worked as usual with a brief break; no acute medication; usual sleep. Record: headache present, ordinary for me, no new attack identified.</p>
+    <p>Wednesday — No head pain noticed; light sensitivity increased in the afternoon and interrupted reading; did not identify a new attack. Record: symptom present, attack status uncertain.</p>
+    <p>Thursday — No check-in. Record: unknown, not symptom-free. If you later remember something specific, make a retrospective note and leave forgotten details blank.</p>
+    <h2>What to include in a one-minute check-in</h2>
+    <p>Date and coverage: full day or only a known part of the day. Headache: absent, present, or unknown. If present, use the same severity scale each time. Other symptoms: note what actually happened and whether it differed from your baseline. Function: usual activities, activities adjusted, or unable to do usual activities. Medication: record what you actually took; don't change a treatment plan based on the diary. Optional context: one or two observations you are comparing, such as sleep or meal timing.</p>
+    <h2>When you review the week</h2>
+    <p>Record your headache days and clear attack observations separately, and keep uncertain or missing entries visible. You can compare the same exposure across ordinary days and attack days without assuming that it caused the attack. For example, a late bedtime on Monday without symptoms and a late bedtime before an attack later in the week are two different observations, not proof either for or against a trigger.</p>
+    <p>Our <a href="/blog/how-to-compare-two-months-of-migraine-records-when-you-missed-some-check-ins">guide to comparing months with missing check-ins</a> explains why blank days can distort the totals. A clinical review can help determine how to classify days when headaches are frequent or symptoms overlap.</p>
+    <h2>Can I count an ordinary day as a headache-free day?</h2>
+    <p>Only if you can honestly record that you did not experience head pain that day. A familiar mild headache still counts as a headache observation. You can use a separate note to say that the day felt ordinary to you.</p>
+    <h2>When to get medical help</h2>
+    <p>Regular headaches or a significant change in your usual pattern deserve a discussion with a healthcare professional. New neurological symptoms or a sudden extremely severe headache need urgent emergency assessment, even if you have had migraine before. Follow <a href="https://www.nhs.uk/symptoms/headaches/">NHS headache emergency guidance</a> and your local emergency service instructions.</p>
+    <p>General education, not medical advice. A diary supports a conversation with your clinician; it does not determine your diagnosis.</p>
+    `,
+  },
+  "how-to-record-partial-relief-when-pain-improves-but-light-sensitivity-or-nausea-sticks-around": {
+    title: "Migraine Pain Improved but Symptoms Remain? What to Log",
+    excerpt: "Head pain easing does not mean every symptom has cleared. Record pain, remaining symptoms and function separately, with a simple fictional timeline.",
+    editorial: {
+      dateModified: "2027-01-01",
+      exactTitle: true,
+      metaDescription: "Pain improved but nausea or light sensitivity remains? Learn how to record partial migraine relief, symptom timing and daily function with a practical example.",
+      safetyNotice: ["Seek emergency care for a sudden, extremely severe headache, new weakness, speech difficulty, loss of vision, confusion or a seizure, even if the pain has eased. Do not drive yourself."],
+      author: { name: "MigraineCast", type: "Organization", url: "https://www.migrainecast.app" },
+      cta: {"heading":"Make your next appointment more useful.","description":"Keep symptom and treatment-response observations together in MigraineCast.","label":"Download MigraineCast free for iPhone"},
+    },
+    content: `
+    <p>Your migraine pain has eased but the light still hurts your eyes, you feel nauseated, or you cannot get back to normal activities. How do you log that? Record partial relief: note what improved, which symptoms remained, and how much you could do. You don't need to mark everything as resolved merely because the head pain decreased.</p>
+    <p>Migraine symptoms and recovery do not all follow the same clock. <a href="https://migrainetrust.org/understand-migraine/stages-of-a-migraine-attack/">The Migraine Trust describes</a> how different stages of an attack can overlap and vary between people and episodes. The <a href="https://ichd-3.org/definition-of-terms/">International Classification of Headache Disorders</a> also recognizes nausea and sensory sensitivity as common accompanying symptoms. A diary can preserve those different timelines without assigning a definite stage or diagnosing a separate attack.</p>
+    <h2>Record the change, not just a success or failure</h2>
+    <p>Use the same pain scale in each entry. Note the time you observed a change, rather than assigning an exact onset or end you cannot remember. Then record other symptoms separately: for example, nausea present, light sensitivity improving, no vomiting noticed, or not checked. You can also record whether you could read, eat, work or carry out usual activities.</p>
+    <p>If you took an acute medicine as part of your existing treatment plan, record the name, dose and time you actually took it. This article is about tracking observations, not deciding whether or when to take another dose. The <a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Migraine Trust's symptom diary</a> recommends recording medicine use and the response to it, and discussing the record with a healthcare professional.</p>
+    <h2>A fictional migraine relief timeline</h2>
+    <p>8:00 AM — Head pain 7/10, nausea and strong light sensitivity; unable to work. Records medicine actually taken at 8:00 AM according to existing plan.</p>
+    <p>10:00 AM — Head pain 3/10; nausea unchanged, light sensitivity still limiting screen use; resting. Record: partial relief; symptoms still present.</p>
+    <p>2:00 PM — Pain 0/10; nausea resolved; light sensitivity persists; can manage short household tasks. Record: pain absent when checked, symptom recovery incomplete.</p>
+    <p>6:00 PM — Head pain 0/10, other symptoms not noticed, back to usual activities. Record: recovery observed by 6:00 PM; exact resolution time unknown.</p>
+    <p>These times and scores are entirely fictional. They are not recommended medication intervals or criteria for successful treatment. They simply illustrate how a few observations reveal more than a single “better” or “worse” label.</p>
+    <h2>What if pain comes back later?</h2>
+    <p>Make a new time-stamped observation and record any period when you were pain-free. If you cannot tell whether this is the same episode or a new one, leave that distinction open and discuss the timeline with your clinician. You can read our <a href="/blog/is-this-a-new-migraine-or-the-same-attack-returning-what-to-record">separate guide to logging returning migraine symptoms</a>.</p>
+    <h2>Four useful questions to bring to an appointment</h2>
+    <p>When did the pain first improve, and was it still improved at the next check? Which symptoms continued even after the pain eased? When could you do usual activities again? Did symptoms return or did you experience side effects you want to discuss?</p>
+    <p>A few representative timelines can be easier to review than a long list of attack scores alone. A diary can help describe how treatment felt and how symptoms changed; it cannot determine whether a medicine should be adjusted. Discuss repeated incomplete relief, worsening or unusual symptoms with your clinician.</p>
+    <h2>When to get medical help</h2>
+    <p>Do not use a symptom diary to delay care. Follow <a href="https://www.nhs.uk/symptoms/headaches/">NHS headache emergency guidance</a> if severe pain starts suddenly or new weakness, speech problems, vision loss, confusion or a seizure occur. Vomiting with headache or other concerning symptoms warrants urgent medical advice. Seek guidance from your local healthcare service.</p>
+    <p>General education only, not medical advice or a diagnosis.</p>
+    `,
+  },
   "how-to-review-a-new-preventive-treatment-when-your-migraine-pattern-already-varies-month-to-month": {
     title: "Is Your Migraine Prevention Helping? How to Compare Months",
     excerpt: "Compare migraine days, daily function and treatment changes across months, without mistaking a single good or bad week for a treatment result.",

@@ -1983,60 +1983,55 @@ const posts: BlogPost[] = [
   },
   {
     slug: "migraine-and-hrv",
-    title: "The Migraine and HRV Connection: What Your Heart Rate Variability Might Be Telling You",
-    excerpt:
-      "Heart rate variability (HRV) is best known as a fitness and recovery metric — but it's also a window into the part of your nervous system that's deeply involved in migraine. Here's what the connection actually looks like.",
+    title: "Migraine and HRV: Can Your Apple Watch Spot a Pattern?",
+    excerpt: "Can a drop in heart rate variability (HRV) signal a migraine? Learn what the evidence says, how to compare Apple Watch readings and why HRV is not a diagnosis.",
     date: "June 15, 2026",
     category: "Science",
+    editorial: {
+      dateModified: "2027-01-01",
+      exactTitle: true,
+      metaDescription: "Can a drop in heart rate variability (HRV) signal a migraine? Learn what the evidence says, how to compare Apple Watch readings and why HRV is not a diagnosis.",
+      safetyNotice: ["HRV does not diagnose or predict a migraine attack. Do not change medication based on watch readings alone. Seek medical advice for new, changing or recurrent symptoms; seek emergency help for sudden severe headache, new weakness, speech difficulty or vision loss."],
+      author: {"name":"MigraineCast","type":"Organization","url":"https://www.migrainecast.app"},
+    },
     content: `
-      <p>If you wear an Apple Watch or another wearable, you've probably seen your "HRV" number — heart rate variability — show up in your health data, often framed around recovery, stress, or sleep quality. What's less widely known is that HRV is also genuinely relevant to migraine, because both are tied to the same underlying system: the autonomic nervous system.</p>
+      <p>Your Apple Watch shows that your heart rate variability fell, and a migraine arrives later that day. Was the lower HRV a warning?</p>
 
-      <h2>What HRV Actually Measures</h2>
+      <p>Possibly a pattern worth exploring, but a change in HRV alone cannot tell you whether or when a migraine will begin. Research into autonomic nervous system measures and migraine is underway, and everyday watch readings are affected by many other factors.</p>
 
-      <p>Heart rate variability refers to the variation in time between consecutive heartbeats. Counterintuitively, <em>more</em> variability is generally considered a sign of a healthy, adaptable nervous system, while <em>lower</em> variability tends to be associated with stress, fatigue, illness, or strain. HRV is controlled by the autonomic nervous system — specifically the balance between its two branches: the sympathetic ("fight or flight") and parasympathetic ("rest and digest") systems.</p>
+      <h2>What is heart rate variability?</h2>
 
-      <h2>The Autonomic Nervous System's Role in Migraine</h2>
+      <p>Heart rate variability (HRV) describes changes in time between consecutive heartbeats. It is not the same thing as heart rate, which describes how often the heart beats. HRV can reflect aspects of autonomic regulation, but a single value is not a measure of how stressed you are, nor a diagnostic test.</p>
 
-      <p>Migraine isn't just a "head pain" condition — it involves widespread changes in nervous system activity, and the autonomic nervous system specifically has been implicated in several ways. Many of the symptoms that accompany migraine attacks — nausea, changes in blood pressure, <a href="/blog/migraine-chills-sweats">temperature regulation</a> issues, sensitivity to light and sound — are connected to autonomic function. Some research has found that people with migraine show patterns of autonomic nervous system activity that differ from people without migraine, even between attacks, and that these patterns can shift further around the time of an attack.</p>
+      <p>Apple HealthKit records HRV in milliseconds using a measure called SDNN. Another measure commonly used in research is RMSSD. Both describe variation in beat intervals, but they are calculated differently and are not interchangeable. Compare consistent readings from the same device rather than comparing absolute numbers across devices or research papers. (<a href="https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn?changes=_7__8">Apple HealthKit documentation</a>)</p>
 
-      <p>This is where HRV comes in: because HRV is essentially a readout of autonomic nervous system balance, changes in HRV around migraine attacks are a logical — and observed — phenomenon. Some studies have found reduced HRV in the period leading up to, and during, migraine attacks compared to headache-free periods, consistent with a shift toward higher sympathetic ("stress response") activity around attacks.</p>
+      <h2>What does migraine research actually show?</h2>
 
-      <h2>Could HRV Be an Early Warning Sign?</h2>
+      <p>A 2026 systematic review and meta-analysis included seven studies comparing people with migraine and healthy controls. For RMSSD, the pooled estimate suggested a possible lower value in the migraine group, but the result was uncertain, and study findings varied substantially. These group-level results do not tell us whether an individual's HRV falls before an attack or establish a universal cutoff. (<a href="https://link.springer.com/article/10.1186/s10194-026-02587-6">HRV research</a>)</p>
 
-      <p>This is the question that makes HRV interesting beyond just "interesting science": if HRV shifts before an attack as part of the broader prodrome process (see our guide to <a href="/blog/migraine-prodrome-signs">migraine prodrome signs</a>), then a noticeable drop in your HRV — outside of obvious explanations like poor sleep, illness, or heavy exercise the day before — could theoretically be an early signal worth paying attention to, alongside other prodrome signs like neck tension, mood changes, or fatigue.</p>
+      <p>Wearable migraine forecasting is still a developing area. Even a pattern observed in a small study does not demonstrate that a watch can reliably forecast attacks for different people in daily life. Think of HRV as context, not a standalone alarm.</p>
 
-      <p>It's important to be realistic here: HRV is influenced by a huge number of factors — sleep, alcohol, illness, exercise, stress, even hydration — so a single "low HRV" reading on its own isn't a reliable migraine predictor. But as <em>one input among several</em>, especially when it lines up with other signals (a forecasted pressure drop, prodrome symptoms, hormonal timing), it adds another data point to the picture.</p>
+      <h2>How to explore a personal HRV pattern</h2>
 
-      <h2>How MigraineCast Uses HRV</h2>
+      <p>1. Find your HRV readings in the Health app under Heart, if available. Use the same device and note whether readings were taken at similar times and under similar conditions. Samples are not necessarily continuous.</p>
 
-      <p>MigraineCast can optionally read heart rate variability data from Apple Health, where it's used to help identify physiological stress patterns that may be associated with migraine risk. This is entirely optional — MigraineCast's core weather-based forecasting works without it — but for users who already track HRV via Apple Watch or another connected device, it adds a personal physiological signal alongside the environmental one.</p>
+      <p>2. Keep a simple migraine diary with attack onset, symptoms, sleep, activity, illness, medication and other relevant context. Include days without migraine. (<a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Diary guidance</a>)</p>
 
-      <p>The combination is the interesting part: weather forecasting tells you what's coming from <em>outside</em> — pressure changes, storms, fronts. HRV (and other prodrome signs) can reflect what's happening <em>inside</em> — how your nervous system is responding, potentially before you consciously feel anything. Neither is perfect alone, but together they build a more complete picture than either provides on its own.</p>
+      <p>3. Compare several attacks and non-attack days with your own usual range. Avoid interpreting one isolated low reading or using a threshold borrowed from someone else.</p>
 
-      <h2>What to Do With This Information Practically</h2>
+      <p>4. If you see a consistent change, discuss it with your clinician. Remember that changes may accompany poor sleep, exercise, illness, stress or an attack already developing rather than cause the attack. Keep tracking manageable; stop if the numbers make you anxious.</p>
 
-      <p>If you're already tracking HRV via a wearable, here's a simple way to start exploring the connection for yourself: when you log a migraine in MigraineCast, take a look at your HRV trend from the day or two before. Over several attacks, you might start to notice whether a dip tends to show up consistently, occasionally, or not at all. Combine this with what MigraineCast already tracks — barometric pressure trends and your personal trigger patterns via the <a href="/tools/trigger-pattern-analyzer">Trigger Pattern Analyzer</a> — for a fuller view of what's converging around your attacks.</p>
+      <h2>A worked example</h2>
 
-      <p>If you don't currently track HRV, this isn't something to rush out and buy a device for — weather-based forecasting and trigger tracking remain the foundation, and HRV is best thought of as an optional, additional layer for people who already have the data available.</p>
+      <p>Suppose your watch usually records morning HRV around 45 milliseconds (a fictional value, not a goal). On Monday it records 35 and you later experience a migraine. On Thursday it records 34, but you have no headache; on Saturday you experience an attack with a reading of 47. Together, these readings do not establish an accurate warning signal. They can prompt questions about sleep or routine that a diary helps you explore.</p>
 
-      <h2>The Bigger Picture</h2>
+      <p>MigraineCast can bring migraine logs and available Apple Health data together when permission is granted; availability depends on your device and settings. This does not turn HRV into a medically validated prediction.</p>
 
-      <p>The HRV-migraine connection is a good example of something true throughout migraine management: attacks rarely come from one single, isolated cause. They emerge from the interaction between your environment (weather, light, food, sleep) and your internal state (stress, hormones, autonomic balance — reflected in things like HRV). The more of these signals you can see at once, the less "random" migraines tend to feel.</p>
+      <h2>When to seek help</h2>
 
-      <blockquote>
-        <p>MigraineCast brings together weather-based forecasting, personal trigger tracking, and optional Apple Health integration — including HRV — to help you build a complete picture of what's converging before your migraines hit. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <p>Speak with a clinician about recurring headaches or new or changing symptoms. Seek emergency medical help for the headache warning signs above. If you are concerned about a heart-related symptom or your HRV readings, discuss them with a healthcare professional rather than diagnosing yourself from a smartwatch. (<a href="https://www.nhs.uk/symptoms/headaches/">Headache safety</a>)</p>
 
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>What is the connection between HRV and migraine?</h3>
-      <p>HRV (heart rate variability) reflects the balance of the autonomic nervous system — the same system deeply involved in migraine. Research has found that HRV tends to drop in the period leading up to and during migraine attacks, consistent with a shift toward higher sympathetic ("fight-or-flight") activity. This makes HRV a potentially useful early signal, alongside weather forecasts and prodrome symptoms, when it's lower than your personal baseline without an obvious cause like illness or heavy exercise.</p>
-
-      <h3>Can a smartwatch predict a migraine?</h3>
-      <p>Not with certainty — no wearable can currently predict migraines reliably on its own. But HRV data from an Apple Watch or similar device can contribute to a larger picture: a notable HRV dip, combined with a forecasted pressure drop and familiar prodrome symptoms, is a meaningfully stronger signal than any of those factors alone. MigraineCast can optionally read HRV from Apple Health to incorporate it alongside weather-based forecasting.</p>
-
-      <h3>Should I buy a wearable specifically to help manage migraines?</h3>
-      <p>Not necessarily. Weather-based pressure tracking and attack logging are the foundation — and these don't require any wearable. If you already have an Apple Watch or similar device, connecting its HRV data to MigraineCast adds a useful extra layer. But HRV tracking isn't a prerequisite for effective migraine management, and buying a device specifically for this purpose isn't something most people need to do.</p>
+      <p>The goal is not to chase an ideal HRV value. It is to understand which signals, if any, are useful alongside your own symptoms.</p>
     `,
   },
   {
@@ -6002,60 +5997,53 @@ const posts: BlogPost[] = [
   },
   {
     slug: "air-conditioning-migraines",
-    title: "Can Air Conditioning Trigger Migraines? Cold Air, Dry Air, and Temperature Swings",
-    excerpt:
-      "Air conditioning is a lifesaver in a heat wave, but for some people it brings its own headaches. Here's how cold drafts, dry air, and sudden temperature changes can play a role.",
+    title: "Air Conditioning Headaches: Can AC Trigger Migraine?",
+    excerpt: "Can air conditioning trigger migraine? Learn what may explain headaches in cooled rooms, how to test possible triggers and when to seek medical advice.",
     date: "August 22, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2027-01-01",
+      exactTitle: true,
+      metaDescription: "Can air conditioning trigger migraine? Learn what may explain headaches in cooled rooms, how to test possible triggers and when to seek medical advice.",
+      safetyNotice: ["Sudden, extremely severe headache, new weakness or speech problems, confusion, vision loss, or headache with high fever and a stiff neck can be an emergency. Seek emergency medical help."],
+      author: {"name":"MigraineCast","type":"Organization","url":"https://www.migrainecast.app"},
+    },
     content: `
-      <p>Heat is a well-known migraine trigger, so air conditioning should be the answer. For many people it is. But some notice they get migraines in air-conditioned offices, on planes, or after going in and out of chilled buildings all day. AC itself isn't a villain, but the way it changes your environment can matter.</p>
+      <p>Do you feel fine outside, walk into an air-conditioned office and develop a headache? Or find yourself uncomfortable under a cold draft? It is worth looking for a pattern.</p>
 
-      <h2>How AC Might Contribute to Migraines</h2>
+      <p>Air conditioning itself is not a proven universal migraine trigger. Some people with migraine report sensitivity to temperature changes, and a cooled room can introduce several changes at once. The useful question is not whether AC is “bad” but what happens to you under different conditions. You do not need to avoid cooling altogether, especially in hot weather.</p>
 
-      <p><strong>Rapid temperature changes.</strong> Walking from 95°F heat into a 68°F office and back again several times a day exposes your body to sharp swings. Some people are sensitive to sudden temperature changes, the same way they react to <a href="/blog/temperature-drop-migraine-trigger">temperature drops outdoors</a>.</p>
+      <h2>Why might an air-conditioned room be associated with your symptoms?</h2>
 
-      <p><strong>Dry air.</strong> AC removes moisture from the air. Dry air can irritate your nose and sinuses and increase fluid loss through breathing, nudging you toward dehydration without you noticing.</p>
+      <p>Temperature changes. Research on ambient temperature and migraine is mixed. A recent review found associations in some studies and not in others. Most evidence does not establish that indoor air conditioning directly causes migraine. Individual sensitivity may matter. (<a href="https://onlinelibrary.wiley.com/doi/full/10.1002/brb3.70708">Temperature research</a>)</p>
 
-      <p><strong>Cold drafts on the neck and head.</strong> A vent blowing directly on you can tense your neck and shoulder muscles. <a href="/blog/neck-tension-and-migraines">Neck tension</a> is closely linked with migraine for many people.</p>
+      <p>Direct airflow. A cold draft on your face or neck may feel uncomfortable; try redirecting it. Discomfort does not prove that the draft started the attack.</p>
 
-      <p><strong>Poor air quality.</strong> Systems that aren't well maintained can circulate dust, mold, or stale air with high carbon dioxide, which some people find leaves them headachy and foggy.</p>
+      <p>Dry or stuffy rooms. Air conditioning can change indoor humidity and airflow. Note whether you experience dry eyes, a dry mouth or other discomfort, but do not assume that AC dehydrates you or that dryness is a proven migraine mechanism.</p>
 
-      <p><strong>Noise.</strong> A constant hum or rattle can be a background stressor for people sensitive to <a href="/blog/loud-sounds-migraine-trigger">sound</a>.</p>
+      <p>Other factors. A long workday, skipped meals, bright lights, sleep disruption and heat exposure earlier in the day may overlap with time spent in a cooled room. A headache in the office is not proof that the AC is responsible.</p>
 
-      <h2>How to Keep AC Working for You</h2>
+      <h2>Four things to try before avoiding AC</h2>
 
-      <ul>
-        <li><strong>Narrow the gap.</strong> Try setting indoor temperatures closer to 74–78°F (23–26°C) instead of very cold, so the jump between indoors and outdoors is smaller.</li>
-        <li><strong>Redirect vents</strong> away from where you sit and sleep.</li>
-        <li><strong>Layer up.</strong> Keep a light scarf or sweater handy to protect your neck in chilly offices.</li>
-        <li><strong>Drink more than you think you need.</strong> Dry indoor air raises fluid needs.</li>
-        <li><strong>Consider a humidifier</strong> if indoor humidity drops below about 30–40%.</li>
-        <li><strong>Change filters regularly</strong> and keep the system serviced.</li>
-        <li><strong>Transition gradually</strong> when possible, like pausing in a lobby before heading out into the heat.</li>
-      </ul>
+      <p>1. Redirect the vent away from your face and neck or move your seat. Change only what is comfortable and practical.</p>
 
-      <h2>Is It the AC or the Heat Wave?</h2>
+      <p>2. If you have control over the thermostat, choose a comfortable temperature and avoid an abrupt swing if that reliably bothers you. No special temperature cutoff has been established for migraine prevention.</p>
 
-      <p>AC use peaks during heat waves, which often come with high humidity, strong sun, and pressure changes when they break. So a migraine on a day you were in and out of air conditioning might really be about the weather outside. Our post on <a href="/blog/heat-waves-vs-cold-snaps-migraines">heat waves vs. cold snaps</a> covers that side.</p>
+      <p>3. Keep your regular meal, fluid and sleep routines, and take breaks from intense heat. Follow any medical fluid restrictions you have. Cooling can help you stay comfortable and safe in hot weather. (<a href="https://americanmigrainefoundation.org/resource-library/how-to-make-the-most-of-summer-with-migraine/">Summer guidance</a>)</p>
 
-      <p>One way to untangle it is to compare attack days against what the weather was doing. MigraineCast tracks outdoor pressure, temperature, and humidity automatically, so when you log an attack, you can later see in the Insights tab whether it lined up with a hot spell or a front. If attacks happen on calm, mild days at the office too, that points more toward indoor factors.</p>
+      <p>4. Track your usual environment and symptoms for a week or two without deliberately provoking an attack. Note exposure time, direct airflow, temperature if available, headache onset, sleep, meals and symptom-free days. (<a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Diary guidance</a>)</p>
 
-      <blockquote>
-        <p>Find out whether it's the weather outside or the environment inside. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <h2>A worked example</h2>
 
-      <h2>Frequently Asked Questions</h2>
+      <p>Imagine that you notice headaches on three afternoons at your desk with a vent directed at you. On two of those days, you also skipped lunch. You move the vent for the next week and continue logging meals and symptoms. A headache-free afternoon is useful information too. Even if symptoms improve, that does not prove the change was the sole reason. A repeating pattern can give you a practical adjustment to discuss with your clinician.</p>
 
-      <h3>Can air conditioning give you a migraine?</h3>
-      <p>AC can contribute for some people through sudden temperature changes, dry air, cold drafts that tense neck muscles, and poor air quality from unmaintained systems. It isn't a trigger for everyone.</p>
+      <p>If you also suspect outdoor weather, you can look up past pressure patterns using the <a href="/tools/weather-trigger-checker">free MigraineCast Weather Trigger Checker</a>. It helps you review exposure, not determine the cause of an attack.</p>
 
-      <h3>What temperature should I set my AC to avoid headaches?</h3>
-      <p>There's no universal number, but keeping indoor temperature within about 15°F (8°C) of outdoor temperature, and generally in the 74–78°F range, reduces sharp swings for many people.</p>
+      <h2>When to ask for medical advice</h2>
 
-      <h3>Does dry air cause headaches?</h3>
-      <p>Dry air can irritate the nasal passages and increase fluid loss, which may contribute to headaches, especially if you're not drinking enough water.</p>
+      <p>Headaches can have many causes. Ask a healthcare professional about recurrent, new, changing or worsening headaches, and seek emergency help for the warning signs above. (<a href="https://www.nhs.uk/symptoms/headaches/">Headache safety</a>)</p>
 
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p>The takeaway: use AC in a way that feels comfortable, avoid unnecessary restrictions and look for a personal pattern rather than treating every cooled room as a migraine risk.</p>
     `,
   },
   {
@@ -6339,60 +6327,57 @@ const posts: BlogPost[] = [
   },
   {
     slug: "weather-apps-vs-migraine-forecasts",
-    title: "Weather Apps vs. Migraine Forecasts: Which Numbers Are Actually Useful?",
-    excerpt:
-      "A regular weather app tells you whether to bring an umbrella. A migraine forecast should tell you whether to cancel plans. Here's which numbers matter and which ones you can mostly ignore.",
+    title: "Weather Apps vs. Migraine Forecasts: What to Check",
+    excerpt: "Do weather apps tell you enough about migraine risk? Compare pressure trends, temperature and weather forecasts, and learn how to track your own patterns safely.",
     date: "August 30, 2026",
     category: "Tips",
+    editorial: {
+      dateModified: "2027-01-01",
+      exactTitle: true,
+      metaDescription: "Do weather apps tell you enough about migraine risk? Compare pressure trends, temperature and weather forecasts, and learn how to track your own patterns safely.",
+      safetyNotice: ["A migraine forecast is not a diagnosis or a guarantee of an attack. Do not cancel plans or change medication solely because a forecast changes. Seek medical advice for new or worsening symptoms."],
+      author: {"name":"MigraineCast","type":"Organization","url":"https://www.migrainecast.app"},
+    },
     content: `
-      <p>Standard weather apps are built for one question: what will it be like outside? That's helpful for choosing a jacket. It's much less helpful when you're trying to figure out whether your nervous system is about to have a rough few days. Here's how the two kinds of forecasts differ.</p>
+      <p>Your weather app says tomorrow is cloudy with an 80% chance of rain. Does that mean you will have a migraine tomorrow?</p>
 
-      <h2>What Regular Weather Apps Emphasize</h2>
+      <p>No. Weather conditions can be associated with migraine in some people, but a rain forecast cannot tell you whether an attack will happen. A migraine-focused forecast has a different purpose: it can help put weather information into context alongside personal patterns. Neither is a diagnostic test. (<a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">Weather and migraine</a>)</p>
 
-      <p>Most weather apps lead with temperature, chance of rain, cloud cover, and maybe the "feels like" temperature. Those are useful for daily life, but for migraine they're mostly secondary. Rain itself isn't a trigger. What matters is the change in conditions that brings the rain.</p>
+      <h2>Which information is useful?</h2>
 
-      <h2>Numbers That Matter Most for Migraine</h2>
+      <p>Barometric pressure. Look at a pressure graph and notice whether it is rising, falling or fairly stable. Some people report sensitivity to pressure changes, but no universal pressure level, rate of change or lead time predicts migraine. A weather app that shows actual pressure histories can be useful.</p>
 
-      <p><strong>Barometric pressure trend.</strong> This is the most studied weather factor in migraine. The key is the rate of change, not the current number. A drop of several millibars over 24 hours is much more likely to matter than any single reading. Many weather apps either hide pressure or show only the current value. Our <a href="/blog/barometric-pressure-gradient-explained">barometric pressure gradient explainer</a> goes into the details.</p>
+      <p>Temperature. Notice the temperature and how it changes, particularly if getting overheated or sudden environmental changes are personally relevant. Research on ambient temperature and migraine is mixed. (<a href="https://onlinelibrary.wiley.com/doi/full/10.1002/brb3.70708">Temperature research</a>)</p>
 
-      <p><strong>Temperature swings.</strong> A large change over a short period, like a 15°F drop in a day, matters more than whether it's hot or cold. See <a href="/blog/temperature-drop-migraine-trigger">temperature drops as a trigger</a>.</p>
+      <p>Humidity and wind. Include these as possible context if they seem relevant to your experience. There is no established universal ranking that places every weather factor in order of importance for all people with migraine.</p>
 
-      <p><strong>Humidity and dew point.</strong> Rapid humidity changes can signal fronts, and high dew points increase heat strain. Our <a href="/blog/dew-point-vs-humidity-migraine">dew point vs. humidity guide</a> explains which to watch.</p>
+      <p>Rain and clouds. These describe weather and are not a personal migraine probability. Rain may be associated with other changes in weather, including pressure or temperature. It is not necessary to infer a specific cause from a rainy day.</p>
 
-      <p><strong>Wind gusts.</strong> Gusty conditions often accompany fronts and may matter in their own right. See <a href="/blog/wind-gusts-migraine-trigger">wind gusts and migraine</a>.</p>
+      <p>Forecast versus observation. Tomorrow's predicted pressure is an estimate, and the weather may turn out differently. After an attack, compare the local observed history with your diary rather than assuming the forecast was accurate.</p>
 
-      <p><strong>Timing.</strong> Migraines often start 24 to 48 hours before a front arrives. A forecast that only tells you what's happening today isn't enough. Our <a href="/blog/48-hour-warning-window">48-hour warning window guide</a> explains why lead time matters.</p>
+      <h2>How to check a personal pattern</h2>
 
-      <h2>Numbers You Can Mostly Ignore</h2>
+      <p>1. When you experience an attack, note the approximate start, your location, symptoms and any other relevant factors. Record non-attack days too. Sleep disruption, skipped meals and changes in daily routine may occur at the same time as weather changes. (<a href="https://migrainetrust.org/live-with-migraine/self-management/keeping-a-migraine-diary/">Diary guidance</a>)</p>
 
-      <ul>
-        <li><strong>Chance of rain percentage.</strong> It tells you about rain, not about the pressure change behind it.</li>
-        <li><strong>Absolute pressure on its own.</strong> 1008 mbar isn't bad by itself. What matters is where it's heading and how fast.</li>
-        <li><strong>Hourly temperature details</strong> beyond the overall swing.</li>
-      </ul>
+      <p>2. Compare the weather over several days around those entries. Look for whether similar changes happened on days you felt well, not only on headache days.</p>
 
-      <h2>What a Migraine Forecast Should Do</h2>
+      <p>3. If you want to inspect past pressure conditions without manually collecting weather records, use the <a href="/tools/weather-trigger-checker">free MigraineCast Weather Trigger Checker</a>. Enter your location and relevant dates to review past pressure trends. This graph cannot establish what caused your migraine.</p>
 
-      <p>A good migraine forecast should surface the changes that matter, show them far enough in advance to act, and ideally connect them to your own history. Generic "migraine risk" maps that give everyone in a city the same score are a starting point, but triggers are personal. One person reacts to pressure drops, another to heat, another only when several factors stack up.</p>
+      <p>4. If you observe a repeating pattern, use it for practical preparation: keep your usual routine, bring supplies from your existing clinician-approved plan and take breaks as needed. Do not treat a weather estimate as instructions to take medication or rearrange your life. (<a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">Weather and migraine</a>)</p>
 
-      <p>That's the idea behind MigraineCast. Instead of just showing raw weather, it follows pressure, temperature, humidity, and other conditions up to 7 days ahead, and lets you log your attacks so you can compare them with the weather and look for patterns that are actually yours. Our <a href="/blog/migraine-weather-forecast-explained">migraine weather forecast explainer</a> walks through how to read one.</p>
+      <h2>A worked example</h2>
 
-      <blockquote>
-        <p>Swap the umbrella forecast for one built around migraine. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
+      <p>Suppose the pressure in your area was forecast to fall from 1018 to 1010 hPa on Monday. You log an attack that afternoon, but you also slept poorly the previous night. A week later, the pressure falls again and you have no symptoms. These fictional readings are not risk thresholds. The comparison illustrates why a single weather event cannot establish your personal trigger.</p>
 
-      <h2>Frequently Asked Questions</h2>
+      <p>You can still use the forecast as a reminder to look after your routine without assuming a migraine is coming.</p>
 
-      <h3>What weather data matters most for migraines?</h3>
-      <p>Barometric pressure trend is the most studied factor, followed by rapid temperature changes and humidity. The rate of change usually matters more than the absolute value.</p>
+      <h2>A weather forecast and a migraine forecast answer different questions</h2>
 
-      <h3>Can a regular weather app predict migraines?</h3>
-      <p>Regular weather apps can provide raw data like pressure, but they're not designed to highlight migraine-relevant changes or connect them with your personal history.</p>
+      <p>A weather forecast describes expected environmental conditions. A migraine-focused forecast may bring those conditions together with recorded personal information. MigraineCast offers a risk estimate based on available data; it is not a guarantee or a substitute for clinical advice. You may experience an attack on a low-risk day or feel fine on a higher-risk day.</p>
 
-      <h3>How far ahead should I check the forecast for migraine?</h3>
-      <p>Checking 24 to 48 hours ahead helps with near-term preparation, and a 7-day outlook helps you plan your week around higher-risk days.</p>
+      <p>If you have new, recurring or worsening headaches, ask a healthcare professional. Sudden, extremely painful headaches, new weakness or speech difficulty, confusion, vision loss or headache with high fever and a stiff neck may require emergency care. (<a href="https://www.nhs.uk/symptoms/headaches/">Headache safety</a>)</p>
 
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p>The takeaway: use weather data for preparation, not predictions you must obey. Compare your own entries over time, including days when you feel good.</p>
     `,
   },
   {
