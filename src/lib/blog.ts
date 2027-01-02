@@ -4747,54 +4747,75 @@ const posts: BlogPost[] = [
   },
   {
     slug: "vasodilation-and-migraines",
-    title: "What Vasodilation Has to Do With Your Worst Migraines",
-    excerpt:
-      "For decades, migraine was described as a \"vascular headache.\" That theory turned out to be incomplete — but vasodilation is still very real, still very relevant, and still worth understanding.",
+    title: "Does Vasodilation Cause Migraine? What Research Shows",
+    excerpt: "Widening blood vessels may contribute to some migraine attacks, but throbbing pain alone cannot tell you whether your blood vessels have widened.",
     date: "July 23, 2026",
     category: "Science",
+    image: "/hero-bg.jpg",
+    imageAlt: "Woman seated on a mat with a hand against her forehead, overlooking mountains at sunset.",
+    editorial: {
+      dateModified: "2027-01-02",
+      exactTitle: true,
+      metaDescription: "Does widening of blood vessels cause migraine? Learn what research says about throbbing pain, migraine treatments, weather and when to seek medical help.",
+      safetyNotice: ["If you develop a sudden, extremely severe headache, new weakness or numbness, problems speaking, confusion, loss of vision, a seizure or a high fever with a stiff neck, seek emergency medical help immediately. Contact an urgent healthcare service if a headache is new or is brought on or worsened by coughing, sneezing, bending or exercise. Do not try to provoke a headache to find its cause. [1]"],
+      author: {"name":"MigraineCast","type":"Organization","url":"https://www.migrainecast.app"},
+    },
     content: `
-      <p>If you've ever felt your migraine throb in time with your pulse, worsen when you bend over, or ease slightly with steady pressure on your temple, you've felt vasodilation in action. It's one of the oldest and most persistent concepts in migraine science — and while researchers now understand it's not the whole story, it's still a real and important piece of why migraine pain feels the way it does.</p>
-
-      <h2>What Vasodilation Actually Is</h2>
-
-      <p>Vasodilation simply means the widening of blood vessels. During a migraine attack, blood vessels in the meninges — the membranes surrounding the brain — dilate as part of the broader inflammatory cascade set off by an activated trigeminal nerve system. This is covered in depth in our <a href="/blog/trigeminal-nerve-and-migraine">trigeminal nerve guide</a>, but the short version is: activated nerve fibers release inflammatory molecules, most notably CGRP, which cause nearby vessels to widen and become inflamed.</p>
-
-      <h2>Why "Vascular Headache" Was Half Right</h2>
-
-      <p>For much of the 20th century, migraine was formally classified as a "vascular headache," on the theory that the blood vessel dilation itself was the primary cause of the pain — with the throbbing quality attributed directly to blood pulsing through widened, inflamed vessels. That theory drove decades of research and treatment design, including the original vessel-constricting logic behind <a href="/blog/triptans-explained">triptan medications</a>.</p>
-
-      <p>Modern research has refined this considerably. Vasodilation is now understood as one part of a broader neurological cascade rather than the root cause — the trigeminal nerve activation and neurogenic inflammation come first, with vasodilation as one of several downstream effects, alongside pain signal amplification in the brainstem and cortex. But "refined" doesn't mean "wrong." Widened, inflamed blood vessels are still a real and measurable part of the migraine process, and they're still part of why the pain has the pulsing, throbbing character it does.</p>
-
-      <h2>Why Movement Makes It Worse</h2>
-
-      <p>This is one of the more practical, everyday consequences of vasodilation. When cranial blood vessels are already dilated and inflamed, movements that increase blood flow or pressure to the head — bending over, coughing, climbing stairs, even a hard sneeze — transiently increase the mechanical strain on those vessels, intensifying pain. This "worse with routine physical activity" pattern is actually one of the diagnostic features doctors look for when distinguishing migraine from other headache types.</p>
-
-      <h2>The Treatment Connection</h2>
-
-      <p>Understanding vasodilation explains why certain treatment approaches work the way they do. Triptans, one of the most common acute migraine medication classes, act partly by constricting blood vessels back toward normal — countering the dilation directly, alongside their effects on serotonin receptors involved in the broader pain pathway. Newer CGRP-targeting medications work further upstream, blocking the inflammatory signal that causes the dilation in the first place rather than reversing the dilation after the fact.</p>
-
-      <p>This is also part of why some people find that <a href="/blog/cold-therapy-migraine">ice packs</a>, cool compresses, or firm pressure on the temples offer real, if temporary, relief — these approaches provide a mild local constricting effect on already-dilated vessels near the surface, at the same time that the deeper inflammatory process is being addressed by medication or simply running its course.</p>
-
-      <h2>Vasodilation and Weather Triggers</h2>
-
-      <p>There's also a connection to the environmental triggers many people track. Both heat and rapid barometric pressure drops are independently associated with some degree of vasodilation, which may partly explain why <a href="/blog/heat-headaches">hot weather</a> and <a href="/blog/barometric-pressure-science">falling pressure</a> both show up so consistently in migraine trigger research — they may be nudging the same vascular pathway from different directions before the trigeminal system fully activates.</p>
-
-      <blockquote>
-        <p>Whatever the exact mechanism behind a given attack, seeing your triggers stack up in advance is what makes early action possible. MigraineCast tracks the weather conditions most associated with migraine risk so you're not caught off guard. <a href="https://apps.apple.com/us/app/migraine-cast/id6754256278?ppid=49039837-f866-4209-b1b3-4ee7ac306f82">Download MigraineCast free on iOS</a>.</p>
-      </blockquote>
-
-      <h2>Frequently Asked Questions</h2>
-
-      <h3>Is migraine caused by blood vessels widening?</h3>
-      <p>Partly, but not entirely. Older "vascular headache" theory treated vasodilation as the primary cause. Current research places trigeminal nerve activation and neurogenic inflammation as the upstream driver, with vasodilation as one of several downstream effects — but a real one that contributes to the throbbing, pulsing character of migraine pain.</p>
-
-      <h3>Why does bending over make my migraine worse?</h3>
-      <p>Movements that transiently increase blood flow or pressure to the head — bending, coughing, climbing stairs — put added mechanical strain on already-dilated, inflamed blood vessels in the meninges, intensifying pain. This pattern is common enough that doctors use it as a diagnostic clue for migraine.</p>
-
-      <h3>Do ice packs help with vasodilation during a migraine?</h3>
-      <p>Many people find cold compresses or ice packs provide some relief, likely through a mild local constricting effect on surface blood vessels near the area of application. It's a reasonable comfort measure alongside, not instead of, appropriate medical treatment.</p>
-
-      <p><em>This article is for informational and educational purposes only and is not medical advice. For diagnosis and treatment of migraine, consult a doctor or headache specialist.</em></p>
+      <p>When a migraine pounds in your temples, it can feel as if blood vessels are expanding with each beat. Widening blood vessels (vasodilation) may contribute to some migraine attacks, but it does not explain every attack. Throbbing alone cannot tell you whether your blood vessels have widened.</p>
+      <h2>What is vasodilation?</h2>
+      <p>Vasodilation happens when the diameter of a blood vessel increases. It is a normal physiological process as well as a possible part of disease. Migraine, however, involves changes in nervous-system activity and communication between nerves and blood vessels. Sensory nerves involved in head pain can interact with signaling molecules, including calcitonin gene-related peptide (CGRP). Some of those molecules also affect vessel diameter. [2]</p>
+      <p>That does not mean a blood vessel simply expands and mechanically presses on a nerve in every migraine. The nervous system, the vessels around the brain and the pain pathways can interact in different ways. A symptom alone cannot show which part of this network is active.</p>
+      <h2>What does the research actually show?</h2>
+      <p>Researchers have used imaging to measure blood vessels during both experimentally induced and spontaneous migraine attacks. The results are more nuanced than the old idea that every migraine is caused by enlarged arteries.</p>
+      <ul>
+      <li>In 2008, a study used a migraine-provoking substance in people with migraine. During the resulting attacks, the researchers did not find significant widening of the measured arteries compared with baseline, even though vessel diameter had increased temporarily during exposure. This shows that the timing of vessel changes and pain need not match. [3]</li>
+      <li>A 2013 imaging study examined 19 women during spontaneous migraine without aura. It found some widening of arteries inside the skull, but not significant widening in the measured arteries outside the skull. The study could not determine whether the changes caused the pain. [4]</li>
+      <li>A 2025 systematic review of 16 experimental imaging studies found that widening of certain arteries, particularly meningeal arteries, often accompanied headaches or induced migraine. The authors suggested sustained dilation may contribute to attacks in these experimental settings. They also called for more consistent research methods. [5]</li>
+      </ul>
+      <p>The studies use different methods, populations, timings and types of attacks. They do not prove that vessel changes are irrelevant, nor do they establish a universal sequence in which widening of a vessel produces migraine. The most useful conclusion is that vascular changes can be part of a broader neurological process.</p>
+      <h2>Why does migraine pain throb?</h2>
+      <p>Pulsating pain is familiar to many people living with migraine. It may seem obvious that the sensation comes from each heartbeat. Yet a small study measuring perceived throbbing and arterial pulse during migraine found that the rhythms often did not match. [6]</p>
+      <p>Throbbing is a real symptom, but it is not a measurement of blood flow or vessel diameter. Likewise, feeling better after a cold compress or noticing pain in your temples does not identify a vascular cause.</p>
+      <p>During a familiar migraine attack, everyday movement may make the pain feel worse. Resting somewhere comfortable, quiet and dim can help some people cope. A cool compress, if comfortable, may also provide relief. These measures are intended for comfort, not as a way to diagnose the underlying process. [7]</p>
+      <p>A new headache triggered by exertion, coughing, sneezing or bending deserves urgent medical assessment rather than being dismissed as routine migraine. See our guide to <a href="/blog/migraine-red-flags-urgent-care">migraine red flags and urgent care</a> for more context. [1]</p>
+      <h2>Do migraine medicines work by narrowing blood vessels?</h2>
+      <p>Some migraine medicines, such as triptans, interact with specific serotonin receptors and can narrow certain blood vessels. Their effects also involve signaling in migraine pain pathways. Other medicines, including gepants, target CGRP signaling without acting as vasoconstrictors in the same way. Ditans act at a different serotonin receptor. [8]</p>
+      <p>These treatments illustrate why a simple blood-vessel explanation is incomplete. A medicine can be useful through a different biological pathway, and its success does not prove the cause of an individual attack.</p>
+      <p>Read our guide to <a href="/blog/cgrp-migraine-treatments">CGRP migraine treatments</a> for more on that pathway. Treatment choices depend on your medical history and other medicines. A clinician or pharmacist can help you understand what is appropriate for you; do not start, stop or change treatment based on a vascular theory.</p>
+      <h2>Does weather cause migraine by widening blood vessels?</h2>
+      <p>Some people report a relationship between changes in weather and their migraine attacks. Hot days can also affect sleep, fluid intake and routine. These factors can overlap, so a change in the weather before an attack does not establish a blood-vessel mechanism or predict what will happen next. [9]</p>
+      <p>If you notice headaches around rain or weather fronts, our guide to <a href="/blog/why-do-headaches-happen-before-rain">headaches before rain</a> explains how to examine that pattern without assuming every weather change will trigger an attack.</p>
+      <h2>How to describe your symptoms without diagnosing them</h2>
+      <p>You can collect useful information about your usual attacks without trying to determine whether your arteries have widened. On ordinary days and during attacks, write down the following observations when you feel able to:</p>
+      <ul>
+      <li>When pain began, its location and whether it felt pulsating, pressing or different.</li>
+      <li>Whether normal, unplanned movement affected a familiar headache. Do not deliberately reproduce symptoms.</li>
+      <li>Any nausea, light or sound sensitivity, or other symptoms.</li>
+      <li>Changes in sleep, weather or routine, including days when those changes did not produce an attack.</li>
+      <li>What you did for comfort or your usual clinician-agreed treatment, and how the symptoms changed.</li>
+      </ul>
+      <p>Here is a fictional example, not a medical assessment: on Monday, Sam walks to work in hot weather and has no headache. On Thursday, Sam experiences a familiar pulsating headache, notices that ordinary movement feels unpleasant, closes the curtains and rests. The notes describe a pattern without assigning a cause to either day's weather or a change in vessel diameter.</p>
+      <p>Bring your notes to a healthcare appointment. Four useful questions to ask are:</p>
+      <ol>
+      <li>Is this consistent with my established headache pattern, or should anything new be investigated?</li>
+      <li>Which changes in my symptoms would mean I should seek urgent or emergency help?</li>
+      <li>Is my current treatment plan suitable for my health history?</li>
+      <li>Which observations would be most useful to record over the next few weeks?</li>
+      </ol>
+      <p>If you develop unfamiliar, severe or worrying symptoms, obtain medical advice rather than waiting to finish a diary.</p>
+      <h2>The takeaway</h2>
+      <p>Migraine is not simply a problem of blood vessels growing wider. Research suggests vascular changes may be involved in certain attacks, alongside nervous-system signaling. You cannot tell from throbbing, weather or relief from a treatment whether dilation was the cause. Useful symptom observations and a personalized care plan are more informative than guessing about vessel diameter.</p>
+      <p>This article is for general educational information and is not a substitute for professional medical advice, diagnosis or treatment.</p>
+      <h2>Sources</h2>
+      <p><a href="https://www.nhs.uk/symptoms/headaches/">[1] NHS — Headaches: when to obtain medical help.</a></p>
+      <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7164539/">[2] The trigeminovascular system and migraine: a review (2020).</a></p>
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/18502781/">[3] Schoonman et al. Brain (2008), imaging during induced migraine.</a></p>
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/23578775/">[4] Amin et al. Lancet Neurology (2013), imaging during spontaneous migraine.</a></p>
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/40790620/">[5] Arquizan et al. (2025), systematic review of experimental imaging studies.</a></p>
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/20976872/">[6] Ahn (2010), perceived throbbing and arterial pulse.</a></p>
+      <p><a href="https://migrainetrust.org/live-with-migraine/self-management/coping-with-a-migraine-attack/">[7] The Migraine Trust — Coping with a migraine attack.</a></p>
+      <p><a href="https://americanmigrainefoundation.org/resource-library/acute-migraine-treatments/">[8] American Migraine Foundation — Acute migraine treatments.</a></p>
+      <p><a href="https://migrainetrust.org/news/can-weather-changes-trigger-a-migraine-attack/">[9] The Migraine Trust — Can weather changes trigger a migraine attack?</a></p>
     `,
   },
   {
